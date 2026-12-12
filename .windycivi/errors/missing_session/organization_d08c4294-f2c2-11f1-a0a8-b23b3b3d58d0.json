@@ -1,0 +1,14 @@
+{
+  "name": "Senate",
+  "classification": "upper",
+  "parent_id": "d08c27fa-f2c2-11f1-a0a8-b23b3b3d58d0",
+  "links": [],
+  "sources": [],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:nj/government",
+    "name": "New Jersey",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:nj"
+  }
+}
