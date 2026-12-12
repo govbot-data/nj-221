@@ -1,0 +1,829 @@
+<html>
+
+<head>
+<meta http-equiv=Content-Type content="text/html; charset=windows-1252">
+<meta name=Generator content="Microsoft Word 15 (filtered)">
+<title>A413</title>
+<style>
+<!--
+ /* Font Definitions */
+ @font-face
+	{font-family:"Cambria Math";
+	panose-1:2 4 5 3 5 4 6 3 2 4;}
+@font-face
+	{font-family:"Albertus Extra Bold";
+	panose-1:2 14 8 2 4 3 4 2 2 4;}
+@font-face
+	{font-family:Marlett;
+	panose-1:0 0 0 0 0 0 0 0 0 0;}
+@font-face
+	{font-family:Tahoma;
+	panose-1:2 11 6 4 3 5 4 4 2 4;}
+@font-face
+	{font-family:Times;
+	panose-1:2 2 6 3 6 4 5 2 3 4;}
+@font-face
+	{font-family:Albertus;
+	panose-1:0 0 0 0 0 0 0 0 0 0;}
+ /* Style Definitions */
+ p.MsoNormal, li.MsoNormal, div.MsoNormal
+	{margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	line-height:120%;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	letter-spacing:.2pt;}
+p.MsoHeader, li.MsoHeader, div.MsoHeader
+	{margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;}
+p.MsoFooter, li.MsoFooter, div.MsoFooter
+	{margin:0in;
+	margin-bottom:.0001pt;
+	font-size:9.0pt;
+	font-family:"Times New Roman",serif;
+	font-weight:bold;}
+p.MsoDocumentMap, li.MsoDocumentMap, div.MsoDocumentMap
+	{margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	background:navy;
+	font-size:12.0pt;
+	font-family:"Tahoma",sans-serif;}
+p.FronterPage, li.FronterPage, div.FronterPage
+	{mso-style-name:FronterPage;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	font-size:10.0pt;
+	font-family:"Times New Roman",serif;}
+span.Para10pt
+	{mso-style-name:Para10pt;
+	font-family:"Times New Roman",serif;}
+p.PrefileFronterTitle, li.PrefileFronterTitle, div.PrefileFronterTitle
+	{mso-style-name:PrefileFronterTitle;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:center;
+	font-size:17.0pt;
+	font-family:"Times New Roman",serif;
+	letter-spacing:.2pt;}
+p.StylePrefileFronterTitleLeft, li.StylePrefileFronterTitleLeft, div.StylePrefileFronterTitleLeft
+	{mso-style-name:"Style PrefileFronterTitle + Left";
+	margin-top:0in;
+	margin-right:-.2in;
+	margin-bottom:0in;
+	margin-left:0in;
+	margin-bottom:.0001pt;
+	font-size:17.0pt;
+	font-family:"Times New Roman",serif;
+	letter-spacing:.2pt;}
+span.BillHead
+	{mso-style-name:BillHead;
+	font-family:"Times New Roman",serif;
+	font-variant:small-caps;
+	font-weight:bold;}
+span.BillHeading2
+	{mso-style-name:BillHeading2;
+	font-family:"Times New Roman",serif;
+	font-variant:small-caps;
+	font-weight:bold;}
+span.BillLanguage
+	{mso-style-name:BillLanguage;
+	font-family:"Times New Roman",serif;
+	font-style:italic;}
+p.HangingAnAct, li.HangingAnAct, div.HangingAnAct
+	{mso-style-name:HangingAnAct;
+	mso-style-link:"HangingAnAct Char";
+	margin-top:0in;
+	margin-right:0in;
+	margin-bottom:0in;
+	margin-left:.2in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	text-indent:-.2in;
+	line-height:120%;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	letter-spacing:.2pt;}
+span.HangingAnActChar
+	{mso-style-name:"HangingAnAct Char";
+	mso-style-link:HangingAnAct;
+	letter-spacing:.2pt;}
+span.11ptChar
+	{mso-style-name:11ptChar;
+	font-family:"Times New Roman",serif;}
+span.BillHeadUnBold
+	{mso-style-name:BillHeadUnBold;
+	font-family:"Times New Roman",serif;
+	font-variant:small-caps;}
+p.bpuBill, li.bpuBill, div.bpuBill
+	{mso-style-name:bpuBill;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:center;
+	line-height:120%;
+	font-size:26.0pt;
+	font-family:"Times New Roman",serif;
+	font-weight:bold;}
+p.bpuHeadSpon, li.bpuHeadSpon, div.bpuHeadSpon
+	{mso-style-name:bpuHeadSpon;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:center;
+	line-height:120%;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;}
+span.bpuHeadSponChar
+	{mso-style-name:bpuHeadSponChar;
+	font-family:"Times New Roman",serif;
+	font-weight:bold;}
+p.bpuIntro, li.bpuIntro, div.bpuIntro
+	{mso-style-name:bpuIntro;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:center;
+	line-height:120%;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;}
+p.bpuLegislature, li.bpuLegislature, div.bpuLegislature
+	{mso-style-name:bpuLegislature;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:center;
+	line-height:120%;
+	font-size:24.0pt;
+	font-family:"Times New Roman",serif;
+	font-weight:bold;}
+p.bpuNormText, li.bpuNormText, div.bpuNormText
+	{mso-style-name:bpuNormText;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	line-height:120%;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;}
+p.bpuReprint, li.bpuReprint, div.bpuReprint
+	{mso-style-name:bpuReprint;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:center;
+	line-height:120%;
+	font-size:22.0pt;
+	font-family:"Times New Roman",serif;
+	letter-spacing:.2pt;}
+p.bpuSponsor, li.bpuSponsor, div.bpuSponsor
+	{mso-style-name:bpuSponsor;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	line-height:120%;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	font-weight:bold;}
+p.bpuState, li.bpuState, div.bpuState
+	{mso-style-name:bpuState;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:center;
+	line-height:120%;
+	font-size:32.0pt;
+	font-family:"Arial",sans-serif;
+	font-weight:bold;}
+span.charMarlett
+	{mso-style-name:charMarlett;
+	font-family:Marlett;}
+p.ElevenPt, li.ElevenPt, div.ElevenPt
+	{mso-style-name:ElevenPt;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	font-size:11.0pt;
+	font-family:"Times New Roman",serif;}
+p.FronterPage12pt, li.FronterPage12pt, div.FronterPage12pt
+	{mso-style-name:FronterPage12pt;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;}
+p.FronterPageBillHeading, li.FronterPageBillHeading, div.FronterPageBillHeading
+	{mso-style-name:FronterPageBillHeading;
+	margin-top:0in;
+	margin-right:0in;
+	margin-bottom:0in;
+	margin-left:.2in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	text-indent:-.2in;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	font-variant:small-caps;}
+p.FronterPageNOCAPS, li.FronterPageNOCAPS, div.FronterPageNOCAPS
+	{mso-style-name:FronterPageNOCAPS;
+	margin-top:0in;
+	margin-right:0in;
+	margin-bottom:0in;
+	margin-left:.2in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	text-indent:-.2in;
+	font-size:12.0pt;
+	font-family:"Times",serif;}
+p.FronterPageTBox2, li.FronterPageTBox2, div.FronterPageTBox2
+	{mso-style-name:FronterPageTBox2;
+	margin:0in;
+	margin-bottom:.0001pt;
+	font-size:10.0pt;
+	font-family:"Times New Roman",serif;}
+p.FronterPageTextBox, li.FronterPageTextBox, div.FronterPageTextBox
+	{mso-style-name:FronterPageTextBox;
+	margin:0in;
+	margin-bottom:.0001pt;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	font-weight:bold;}
+p.FronterSameAs, li.FronterSameAs, div.FronterSameAs
+	{mso-style-name:FronterSameAs;
+	margin:0in;
+	margin-bottom:.0001pt;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;}
+p.Pg2Footer, li.Pg2Footer, div.Pg2Footer
+	{mso-style-name:Pg2Footer;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	font-size:8.0pt;
+	font-family:"Times New Roman",serif;
+	font-weight:bold;}
+span.Style10pt
+	{mso-style-name:"Style 10 pt";
+	font-family:"Times New Roman",serif;}
+p.StyleFronterPage11pt, li.StyleFronterPage11pt, div.StyleFronterPage11pt
+	{mso-style-name:"Style FronterPage + 11 pt";
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;}
+p.StyleFronterPageLoweredby3pt, li.StyleFronterPageLoweredby3pt, div.StyleFronterPageLoweredby3pt
+	{mso-style-name:"Style FronterPage + Lowered by  3 pt";
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	font-size:10.0pt;
+	font-family:"Times New Roman",serif;
+	position:relative;
+	top:3.0pt;}
+p.StyleFronterSameAsPatternSolid100White, li.StyleFronterSameAsPatternSolid100White, div.StyleFronterSameAsPatternSolid100White
+	{mso-style-name:"Style FronterSameAs + Pattern\: Solid \(100%\) \(White\)";
+	margin:0in;
+	margin-bottom:.0001pt;
+	background:white;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;}
+p.Style1, li.Style1, div.Style1
+	{mso-style-name:Style1;
+	margin-top:0in;
+	margin-right:0in;
+	margin-bottom:0in;
+	margin-left:.5in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	font-size:10.0pt;
+	font-family:"Times New Roman",serif;}
+span.Whereas
+	{mso-style-name:Whereas;
+	font-family:"Times New Roman",serif;
+	font-variant:small-caps;
+	font-weight:bold;}
+p.bpuWpGraphic, li.bpuWpGraphic, div.bpuWpGraphic
+	{mso-style-name:bpuWpGraphic;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:center;
+	line-height:120%;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	letter-spacing:.2pt;}
+span.LeftBrackt
+	{mso-style-name:LeftBrackt;
+	font-family:"Albertus Extra Bold",sans-serif;
+	font-weight:bold;}
+span.RightBrackt
+	{mso-style-name:RightBrackt;
+	font-family:"Albertus Extra Bold",sans-serif;
+	font-weight:bold;}
+span.Superscript
+	{mso-style-name:Superscript;
+	font-family:"Albertus",sans-serif;
+	font-weight:bold;
+	vertical-align:super;}
+p.sponUdate, li.sponUdate, div.sponUdate
+	{mso-style-name:sponUdate;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:center;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	font-weight:bold;}
+span.BoldItal
+	{mso-style-name:BoldItal;
+	font-weight:bold;
+	font-style:italic;}
+p.amendfooter, li.amendfooter, div.amendfooter
+	{mso-style-name:amendfooter;
+	margin:0in;
+	margin-bottom:.0001pt;
+	font-size:9.0pt;
+	font-family:"Times New Roman",serif;
+	font-weight:bold;}
+p.HangingSup, li.HangingSup, div.HangingSup
+	{mso-style-name:HangingSup;
+	margin-top:0in;
+	margin-right:0in;
+	margin-bottom:0in;
+	margin-left:.2in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	text-indent:-.2in;
+	line-height:120%;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	letter-spacing:.2pt;}
+p.HangingTableBottom, li.HangingTableBottom, div.HangingTableBottom
+	{mso-style-name:HangingTableBottom;
+	margin-top:0in;
+	margin-right:1.0in;
+	margin-bottom:0in;
+	margin-left:.8in;
+	margin-bottom:.0001pt;
+	text-indent:-.8in;
+	line-height:120%;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	letter-spacing:.2pt;}
+p.HangingTableTop, li.HangingTableTop, div.HangingTableTop
+	{mso-style-name:HangingTableTop;
+	margin-top:0in;
+	margin-right:.5in;
+	margin-bottom:0in;
+	margin-left:.8in;
+	margin-bottom:.0001pt;
+	text-indent:-.8in;
+	line-height:120%;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	letter-spacing:.2pt;}
+.MsoChpDefault
+	{font-size:10.0pt;}
+ /* Page Definitions */
+ @page WordSection1
+	{size:8.5in 14.0in;
+	margin:1.5in 1.0in 1.0in 1.0in;}
+div.WordSection1
+	{page:WordSection1;}
+@page WordSection2
+	{size:8.5in 14.0in;
+	margin:1.5in 113.75pt 1.0in 113.75pt;}
+div.WordSection2
+	{page:WordSection2;}
+@page WordSection3
+	{size:8.5in 14.0in;
+	margin:1.0in 1.75in 1.2in 2.0in;}
+div.WordSection3
+	{page:WordSection3;}
+-->
+</style>
+
+</head>
+
+<body lang=EN-US>
+
+<div class=WordSection1>
+
+<p class=bpuBill><a name=bpuFrontPg></a>ASSEMBLY, No. 413 </p>
+
+<p class=bpuWpGraphic></p>
+
+<p class=bpuState>STATE OF NEW JERSEY</p>
+
+<p class=bpuLegislature>221st LEGISLATURE</p>
+
+<p class=bpuWpGraphic>  </p>
+
+<p class=bpuIntro>PRE-FILED FOR INTRODUCTION IN THE 2024 SESSION</p>
+
+<p class=bpuIntro>&nbsp;</p>
+
+</div>
+
+<span style='font-size:12.0pt;line-height:120%;font-family:"Times New Roman",serif'><br
+clear=all style='page-break-before:auto'>
+</span>
+
+<div class=WordSection2>
+
+<p class=bpuIntro>&nbsp;</p>
+
+<p class=bpuSponsor>Sponsored by:</p>
+
+<p class=bpuSponsor>Assemblyman  ROBERT AUTH</p>
+
+<p class=bpuSponsor>District 39 (Bergen and Passaic)</p>
+
+<p class=bpuSponsor>&nbsp;</p>
+
+<p class=bpuSponsor>&nbsp;</p>
+
+<p class=bpuSponsor>&nbsp;</p>
+
+<p class=bpuSponsor>&nbsp;</p>
+
+<p class=bpuSponsor>SYNOPSIS</p>
+
+<p class=bpuNormText>     Allows local unit to provide service award to
+volunteer for qualifying service performed for each emergency service
+organization. </p>
+
+<p class=bpuNormText>&nbsp;</p>
+
+<p class=bpuSponsor>CURRENT VERSION OF TEXT </p>
+
+<p class=bpuNormText>     Introduced Pending Technical Review by Legislative
+Counsel.</p>
+
+<p class=bpuNormText>   </p>
+
+</div>
+
+<span style='font-size:10.0pt;font-family:"Times New Roman",serif'><br
+clear=all style='page-break-before:always'>
+</span>
+
+<div class=WordSection3>
+
+<p class=HangingAnAct style='line-height:150%'><span class=BillHead>An Act</span><span
+class=HangingAnActChar> concerning the Emergency Services Length of Service
+Award Program and amending P.L.1997, c.388.</span></p>
+
+<p class=MsoNormal style='line-height:150%'>&nbsp;</p>
+
+<p class=MsoNormal style='line-height:150%'>     <span class=BillHeading2>Be It
+Enacted </span><span class=BillLanguage>by the Senate and General Assembly of
+the State of New Jersey:</span></p>
+
+<p class=MsoNormal style='line-height:150%'>&nbsp;</p>
+
+<p class=MsoNormal style='line-height:150%'>     1.    Section 3 of P.L.1997, c.388
+(C.40A:14-185) is amended to read as follows:</p>
+
+<p class=MsoNormal style='line-height:150%'>     3.    a.  A local government
+unit that is a county or municipality in which a fire district does not exist
+may by ordinance establish or terminate a length of service award program for
+the active volunteer members of the emergency service organizations operating
+under the county's or municipality's jurisdiction.</p>
+
+<p class=MsoNormal style='line-height:150%'>     b.    The board of fire
+commissioners of any fire district may by resolution establish or terminate a
+length of service award program for the active volunteer members of the
+emergency service organizations operating under the district's jurisdiction.</p>
+
+<p class=MsoNormal style='line-height:150%'>     c.     No such ordinance or
+resolution shall take effect until it is presented as a public question, for a
+municipality or county at the next general election, and for a fire district at
+the next annual election, and ratified by the voters.  <u>Each ordinance or
+resolution proposing the establishment of a length of service award program
+after the effective date of P.L.    , c.    (C.        ) (pending before the
+Legislature as this bill) may provide that a person who is faithfully and
+actually performing volunteer service in more than one emergency service
+organization may qualify to receive a length of service award for volunteer
+service performed in each emergency service organization.</u>  Each <b><span
+style='font-family:"Albertus Extra Bold",sans-serif'>[</span></b>such<b><span
+style='font-family:"Albertus Extra Bold",sans-serif'>]</span></b> ordinance or
+resolution shall be adopted by the governing body or the board of fire
+commissioners no less than 60 days prior to the election at which <b><span
+style='font-family:"Albertus Extra Bold",sans-serif'>[</span></b>such<b><span
+style='font-family:"Albertus Extra Bold",sans-serif'>]</span></b> <u>a public</u>
+question is presented for ratification.</p>
+
+<p class=MsoNormal style='line-height:150%'>     d.    In addition to any other
+procedures provided by law, every ordinance or resolution creating a length of
+service <b><span style='font-family:"Albertus Extra Bold",sans-serif'>[</span></b>awards<b><span
+style='font-family:"Albertus Extra Bold",sans-serif'>]</span></b> <u>award </u>program
+shall include:</p>
+
+<p class=MsoNormal style='line-height:150%'>     (1)   A general description of
+the program;</p>
+
+<p class=MsoNormal style='line-height:150%'>     (2)   A statement of the
+proposed estimated total amount to be budgeted for the program;</p>
+
+<p class=MsoNormal style='line-height:150%'>     (3)   A statement of the
+proposed maximum annual contribution for an active volunteer member <u>or, if
+applicable, the proposed maximum contribution for an active volunteer member’s
+service in each emergency service organization</u>;</p>
+
+<p class=MsoNormal style='line-height:150%'>     (4)   If the proposed program
+authorizes the crediting of prior year service, a statement of the number of
+prior years of service available for crediting for each active volunteer member
+<u>or, if applicable, the</u> <u>number of prior years of service available for
+crediting for an active volunteer member’s service in each emergency service
+organization</u>; and</p>
+
+<p class=MsoNormal style='line-height:150%'>     (5)  Any such other provisions
+as may be reasonably required by the director to carry out the purposes of <b><span
+style='font-family:"Albertus Extra Bold",sans-serif'>[</span></b>this act<b><span
+style='font-family:"Albertus Extra Bold",sans-serif'>]</span></b> <u>P.L.1997, c.388
+(C.40A:14-183 et al.)</u>.</p>
+
+<p class=MsoNormal style='line-height:150%'>     e.     No ordinance,
+resolution or public question related to a length of service award program
+shall require prior approval of the director.</p>
+
+<p class=MsoNormal style='line-height:150%'>     f.     <u>(1)</u>  Subsequent
+to the adoption of a length of service award program as provided in this
+section, the maximum annual contribution may be increased, from time to time,
+without public hearing or public question, provided <b><span style='font-family:
+"Albertus Extra Bold",sans-serif'>[</span></b>such<b><span style='font-family:
+"Albertus Extra Bold",sans-serif'>]</span></b> <u>the</u> increased
+contribution does not exceed a number calculated by multiplying the original
+contribution as approved by public question by the consumer price index
+factor.  As used in this <b><span style='font-family:"Albertus Extra Bold",sans-serif'>[</span></b>section<b><span
+style='font-family:"Albertus Extra Bold",sans-serif'>]</span></b> <u>paragraph</u>
+&quot;consumer price index factor&quot; means a fraction the denominator of
+which shall be the &quot;Revised Consumers Price Index-All Items, Philadelphia
+Area (1967-100)&quot; (the &quot;CPI&quot;) published by the Bureau of Labor
+Statistics of the United States Department of Labor for the month in which the
+length of service award program passes public question and whose numerator
+shall be the CPI for the most recent month available at the time the increased
+contribution or benefit takes effect.  If the publication of the CPI is
+discontinued, the director shall issue regulations pursuant to the
+&quot;Administrative Procedure Act,&quot; P.L.1968, c.410 (C.52:14B-1 et seq.),
+setting forth such revisions in the method of computation of the consumer price
+index factor as the circumstances require to carry out the purposes of this
+subsection.  </p>
+
+<p class=MsoNormal style='line-height:150%'>     <u>(2)  Subsequent to the
+adoption of a length of service award program as provided in this section, the sponsoring
+agency may provide by ordinance or resolution, without public hearing or public
+question, that a person who is faithfully and actually performing volunteer
+service in more than one emergency service organization may qualify to receive
+a length of service award for volunteer service performed in each emergency
+service organization.</u></p>
+
+<p class=MsoNormal style='line-height:150%'>     <u>(3)</u>  Except as
+otherwise provided in <b><span style='font-family:"Albertus Extra Bold",sans-serif'>[</span></b>this
+act<b><span style='font-family:"Albertus Extra Bold",sans-serif'>]</span></b> <u>P.L.1997,
+c.388 (C.40A:14-183 et al.)</u>, all other material changes to a length of
+service award program subsequent to its adoption shall be effected without
+public question but by ordinance or by resolution subject to public hearing, as
+appropriate to the sponsoring agency.</p>
+
+<p class=MsoNormal style='line-height:150%'>     g.    Any amounts appropriated
+annually for a length of service award program shall be included in the budget
+of the local government unit as a separate line item.  In the case of a fire
+district, the budget to be voted on at the time of the public question to
+establish a length of service award program shall include the first year's
+appropriation for funding <b><span style='font-family:"Albertus Extra Bold",sans-serif'>[</span></b>such<b><span
+style='font-family:"Albertus Extra Bold",sans-serif'>]</span></b> <u>the</u>
+program, which appropriation, if the public question is defeated, shall be
+removed from the budget.  In the case of a municipality or county,
+appropriations for length of service award programs shall commence with the
+budget immediately following enactment of <b><span style='font-family:"Albertus Extra Bold",sans-serif'>[</span></b>such<b><span
+style='font-family:"Albertus Extra Bold",sans-serif'>]</span></b> <u>the</u>
+program.</p>
+
+<p class=MsoNormal style='line-height:150%'>     h.    No length of service
+award program shall be adopted by any local government unit other than pursuant
+to <b><span style='font-family:"Albertus Extra Bold",sans-serif'>[</span></b>this
+act<b><span style='font-family:"Albertus Extra Bold",sans-serif'>]</span></b> <u>P.L.1997,
+c.388 (C.40A:14-183 et al.)</u>.</p>
+
+<p class=MsoNormal style='line-height:150%'>(cf: P.L.1997, c.388, s.3)</p>
+
+<p class=MsoNormal style='line-height:150%'>&nbsp;</p>
+
+<p class=MsoNormal style='line-height:150%'>     2.  Section 6 of P.L.1997, c.388
+(C.40A:14-188) is amended to read as follows:</p>
+
+<p class=MsoNormal style='line-height:150%'>     6.    No emergency service
+organization shall be required to provide a length of service award for its
+active volunteer members pursuant to the provisions of <b><span
+style='font-family:"Albertus Extra Bold",sans-serif'>[</span></b>this act<b><span
+style='font-family:"Albertus Extra Bold",sans-serif'>]</span></b> <u>P.L.1997, c.388
+(C.40A:14-183 et al.)</u>.  Any length of service award provided to an active
+volunteer member shall be governed by the provisions of <b><span
+style='font-family:"Albertus Extra Bold",sans-serif'>[</span></b>this act<b><span
+style='font-family:"Albertus Extra Bold",sans-serif'>]</span></b> <u>P.L.1997, c.388
+(C.40A:14-183 et al.)</u>.  No length of service award program shall be
+provided under the provisions of <b><span style='font-family:"Albertus Extra Bold",sans-serif'>[</span></b>this
+act<b><span style='font-family:"Albertus Extra Bold",sans-serif'>]</span></b> <u>P.L.1997,
+c.388 (C.40A:14-183 et al.)</u> unless the following requirements are met:</p>
+
+<p class=MsoNormal style='line-height:150%'>     a.     An active volunteer
+member shall be eligible to participate in a length of service award program
+immediately upon the commencement of the active volunteer member's performance
+of active emergency services in <b><span style='font-family:"Albertus Extra Bold",sans-serif'>[</span></b>any<b><span
+style='font-family:"Albertus Extra Bold",sans-serif'>]</span></b> <u>an</u>
+emergency service organization, and shall be eligible to vest in <b><span
+style='font-family:"Albertus Extra Bold",sans-serif'>[</span></b>any<b><span
+style='font-family:"Albertus Extra Bold",sans-serif'>]</span></b> <u>a</u>
+length of service award program provided under the provisions of <b><span
+style='font-family:"Albertus Extra Bold",sans-serif'>[</span></b>this act<b><span
+style='font-family:"Albertus Extra Bold",sans-serif'>]</span></b> <u>P.L.1997,
+c.388 (C.40A:14-183 et al.)</u> if the active volunteer member has completed at
+least five years of emergency service in <b><span style='font-family:"Albertus Extra Bold",sans-serif'>[</span></b>any<b><span
+style='font-family:"Albertus Extra Bold",sans-serif'>]</span></b> <u>an</u>
+emergency service organization in the State<u>.</u></p>
+
+<p class=MsoNormal style='line-height:150%'>     b.    Under a length of
+service award program, a year of active emergency service commencing after the
+establishment of the program shall be credited for each calendar year in which
+an active volunteer member accumulates a number of points that are granted in
+accordance with a schedule adopted by the sponsoring agency.  The program shall
+provide that points shall be granted for activities designated by the
+sponsoring agency, which activities may include the following: </p>
+
+<p class=MsoNormal style='line-height:150%'>     (1)   Training courses;</p>
+
+<p class=MsoNormal style='line-height:150%'>     (2)   Drills;</p>
+
+<p class=MsoNormal style='line-height:150%'>     (3)   Sleep-in or standby.  A
+&quot;standby&quot; means line of duty activity of the volunteer fire company,
+lasting for four hours, not falling under one of the other categories;</p>
+
+<p class=MsoNormal style='line-height:150%'>     (4)   Completion of a one-year
+elected or appointed position in the organization;</p>
+
+<p class=MsoNormal style='line-height:150%'>     (5)   Election as a delegate
+to an emergency service convention;</p>
+
+<p class=MsoNormal style='line-height:150%'>     (6)   Attendance at official
+meetings of the sponsoring agency;</p>
+
+<p class=MsoNormal style='line-height:150%'>     (7)   Participation in
+emergency responses; or</p>
+
+<p class=MsoNormal style='line-height:150%'>     (8)   Miscellaneous activities
+including participation in inspections and other non-emergency fire, first aid
+or rescue activities not otherwise listed.</p>
+
+<p class=MsoNormal style='line-height:150%'>     c.     If provided for in the
+enabling ordinance or resolution adopted pursuant to section 3 of P.L.1997,
+c.388 (C.40A:14-185), a length of service award program may provide for the
+crediting of not more than 10 years of active emergency service periods prior
+to the establishment of <b><span style='font-family:"Albertus Extra Bold",sans-serif'>[</span></b>such
+a<b><span style='font-family:"Albertus Extra Bold",sans-serif'>]</span></b> <u>the</u>
+program.  <b><span style='font-family:"Albertus Extra Bold",sans-serif'>[</span></b>Such<b><span
+style='font-family:"Albertus Extra Bold",sans-serif'>]</span></b> <u>A</u>
+credit may be granted to <b><span style='font-family:"Albertus Extra Bold",sans-serif'>[</span></b>the<b><span
+style='font-family:"Albertus Extra Bold",sans-serif'>]</span></b> <u>an</u>
+active volunteer over as many years as deemed appropriate by the sponsoring
+agency, except that the total amount contributed in any one year shall not
+exceed the maximum amount allowed by law to be contributed by a sponsoring
+agency.</p>
+
+<p class=MsoNormal style='line-height:150%'>     d.    To provide credit for
+service prior to the establishment of <b><span style='font-family:"Albertus Extra Bold",sans-serif'>[</span></b>the<b><span
+style='font-family:"Albertus Extra Bold",sans-serif'>]</span></b> <u>a</u>
+service award program <b><span style='font-family:"Albertus Extra Bold",sans-serif'>[</span></b>,<b><span
+style='font-family:"Albertus Extra Bold",sans-serif'>]</span></b> pursuant to
+subsection c. of this section, <b><span style='font-family:"Albertus Extra Bold",sans-serif'>[</span></b>each<b><span
+style='font-family:"Albertus Extra Bold",sans-serif'>]</span></b> <u>a</u>
+sponsoring agency shall review the prior membership rosters of the emergency
+service organizations subject to the program to determine the number of years'
+credit for each participant who is entitled to credit.  In making the analysis,
+the standards for active service set forth in subsection b. of this section and
+adopted by the sponsoring agency shall be used.  The amount of the contribution
+provided to participants for past service may differ from the amount of the
+current contribution provided for under the plan.  The definition of <b><span
+style='font-family:"Albertus Extra Bold",sans-serif'>[</span></b>years<b><span
+style='font-family:"Albertus Extra Bold",sans-serif'>]</span></b> <u>year</u>
+of active emergency service shall be determined by the bylaws of the
+participating emergency service organization at the time service was earned. 
+Approval for <b><span style='font-family:"Albertus Extra Bold",sans-serif'>[</span></b>such<b><span
+style='font-family:"Albertus Extra Bold",sans-serif'>]</span></b> prior service
+shall require certification by the duly designated persons <u>in each
+participating emergency service organization</u>, as determined and defined by
+the sponsoring agency <b><span style='font-family:"Albertus Extra Bold",sans-serif'>[</span></b>of
+the participating emergency service organization<b><span style='font-family:
+"Albertus Extra Bold",sans-serif'>]</span></b>.  If an active volunteer member
+requests credit for service in more than one <b><span style='font-family:"Albertus Extra Bold",sans-serif'>[</span></b>volunteer<b><span
+style='font-family:"Albertus Extra Bold",sans-serif'>]</span></b> participating
+emergency service organization, each such emergency service organization shall
+provide a certification for the appropriate number of years.  <b><span
+style='font-family:"Albertus Extra Bold",sans-serif'>[</span></b>That credit<b><span
+style='font-family:"Albertus Extra Bold",sans-serif'>]</span></b> <u>Credit for
+prior years of service</u> may be awarded at the discretion of the sponsoring
+agency of the plan in which the volunteer member seeks to apply the credit. <b><span
+style='font-family:"Albertus Extra Bold",sans-serif'>[</span></b>In no event,
+however, shall a<b><span style='font-family:"Albertus Extra Bold",sans-serif'>]</span></b>
+<u>A</u> participant <u>shall not</u> be credited for the same year of active
+emergency service in more than one service award program <u>unless the participant
+has satisfied the minimum requirements of participation established by the
+sponsoring agency on a consistent and uniform basis in more than one
+participating emergency service organization</u>.</p>
+
+<p class=MsoNormal style='line-height:150%'>     e.     (Deleted by amendment,
+P.L.2001, c.272).</p>
+
+<p class=MsoNormal style='line-height:150%'>     f.     An active volunteer
+member whose name does not appear on the approved certification list or who is
+denied credit for service prior to the establishment of the service award
+program may appeal within 30 days of posting of the list or within 30 days of
+denial of past service credit.  The appeal shall be in writing and mailed to
+the clerk or secretary of the governing body of that local government unit,
+which shall investigate the appeal.  The decision of a participating emergency
+service organization shall be subject to appropriate judicial review.</p>
+
+<p class=MsoNormal style='line-height:150%'>(cf: P.L.2001, c.272, s.1)</p>
+
+<p class=MsoNormal style='line-height:150%'>&nbsp;</p>
+
+<p class=MsoNormal style='line-height:150%'>     3.  Section 7 of P.L.1997, c.388
+(C.40A:14-189) is amended to read as follows:</p>
+
+<p class=MsoNormal style='line-height:150%'>     7.    a.  Each active
+volunteer member's service award shall be subject to contribution requirements
+set forth in this section.  In determining whether contribution requirements
+have been satisfied, all benefits provided under all service award programs
+instituted by a sponsoring agency shall be considered as one program.  A
+program adopted by a sponsoring agency shall set contributions within these
+requirements.</p>
+
+<p class=MsoNormal style='line-height:150%'>     b.  <b><span style='font-family:
+"Albertus Extra Bold",sans-serif'>[</span></b>A<b><span style='font-family:
+"Albertus Extra Bold",sans-serif'>]</span></b> <u>Except as provided in
+subsection c. of this section, a</u> program shall have minimum and maximum
+contribution requirements as follows: the minimum contribution for each
+participating active volunteer member shall be $100 per year of active
+emergency service; and the maximum contribution for each active volunteer
+member shall be $1,150 per year of active emergency service, subject, however,
+to periodic increases permitted pursuant to subsection f. of section 3 of
+P.L.1997, c.388 (C.40A:14-185).</p>
+
+<p class=MsoNormal style='line-height:150%'>     <u>c.  If a sponsoring agency
+allows a person who has performed volunteer service in more than one emergency
+service organization during the same year to qualify to receive a length of
+service award for volunteer service performed in each emergency service
+organization, the length of service award program shall have minimum and
+maximum contribution requirements as follows:  the minimum contribution for
+each participating active volunteer member shall be $100 per year of active
+emergency service in each emergency service organization; and the maximum
+contribution for each active volunteer member shall be $1,150 per year of
+active emergency service in each emergency service organization, subject,
+however, to periodic increases permitted pursuant to subsection f. of section 3
+of P.L.1997, c.388 (C.40A:14-185). </u></p>
+
+<p class=MsoNormal style='line-height:150%'>(cf: P.L.1997, c.388, s.7)</p>
+
+<p class=MsoNormal style='line-height:150%'>&nbsp;</p>
+
+<p class=MsoNormal style='line-height:150%'>     4.  This act shall take effect
+immediately.</p>
+
+<p class=MsoNormal style='line-height:150%'>&nbsp;</p>
+
+<p class=MsoNormal style='line-height:150%'>&nbsp;</p>
+
+<p class=MsoNormal align=center style='text-align:center;line-height:150%'>STATEMENT</p>
+
+<p class=MsoNormal style='line-height:150%'>&nbsp;</p>
+
+<p class=MsoNormal style='line-height:150%'>     This bill would amend the &quot;Emergency
+Services Volunteer Length of Service Award Program Act,&quot; P.L.1997, c.388
+(C.40A:14-183 et al.), to allow a local government unit to encourage people to
+provide volunteer service to more than one emergency service organization. 
+Current law allows a local unit to provide a person more than one length of
+service award program (LOSAP) award if the person satisfies program
+requirements for service provided to more than one emergency service
+organization, however, current law limits the amount a local unit can
+contribute for each active volunteer member to $1,150 per year of active
+emergency service.</p>
+
+<p class=MsoNormal style='line-height:150%'>     Under the bill, if a person
+serves as a volunteer firefighter for a fire organization providing service
+within a municipality and also serves as an emergency medical service volunteer
+for a first aid organization providing service within the same municipality,
+the municipality would be able to contribute the maximum amount annually for
+each type of volunteer service the person provides to the municipality.  </p>
+
+<p class=MsoNormal style='line-height:150%'>     In some municipalities,
+emergency service organizations have difficulty recruiting and retaining a sufficient
+number of volunteers to provide adequate emergency services.  The bill
+recognizes that some people may be willing to volunteer and serve more than one
+emergency service organization, and encourages those people to do so by
+allowing local units to provide a maximum contribution to a LOSAP award for
+each year of eligible service a person provides to an emergency service
+organization.</p>
+
+</div>
+
+</body>
+
+</html>

@@ -1,0 +1,833 @@
+<html>
+
+<head>
+<meta http-equiv=Content-Type content="text/html; charset=windows-1252">
+<meta name=Generator content="Microsoft Word 15 (filtered)">
+<title>SCR96</title>
+<style>
+<!--
+ /* Font Definitions */
+ @font-face
+	{font-family:"Cambria Math";
+	panose-1:2 4 5 3 5 4 6 3 2 4;}
+@font-face
+	{font-family:"Albertus Extra Bold";
+	panose-1:2 14 8 2 4 3 4 2 2 4;}
+@font-face
+	{font-family:Marlett;
+	panose-1:0 0 0 0 0 0 0 0 0 0;}
+@font-face
+	{font-family:Tahoma;
+	panose-1:2 11 6 4 3 5 4 4 2 4;}
+@font-face
+	{font-family:"Segoe UI";
+	panose-1:2 11 5 2 4 2 4 2 2 3;}
+ /* Style Definitions */
+ p.MsoNormal, li.MsoNormal, div.MsoNormal
+	{margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	line-height:120%;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	letter-spacing:.2pt;}
+p.MsoCommentText, li.MsoCommentText, div.MsoCommentText
+	{mso-style-link:"Comment Text Char";
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	font-size:10.0pt;
+	font-family:"Times New Roman",serif;
+	letter-spacing:.2pt;}
+p.MsoHeader, li.MsoHeader, div.MsoHeader
+	{margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;}
+p.MsoFooter, li.MsoFooter, div.MsoFooter
+	{margin:0in;
+	margin-bottom:.0001pt;
+	font-size:9.0pt;
+	font-family:"Times New Roman",serif;
+	font-weight:bold;}
+p.MsoDocumentMap, li.MsoDocumentMap, div.MsoDocumentMap
+	{margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	background:navy;
+	font-size:12.0pt;
+	font-family:"Tahoma",sans-serif;}
+p.MsoCommentSubject, li.MsoCommentSubject, div.MsoCommentSubject
+	{mso-style-link:"Comment Subject Char";
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	font-size:10.0pt;
+	font-family:"Times New Roman",serif;
+	letter-spacing:.2pt;
+	font-weight:bold;}
+p.MsoAcetate, li.MsoAcetate, div.MsoAcetate
+	{mso-style-link:"Balloon Text Char";
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	font-size:9.0pt;
+	font-family:"Segoe UI",sans-serif;
+	letter-spacing:.2pt;}
+span.11ptChar
+	{mso-style-name:11ptChar;
+	font-family:"Times New Roman",serif;}
+span.BillHead
+	{mso-style-name:BillHead;
+	font-family:"Times New Roman",serif;
+	font-variant:small-caps;
+	font-weight:bold;}
+span.BillHeading2
+	{mso-style-name:BillHeading2;
+	font-family:"Times New Roman",serif;
+	font-variant:small-caps;
+	font-weight:bold;}
+span.BillHeadUnBold
+	{mso-style-name:BillHeadUnBold;
+	font-family:"Times New Roman",serif;
+	font-variant:small-caps;}
+span.BillLanguage
+	{mso-style-name:BillLanguage;
+	font-family:"Times New Roman",serif;
+	font-style:italic;}
+p.bpuBill, li.bpuBill, div.bpuBill
+	{mso-style-name:bpuBill;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:center;
+	line-height:120%;
+	font-size:26.0pt;
+	font-family:"Times New Roman",serif;
+	font-weight:bold;}
+p.bpuHeadSpon, li.bpuHeadSpon, div.bpuHeadSpon
+	{mso-style-name:bpuHeadSpon;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:center;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;}
+span.bpuHeadSponChar
+	{mso-style-name:bpuHeadSponChar;
+	font-family:"Times New Roman",serif;
+	font-weight:bold;}
+p.bpuIntro, li.bpuIntro, div.bpuIntro
+	{mso-style-name:bpuIntro;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:center;
+	line-height:120%;
+	font-size:11.0pt;
+	font-family:"Times New Roman",serif;}
+p.bpuLegislature, li.bpuLegislature, div.bpuLegislature
+	{mso-style-name:bpuLegislature;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:center;
+	line-height:120%;
+	font-size:24.0pt;
+	font-family:"Times New Roman",serif;
+	font-weight:bold;}
+p.bpuNormText, li.bpuNormText, div.bpuNormText
+	{mso-style-name:bpuNormText;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	line-height:120%;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;}
+p.bpuReprint, li.bpuReprint, div.bpuReprint
+	{mso-style-name:bpuReprint;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:center;
+	line-height:120%;
+	font-size:22.0pt;
+	font-family:"Times New Roman",serif;
+	letter-spacing:.2pt;}
+p.bpuSponsor, li.bpuSponsor, div.bpuSponsor
+	{mso-style-name:bpuSponsor;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	line-height:120%;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	font-weight:bold;}
+p.bpuState, li.bpuState, div.bpuState
+	{mso-style-name:bpuState;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:center;
+	line-height:120%;
+	font-size:32.0pt;
+	font-family:"Arial",sans-serif;
+	font-weight:bold;}
+span.charMarlett
+	{mso-style-name:charMarlett;
+	font-family:Marlett;}
+p.ElevenPt, li.ElevenPt, div.ElevenPt
+	{mso-style-name:ElevenPt;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	font-size:11.0pt;
+	font-family:"Times New Roman",serif;}
+p.FronterPage, li.FronterPage, div.FronterPage
+	{mso-style-name:FronterPage;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	font-size:10.0pt;
+	font-family:"Times New Roman",serif;}
+p.FronterPage12pt, li.FronterPage12pt, div.FronterPage12pt
+	{mso-style-name:FronterPage12pt;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;}
+p.FronterPageBillHeading, li.FronterPageBillHeading, div.FronterPageBillHeading
+	{mso-style-name:FronterPageBillHeading;
+	margin-top:0in;
+	margin-right:0in;
+	margin-bottom:0in;
+	margin-left:.2in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	text-indent:-.2in;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	font-variant:small-caps;}
+p.FronterPageTBox2, li.FronterPageTBox2, div.FronterPageTBox2
+	{mso-style-name:FronterPageTBox2;
+	margin:0in;
+	margin-bottom:.0001pt;
+	font-size:10.0pt;
+	font-family:"Times New Roman",serif;}
+p.FronterPageTextBox, li.FronterPageTextBox, div.FronterPageTextBox
+	{mso-style-name:FronterPageTextBox;
+	margin:0in;
+	margin-bottom:.0001pt;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	font-weight:bold;}
+p.FronterSameAs, li.FronterSameAs, div.FronterSameAs
+	{mso-style-name:FronterSameAs;
+	margin:0in;
+	margin-bottom:.0001pt;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;}
+p.HangingAnAct, li.HangingAnAct, div.HangingAnAct
+	{mso-style-name:HangingAnAct;
+	mso-style-link:"HangingAnAct Char";
+	margin-top:0in;
+	margin-right:0in;
+	margin-bottom:0in;
+	margin-left:.2in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	text-indent:-.2in;
+	line-height:120%;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	letter-spacing:.2pt;}
+span.HangingAnActChar
+	{mso-style-name:"HangingAnAct Char";
+	mso-style-link:HangingAnAct;
+	letter-spacing:.2pt;}
+span.Para10pt
+	{mso-style-name:Para10pt;
+	font-family:"Times New Roman",serif;}
+p.Pg2Footer, li.Pg2Footer, div.Pg2Footer
+	{mso-style-name:Pg2Footer;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	font-size:8.0pt;
+	font-family:"Times New Roman",serif;
+	font-weight:bold;}
+p.StyleFronterPage11pt, li.StyleFronterPage11pt, div.StyleFronterPage11pt
+	{mso-style-name:"Style FronterPage + 11 pt";
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;}
+p.StyleFronterPageLoweredby3pt, li.StyleFronterPageLoweredby3pt, div.StyleFronterPageLoweredby3pt
+	{mso-style-name:"Style FronterPage + Lowered by  3 pt";
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	font-size:10.0pt;
+	font-family:"Times New Roman",serif;
+	position:relative;
+	top:3.0pt;}
+p.StyleFronterSameAsPatternSolid100White, li.StyleFronterSameAsPatternSolid100White, div.StyleFronterSameAsPatternSolid100White
+	{mso-style-name:"Style FronterSameAs + Pattern\: Solid \(100%\) \(White\)";
+	margin:0in;
+	margin-bottom:.0001pt;
+	background:white;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;}
+p.Style1, li.Style1, div.Style1
+	{mso-style-name:Style1;
+	margin-top:0in;
+	margin-right:0in;
+	margin-bottom:0in;
+	margin-left:.5in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	font-size:10.0pt;
+	font-family:"Times New Roman",serif;}
+span.Whereas
+	{mso-style-name:Whereas;
+	font-family:"Times New Roman",serif;
+	font-variant:small-caps;
+	font-weight:bold;}
+span.Style10pt
+	{mso-style-name:"Style 10 pt";
+	font-family:"Times New Roman",serif;}
+p.FronterPageNOCAPS, li.FronterPageNOCAPS, div.FronterPageNOCAPS
+	{mso-style-name:FronterPageNOCAPS;
+	margin-top:0in;
+	margin-right:0in;
+	margin-bottom:0in;
+	margin-left:.2in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;}
+p.bpuWpGraphic, li.bpuWpGraphic, div.bpuWpGraphic
+	{mso-style-name:bpuWpGraphic;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:center;
+	line-height:120%;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	letter-spacing:.2pt;}
+p.sponUdate, li.sponUdate, div.sponUdate
+	{mso-style-name:sponUdate;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:center;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	font-weight:bold;}
+span.fronterpagebillhead
+	{mso-style-name:fronterpagebillhead;
+	font-family:"Times New Roman",serif;
+	font-variant:small-caps;}
+p.FPHangingAnAct, li.FPHangingAnAct, div.FPHangingAnAct
+	{mso-style-name:FPHangingAnAct;
+	mso-style-link:"FPHangingAnAct Char";
+	margin-top:0in;
+	margin-right:0in;
+	margin-bottom:0in;
+	margin-left:.4in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	text-indent:-.2in;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	letter-spacing:.2pt;}
+span.FPHangingAnActChar
+	{mso-style-name:"FPHangingAnAct Char";
+	mso-style-link:FPHangingAnAct;
+	letter-spacing:.2pt;}
+span.LeftBrackt
+	{mso-style-name:LeftBrackt;
+	font-family:"Albertus Extra Bold",sans-serif;
+	font-weight:bold;}
+span.RightBrackt
+	{mso-style-name:RightBrackt;
+	font-family:"Albertus Extra Bold",sans-serif;
+	font-weight:bold;}
+span.BoldItal
+	{mso-style-name:BoldItal;
+	font-weight:bold;
+	font-style:italic;}
+p.HangingSup, li.HangingSup, div.HangingSup
+	{mso-style-name:HangingSup;
+	margin-top:0in;
+	margin-right:0in;
+	margin-bottom:0in;
+	margin-left:.2in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	text-indent:-.2in;
+	line-height:120%;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	letter-spacing:.2pt;}
+p.HangingTableBottom, li.HangingTableBottom, div.HangingTableBottom
+	{mso-style-name:HangingTableBottom;
+	margin-top:0in;
+	margin-right:1.0in;
+	margin-bottom:0in;
+	margin-left:.8in;
+	margin-bottom:.0001pt;
+	text-indent:-.8in;
+	line-height:120%;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	letter-spacing:.2pt;}
+p.HangingTableTop, li.HangingTableTop, div.HangingTableTop
+	{mso-style-name:HangingTableTop;
+	margin-top:0in;
+	margin-right:.5in;
+	margin-bottom:0in;
+	margin-left:.8in;
+	margin-bottom:.0001pt;
+	text-indent:-.8in;
+	line-height:120%;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	letter-spacing:.2pt;}
+span.BalloonTextChar
+	{mso-style-name:"Balloon Text Char";
+	mso-style-link:"Balloon Text";
+	font-family:"Segoe UI",sans-serif;
+	letter-spacing:.2pt;}
+span.CommentTextChar
+	{mso-style-name:"Comment Text Char";
+	mso-style-link:"Comment Text";
+	letter-spacing:.2pt;}
+span.CommentSubjectChar
+	{mso-style-name:"Comment Subject Char";
+	mso-style-link:"Comment Subject";
+	letter-spacing:.2pt;
+	font-weight:bold;}
+.MsoChpDefault
+	{font-size:10.0pt;}
+ /* Page Definitions */
+ @page WordSection1
+	{size:8.5in 14.0in;
+	margin:1.5in 1.0in 1.0in 1.0in;}
+div.WordSection1
+	{page:WordSection1;}
+@page WordSection2
+	{size:8.5in 14.0in;
+	margin:1.0in 113.75pt 1.0in 113.75pt;}
+div.WordSection2
+	{page:WordSection2;}
+@page WordSection3
+	{size:8.5in 14.0in;
+	margin:1.0in 1.75in 1.3in 2.0in;}
+div.WordSection3
+	{page:WordSection3;}
+-->
+</style>
+
+</head>
+
+<body lang=EN-US>
+
+<div class=WordSection1>
+
+<p class=bpuBill><a name=bpuFrontPg></a>SENATE CONCURRENT RESOLUTION No. 96 </p>
+
+<p class=bpuWpGraphic><b><span style='font-size:32.0pt;line-height:120%;
+font-family:"Arial",sans-serif;letter-spacing:0pt'>STATE OF NEW JERSEY</span></b></p>
+
+<p class=bpuLegislature>221st LEGISLATURE</p>
+
+<p class=bpuWpGraphic>  </p>
+
+<p class=bpuIntro>INTRODUCED MARCH 14, 2024</p>
+
+<p class=bpuIntro>&nbsp;</p>
+
+</div>
+
+<span style='font-size:11.0pt;line-height:120%;font-family:"Times New Roman",serif'><br
+clear=all style='page-break-before:auto'>
+</span>
+
+<div class=WordSection2>
+
+<p class=bpuIntro>&nbsp;</p>
+
+<p class=bpuSponsor>Sponsored by:</p>
+
+<p class=bpuSponsor>Senator  ANTHONY M. BUCCO</p>
+
+<p class=bpuSponsor>District 25 (Morris and Passaic)</p>
+
+<p class=bpuSponsor>Senator  LATHAM TIVER</p>
+
+<p class=bpuSponsor>District 8 (Atlantic and Burlington)</p>
+
+<p class=bpuSponsor>&nbsp;</p>
+
+<p class=bpuSponsor>Co-Sponsored by:</p>
+
+<p class=bpuSponsor>Senator Henry</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=bpuSponsor>&nbsp;</p>
+
+<p class=bpuSponsor>&nbsp;</p>
+
+<p class=bpuSponsor>SYNOPSIS</p>
+
+<p class=bpuNormText>     Proposes constitutional amendment to dedicate certain
+revenues for State transportation system. </p>
+
+<p class=bpuNormText>&nbsp;</p>
+
+<p class=bpuSponsor>CURRENT VERSION OF TEXT </p>
+
+<p class=bpuNormText>     As introduced.</p>
+
+<p class=bpuNormText>   </p>
+
+</div>
+
+<span style='font-size:12.0pt;line-height:120%;font-family:"Times New Roman",serif;
+letter-spacing:.2pt'><br clear=all style='page-break-before:always'>
+</span>
+
+<div class=WordSection3>
+
+<p class=HangingAnAct style='line-height:150%'><span class=BillHead>A
+Concurrent Resolution</span><span class=HangingAnActChar> proposing to amend
+Article VIII, Section II, paragraph 4 of the Constitution of the State of New
+Jersey.</span></p>
+
+<p class=MsoNormal style='line-height:150%'>&nbsp;</p>
+
+<p class=MsoNormal style='line-height:150%'>     <span class=BillHeading2>Be It
+Resolved </span><span class=BillLanguage>by the Senate of the State of New
+Jersey (the General Assembly concurring):</span></p>
+
+<p class=MsoNormal style='line-height:150%'>&nbsp;</p>
+
+<p class=MsoNormal style='line-height:150%'>     1.    The following proposed
+amendment to the Constitution of the State of New Jersey is hereby agreed to:</p>
+
+<p class=MsoNormal style='line-height:150%'><span class=BillLanguage>&nbsp;</span></p>
+
+<p class=MsoNormal align=center style='text-align:center;line-height:150%'>PROPOSED
+AMENDMENT</p>
+
+<p class=MsoNormal style='line-height:150%'>&nbsp;</p>
+
+<p class=MsoNormal style='line-height:150%'>     Amend Article VIII, Section
+II, <span style='color:black'>paragraph 4 to read as follows:</span></p>
+
+<p class=MsoNormal style='line-height:150%'><span style='color:black'>     4.    There
+shall be credited to a special account in the General Fund:</span></p>
+
+<p class=MsoNormal style='line-height:150%'><span style='color:black'>     (a)   for
+each State fiscal year commencing on and after July 1, 2007 through the State
+fiscal year commencing on July 1, 2015 an amount equivalent to the revenue
+derived from $0.105 per gallon from the tax imposed on the sale of motor fuels
+pursuant to chapter 39 of Title 54 of the Revised Statutes, and for each State
+fiscal year thereafter, an amount equivalent to all revenue derived from the
+collection of the tax imposed on the sale of motor fuels pursuant to chapter 39
+of Title 54 of the Revised Statutes or any other subsequent law of similar
+effect;</span></p>
+
+<p class=MsoNormal style='line-height:150%'><span style='color:black'>     (b)   for
+the State fiscal year 2001 an amount not less than $100,000,000 derived from
+the State revenues collected from the tax on the gross receipts of the sale of
+petroleum products imposed pursuant to P.L.1990, c.42 (C.54:15B-1 et seq.) as
+amended and supplemented, or any other subsequent law of similar effect, for
+each State fiscal year from State fiscal year 2002 through State fiscal year
+2016 an amount not less than $200,000,000 derived from those revenues, and for
+each State fiscal year thereafter, an amount equivalent to all revenue derived
+from the collection of the tax on the gross receipts of the sale of petroleum
+products imposed pursuant to P.L.1990, c.42 (C.54:15B-1 et seq.) as amended and
+supplemented, or any other subsequent law of similar effect; </span><b><span
+style='font-family:"Albertus Extra Bold",sans-serif;color:black'>[</span></b><span
+style='color:black'>and</span><b><span style='font-family:"Albertus Extra Bold",sans-serif'>]</span></b></p>
+
+<p class=MsoNormal style='line-height:150%'><span style='color:black'>     (c)   for
+the State fiscal year 2002 an amount not less than $80,000,000 from the State
+revenue collected from the State tax imposed under the &quot;Sales and Use Tax
+Act,&quot; pursuant to P.L.1966, c.30 (C.54:32B-1 et seq.), as amended and
+supplemented, or any other subsequent law of similar effect, for the State
+fiscal year 2003 an amount not less than $140,000,000 from those revenues, and
+for each State fiscal year thereafter an amount not less than $200,000,000 from
+those revenues; provided, however, the dedication and use of such revenues as
+provided in this paragraph shall be subject and subordinate to (a) all
+appropriations of revenues from such taxes made by laws enacted on or before
+December 7, 2006 in accordance with Article VIII, Section II, paragraph 3 of
+the State Constitution in order to provide the ways and means to pay the
+principal and interest on bonds of the State presently outstanding or
+authorized to be issued under such laws or (b) any other use of those revenues
+enacted into law on or before December 7, 2006<u>;</u></span></p>
+
+<p class=MsoNormal style='line-height:150%'><span style='color:black'>     <u>(d)   in
+addition to the amounts required pursuant to subsection (c) of this paragraph,
+in any State fiscal year in which a tax is imposed on the receipts from the sale
+of electric vehicles under the &quot;Sales and Use Tax Act,&quot; pursuant to
+P.L.1966, c.30 (C.54:32B-1 et seq.), as amended and supplemented, or any other
+subsequent law of similar effect, an amount equivalent to the amount of revenue
+annually derived from the tax imposed on the receipts from the sale of electric
+vehicles up to $100,000,000; and</u></span></p>
+
+<p class=MsoNormal style='line-height:150%'><span style='color:black'>     <u>(e)   in
+any State fiscal year in which an additional motor vehicle registration fee is imposed
+only on electric vehicles, as may be provided by law, an amount equivalent to the
+amount of revenue annually derived from the additional registration fee</u>.  These
+amounts shall be appropriated from time to time by the Legislature, only for
+the purposes of paying or financing the cost of planning, acquisition,
+engineering, construction, reconstruction, repair and rehabilitation of the
+transportation system in this State and it shall not be competent for the
+Legislature to borrow, appropriate or use these amounts or any part thereof for
+any other purpose, under any pretense whatever.</span></p>
+
+<p class=MsoNormal style='line-height:150%'><span style='letter-spacing:0pt'>(cf:
+Art.VIII, Sec.II, par.4, effective December 8, 2016)</span></p>
+
+<p class=MsoNormal style='line-height:150%'>&nbsp;</p>
+
+<p class=MsoNormal style='line-height:150%'>     2. When this proposed
+amendment to the Constitution is finally agreed to pursuant to Article IX,
+paragraph 1 of the Constitution, it shall be submitted to the people at the
+next general election occurring more than three months after the final
+agreement and shall be published at least once in at least one newspaper of
+each county designated by the President of the Senate, the Speaker of the General
+Assembly and the Secretary of State, not less than three months prior to the
+general election.</p>
+
+<p class=MsoNormal style='line-height:150%'>&nbsp;</p>
+
+<p class=MsoNormal style='line-height:150%'>     3. This proposed amendment to
+the Constitution shall be submitted to the people at that election in the
+following manner and form:</p>
+
+<p class=MsoNormal style='line-height:150%'>     There shall be printed on each
+official ballot to be used at the general election, the following:</p>
+
+<p class=MsoNormal style='line-height:150%'>     a. In every municipality in
+which voting machines are not used, a legend which shall immediately precede
+the question as follows:</p>
+
+<p class=MsoNormal style='line-height:150%'>     If you favor the proposition
+printed below make a cross (X), plus (+), or check (<span class=charMarlett>a</span><span
+class=11ptChar>) in the square opposite the word &quot;Yes.&quot; If you are
+opposed thereto make a cross (X), plus (+) or check (</span><span
+class=charMarlett>a</span><span class=11ptChar>) in the square opposite the
+word &quot;No.&quot;</span></p>
+
+<p class=MsoNormal style='line-height:150%'><span class=11ptChar>     b. In
+every municipality the following question:</span></p>
+
+<p class=MsoNormal style='line-height:150%'><span class=11ptChar>&nbsp;</span></p>
+
+<table class=MsoTableGrid border=1 cellspacing=0 cellpadding=0
+ style='margin-left:5.75pt;border-collapse:collapse;border:none'>
+ <tr style='page-break-inside:avoid;height:.4in'>
+  <td width=43 valign=top style='width:.45in;border:solid windowtext 1.0pt;
+  border-bottom:none;padding:0in 5.75pt 0in 5.75pt;height:.4in'>
+  <p class=MsoNormal style='line-height:150%'>&nbsp;</p>
+  </td>
+  <td width=72 valign=top style='width:.75in;border-top:solid windowtext 1.0pt;
+  border-left:none;border-bottom:none;border-right:solid windowtext 1.0pt;
+  padding:0in 5.75pt 0in 5.75pt;height:.4in'>
+  <p class=MsoNormal style='line-height:150%'>&nbsp;</p>
+  </td>
+  <td width=315 valign=top style='width:236.15pt;border-top:solid windowtext 1.0pt;
+  border-left:none;border-bottom:none;border-right:solid windowtext 1.0pt;
+  padding:2.9pt 5.75pt 0in 5.75pt;height:.4in'>
+  <p class=MsoNormal align=center style='text-align:center;line-height:150%'>CONSTITUTIONAL
+  AMENDMENT DEDICATING FUNDS FOR STATE TRANSPORTATION SYSTEM</p>
+  </td>
+ </tr>
+ <tr style='height:23.05pt'>
+  <td width=43 valign=top style='width:.45in;border:solid windowtext 1.0pt;
+  border-top:none;padding:0in 5.75pt 0in 5.75pt;height:23.05pt'>
+  <p class=MsoNormal style='line-height:150%'>&nbsp;</p>
+  </td>
+  <td width=72 style='width:.75in;border-top:none;border-left:none;border-bottom:
+  solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;padding:0in 5.75pt 0in 5.75pt;
+  height:23.05pt'>
+  <p class=MsoNormal align=center style='text-align:center;line-height:150%'><span
+  style='font-size:11.0pt;line-height:150%'>YES</span></p>
+  </td>
+  <td width=315 valign=top style='width:236.15pt;border-top:none;border-left:
+  none;border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
+  padding:0in 5.75pt 0in 5.75pt;height:23.05pt'>
+  <p class=MsoNormal style='line-height:150%'>     Do you approve amending the
+  State Constitution to dedicate certain revenues to the State’s transportation
+  trust fund account?    The transportation trust fund account is an account in
+  the State’s General Fund that contains funds used only for the planning,
+  construction, and repair of the transportation system in this State.</p>
+  <p class=MsoNormal style='line-height:150%'>     This amendment dedicates an
+  amount equal to the amount annually collected from a tax imposed on the sale
+  of electric vehicles, up to $100 million, to the transportation trust fund
+  account.  The dedication would only occur during a fiscal year where there is
+  a tax imposed on the sale of electric vehicles.</p>
+  <p class=MsoNormal style='line-height:150%'>     This amendment also
+  dedicates an amount equal to the amount annually collected from an additional
+  fee imposed on the registration of electric vehicles to the transportation
+  trust fund account.  The dedication would only occur during a fiscal year
+  where there is an additional fee imposed on the registration of electric
+  vehicles.  </p>
+  <p class=MsoNormal style='line-height:150%'>     The dedicated funds would be
+  used annually to support the transportation system in this State.</p>
+  <p class=MsoNormal style='line-height:150%'>     The amendment would not
+  impose a new sales tax or additional registration fee on electric vehicles. 
+  Rather, if the State enacts a sales tax or registration fee on electric
+  vehicles, the amendment would require certain amount of revenue collected
+  from the tax or fee to be used for transportation purposes.</p>
+  </td>
+ </tr>
+</table>
+
+<span style='font-size:12.0pt;line-height:150%;font-family:"Times New Roman",serif;
+letter-spacing:.2pt'><br clear=all style='page-break-before:always'>
+</span>
+
+<p class=MsoNormal style='line-height:150%'>&nbsp;</p>
+
+<table class=MsoTableGrid border=1 cellspacing=0 cellpadding=0
+ style='margin-left:5.75pt;border-collapse:collapse;border:none'>
+ <tr style='height:23.05pt'>
+  <td width=43 valign=top style='width:.45in;border:solid windowtext 1.0pt;
+  border-bottom:none;padding:0in 5.75pt 0in 5.75pt;height:23.05pt'>
+  <p class=MsoNormal style='line-height:150%'>&nbsp;</p>
+  </td>
+  <td width=72 valign=top style='width:.75in;border-top:solid windowtext 1.0pt;
+  border-left:none;border-bottom:none;border-right:solid windowtext 1.0pt;
+  padding:0in 5.75pt 0in 5.75pt;height:23.05pt'>
+  <p class=MsoNormal style='line-height:150%'>&nbsp;</p>
+  </td>
+  <td width=315 style='width:236.15pt;border-top:solid windowtext 1.0pt;
+  border-left:none;border-bottom:none;border-right:solid windowtext 1.0pt;
+  padding:0in 5.75pt 0in 5.75pt;height:23.05pt'>
+  <p class=MsoNormal align=center style='text-align:center;line-height:150%'>INTERPRETIVE
+  STATEMENT</p>
+  </td>
+ </tr>
+ <tr style='height:23.05pt'>
+  <td width=43 valign=top style='width:.45in;border:solid windowtext 1.0pt;
+  border-top:none;padding:0in 5.75pt 0in 5.75pt;height:23.05pt'>
+  <p class=MsoNormal style='line-height:150%'>&nbsp;</p>
+  </td>
+  <td width=72 valign=bottom style='width:.75in;border-top:none;border-left:
+  none;border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
+  padding:0in 5.75pt 0in 5.75pt;height:23.05pt'>
+  <p class=MsoNormal align=center style='text-align:center;line-height:150%'><span
+  style='font-size:11.0pt;line-height:150%'>&nbsp;</span></p>
+  <p class=MsoNormal align=center style='text-align:center;line-height:150%'><span
+  style='font-size:11.0pt;line-height:150%'>&nbsp;</span></p>
+  <p class=MsoNormal align=center style='text-align:center;line-height:150%'><span
+  style='font-size:11.0pt;line-height:150%'>&nbsp;</span></p>
+  <p class=MsoNormal align=center style='text-align:center;line-height:150%'><span
+  style='font-size:11.0pt;line-height:150%'>&nbsp;</span></p>
+  <p class=MsoNormal align=center style='text-align:center;line-height:150%'><span
+  style='font-size:11.0pt;line-height:150%'>&nbsp;</span></p>
+  <p class=MsoNormal align=center style='text-align:center;line-height:150%'><span
+  style='font-size:11.0pt;line-height:150%'>NO</span></p>
+  <p class=MsoNormal align=center style='text-align:center;line-height:150%'><span
+  style='font-size:11.0pt;line-height:150%'>&nbsp;</span></p>
+  <p class=MsoNormal align=center style='text-align:center;line-height:150%'><span
+  style='font-size:11.0pt;line-height:150%'>&nbsp;</span></p>
+  <p class=MsoNormal align=center style='text-align:center;line-height:150%'><span
+  style='font-size:11.0pt;line-height:150%'>&nbsp;</span></p>
+  <p class=MsoNormal align=center style='text-align:center;line-height:150%'><span
+  style='font-size:11.0pt;line-height:150%'>&nbsp;</span></p>
+  <p class=MsoNormal align=center style='text-align:center;line-height:150%'><span
+  style='font-size:11.0pt;line-height:150%'>&nbsp;</span></p>
+  <p class=MsoNormal align=center style='text-align:center;line-height:150%'><span
+  style='font-size:11.0pt;line-height:150%'>&nbsp;</span></p>
+  <p class=MsoNormal align=center style='text-align:center;line-height:150%'><span
+  style='font-size:11.0pt;line-height:150%'>&nbsp;</span></p>
+  <p class=MsoNormal align=center style='text-align:center;line-height:150%'><span
+  style='font-size:11.0pt;line-height:150%'>&nbsp;</span></p>
+  <p class=MsoNormal align=center style='text-align:center;line-height:150%'><span
+  style='font-size:11.0pt;line-height:150%'>&nbsp;</span></p>
+  <p class=MsoNormal align=center style='text-align:center;line-height:150%'><span
+  style='font-size:11.0pt;line-height:150%'>&nbsp;</span></p>
+  <p class=MsoNormal align=center style='text-align:center;line-height:150%'><span
+  style='font-size:11.0pt;line-height:150%'>&nbsp;</span></p>
+  <p class=MsoNormal align=center style='text-align:center;line-height:150%'><span
+  style='font-size:11.0pt;line-height:150%'>&nbsp;</span></p>
+  <p class=MsoNormal align=center style='text-align:center;line-height:150%'><span
+  style='font-size:11.0pt;line-height:150%'>&nbsp;</span></p>
+  <p class=MsoNormal style='line-height:150%'><span style='font-size:11.0pt;
+  line-height:150%'>&nbsp;</span></p>
+  </td>
+  <td width=315 valign=top style='width:236.15pt;border-top:none;border-left:
+  none;border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
+  padding:0in 5.75pt 0in 5.75pt;height:23.05pt'>
+  <p class=MsoNormal style='line-height:150%'>     This amendment dedicates certain
+  amounts of revenues from a tax imposed on the sale of electric vehicles, and
+  from an additional fee imposed on the registration of electric vehicles, to
+  the transportation trust fund account.  The transportation trust fund account
+  is an account in the State’s General Fund that contains funds used only for
+  the planning, construction, and repair of the transportations system in this
+  State.</p>
+  <p class=MsoNormal style='line-height:150%'>     If the State imposes a tax
+  on the sale of electric vehicles, the amendment requires that an amount equal
+  to the amount annually collected from the tax, up to $100 million, be
+  credited to the account.</p>
+  <p class=MsoNormal style='line-height:150%'>     If the State imposes an
+  additional fee on the registration of electric vehicles, the amendment
+  requires that an amount equal to the amount annually collected from the fee
+  be credited to the account.</p>
+  <p class=MsoNormal style='line-height:150%'>     The amendment requires that
+  the funds credited to the account be dedicated solely for transportation
+  purposes.</p>
+  <p class=MsoNormal style='line-height:150%'>     The amendment would not
+  require the State to impose a sales tax on electric vehicles.  </p>
+  <p class=MsoNormal style='line-height:150%'>     The amendment would not
+  require the State to impose an additional registration fee on electric
+  vehicles.</p>
+  <p class=MsoNormal style='line-height:150%'>     The amendment would not change
+  the standard registration fees imposed on all motor vehicles.</p>
+  </td>
+ </tr>
+</table>
+
+<p class=MsoNormal style='line-height:150%'><span class=11ptChar>&nbsp;</span></p>
+
+<p class=MsoNormal style='line-height:150%'>&nbsp;</p>
+
+<p class=MsoNormal align=center style='text-align:center;line-height:150%'>STATEMENT</p>
+
+<p class=MsoNormal style='line-height:150%'>&nbsp;</p>
+
+<p class=MsoNormal style='line-height:150%'>     This concurrent resolution
+would amend the State Constitution to dedicate certain additional revenues to
+the Transportation Trust Fund (TTF).  As required under the State Constitution,
+all revenues deposited into the TTF may only be used to support the cost of
+planning, acquisition, engineering, construction, reconstruction, repair and
+rehabilitation of the transportation system in this State.</p>
+
+<p class=MsoNormal style='line-height:150%'>     Specifically, during any
+fiscal year in which a tax is imposed under the “Sales and Use Tax Act” on
+receipts from the sale of electric vehicles, this constitutional amendment would
+require an amount equivalent to the amount annually derived from the tax, up to
+$100 million, be deposited into the TTF.  Additionally, during any fiscal year
+in which an additional motor vehicle registration fee is imposed on electric
+vehicles, this constitutional amendment would require an amount equivalent to
+the amount of revenue annually derived from the additional registration fee be
+deposited into the TTF.</p>
+
+<p class=MsoNormal style='line-height:150%'>     This constitutional amendment would
+not require the State to impose a new tax or fee on electric vehicles, nor
+would it change the standard registration fee that is currently imposed on
+non-electric motor vehicles.  Rather, if the State were to impose a sales tax
+on electric vehicles or an additional registration fee on electric vehicles,
+the amendment would require certain amounts of these revenues to be used for
+transportation purposes.</p>
+
+</div>
+
+</body>
+
+</html>

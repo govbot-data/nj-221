@@ -1,0 +1,747 @@
+<html>
+
+<head>
+<meta http-equiv=Content-Type content="text/html; charset=windows-1252">
+<meta name=Generator content="Microsoft Word 15 (filtered)">
+<title>A613</title>
+<style>
+<!--
+ /* Font Definitions */
+ @font-face
+	{font-family:"Cambria Math";
+	panose-1:2 4 5 3 5 4 6 3 2 4;}
+@font-face
+	{font-family:"Albertus Extra Bold";
+	panose-1:2 14 8 2 4 3 4 2 2 4;}
+@font-face
+	{font-family:Marlett;
+	panose-1:0 0 0 0 0 0 0 0 0 0;}
+@font-face
+	{font-family:Tahoma;
+	panose-1:2 11 6 4 3 5 4 4 2 4;}
+@font-face
+	{font-family:Times;
+	panose-1:2 2 6 3 6 4 5 2 3 4;}
+@font-face
+	{font-family:Albertus;
+	panose-1:0 0 0 0 0 0 0 0 0 0;}
+@font-face
+	{font-family:"Segoe UI";
+	panose-1:2 11 5 2 4 2 4 2 2 3;}
+ /* Style Definitions */
+ p.MsoNormal, li.MsoNormal, div.MsoNormal
+	{margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	line-height:120%;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	letter-spacing:.2pt;}
+p.MsoHeader, li.MsoHeader, div.MsoHeader
+	{margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;}
+p.MsoFooter, li.MsoFooter, div.MsoFooter
+	{margin:0in;
+	margin-bottom:.0001pt;
+	font-size:9.0pt;
+	font-family:"Times New Roman",serif;
+	font-weight:bold;}
+p.MsoDocumentMap, li.MsoDocumentMap, div.MsoDocumentMap
+	{margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	background:navy;
+	font-size:12.0pt;
+	font-family:"Tahoma",sans-serif;}
+p.MsoAcetate, li.MsoAcetate, div.MsoAcetate
+	{mso-style-link:"Balloon Text Char";
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	font-size:9.0pt;
+	font-family:"Segoe UI",sans-serif;
+	letter-spacing:.2pt;}
+p.FronterPage, li.FronterPage, div.FronterPage
+	{mso-style-name:FronterPage;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	font-size:10.0pt;
+	font-family:"Times New Roman",serif;}
+span.Para10pt
+	{mso-style-name:Para10pt;
+	font-family:"Times New Roman",serif;}
+p.PrefileFronterTitle, li.PrefileFronterTitle, div.PrefileFronterTitle
+	{mso-style-name:PrefileFronterTitle;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:center;
+	font-size:17.0pt;
+	font-family:"Times New Roman",serif;
+	letter-spacing:.2pt;}
+p.StylePrefileFronterTitleLeft, li.StylePrefileFronterTitleLeft, div.StylePrefileFronterTitleLeft
+	{mso-style-name:"Style PrefileFronterTitle + Left";
+	margin-top:0in;
+	margin-right:-.2in;
+	margin-bottom:0in;
+	margin-left:0in;
+	margin-bottom:.0001pt;
+	font-size:17.0pt;
+	font-family:"Times New Roman",serif;
+	letter-spacing:.2pt;}
+span.BillHead
+	{mso-style-name:BillHead;
+	font-family:"Times New Roman",serif;
+	font-variant:small-caps;
+	font-weight:bold;}
+span.BillHeading2
+	{mso-style-name:BillHeading2;
+	font-family:"Times New Roman",serif;
+	font-variant:small-caps;
+	font-weight:bold;}
+span.BillLanguage
+	{mso-style-name:BillLanguage;
+	font-family:"Times New Roman",serif;
+	font-style:italic;}
+p.HangingAnAct, li.HangingAnAct, div.HangingAnAct
+	{mso-style-name:HangingAnAct;
+	mso-style-link:"HangingAnAct Char";
+	margin-top:0in;
+	margin-right:0in;
+	margin-bottom:0in;
+	margin-left:.2in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	text-indent:-.2in;
+	line-height:120%;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	letter-spacing:.2pt;}
+span.HangingAnActChar
+	{mso-style-name:"HangingAnAct Char";
+	mso-style-link:HangingAnAct;
+	letter-spacing:.2pt;}
+span.11ptChar
+	{mso-style-name:11ptChar;
+	font-family:"Times New Roman",serif;}
+span.BillHeadUnBold
+	{mso-style-name:BillHeadUnBold;
+	font-family:"Times New Roman",serif;
+	font-variant:small-caps;}
+p.bpuBill, li.bpuBill, div.bpuBill
+	{mso-style-name:bpuBill;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:center;
+	line-height:120%;
+	font-size:26.0pt;
+	font-family:"Times New Roman",serif;
+	font-weight:bold;}
+p.bpuHeadSpon, li.bpuHeadSpon, div.bpuHeadSpon
+	{mso-style-name:bpuHeadSpon;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:center;
+	line-height:120%;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;}
+span.bpuHeadSponChar
+	{mso-style-name:bpuHeadSponChar;
+	font-family:"Times New Roman",serif;
+	font-weight:bold;}
+p.bpuIntro, li.bpuIntro, div.bpuIntro
+	{mso-style-name:bpuIntro;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:center;
+	line-height:120%;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;}
+p.bpuLegislature, li.bpuLegislature, div.bpuLegislature
+	{mso-style-name:bpuLegislature;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:center;
+	line-height:120%;
+	font-size:24.0pt;
+	font-family:"Times New Roman",serif;
+	font-weight:bold;}
+p.bpuNormText, li.bpuNormText, div.bpuNormText
+	{mso-style-name:bpuNormText;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	line-height:120%;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;}
+p.bpuReprint, li.bpuReprint, div.bpuReprint
+	{mso-style-name:bpuReprint;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:center;
+	line-height:120%;
+	font-size:22.0pt;
+	font-family:"Times New Roman",serif;
+	letter-spacing:.2pt;}
+p.bpuSponsor, li.bpuSponsor, div.bpuSponsor
+	{mso-style-name:bpuSponsor;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	line-height:120%;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	font-weight:bold;}
+p.bpuState, li.bpuState, div.bpuState
+	{mso-style-name:bpuState;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:center;
+	line-height:120%;
+	font-size:32.0pt;
+	font-family:"Arial",sans-serif;
+	font-weight:bold;}
+span.charMarlett
+	{mso-style-name:charMarlett;
+	font-family:Marlett;}
+p.ElevenPt, li.ElevenPt, div.ElevenPt
+	{mso-style-name:ElevenPt;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	font-size:11.0pt;
+	font-family:"Times New Roman",serif;}
+p.FronterPage12pt, li.FronterPage12pt, div.FronterPage12pt
+	{mso-style-name:FronterPage12pt;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;}
+p.FronterPageBillHeading, li.FronterPageBillHeading, div.FronterPageBillHeading
+	{mso-style-name:FronterPageBillHeading;
+	margin-top:0in;
+	margin-right:0in;
+	margin-bottom:0in;
+	margin-left:.2in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	text-indent:-.2in;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	font-variant:small-caps;}
+p.FronterPageNOCAPS, li.FronterPageNOCAPS, div.FronterPageNOCAPS
+	{mso-style-name:FronterPageNOCAPS;
+	margin-top:0in;
+	margin-right:0in;
+	margin-bottom:0in;
+	margin-left:.2in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	text-indent:-.2in;
+	font-size:12.0pt;
+	font-family:"Times",serif;}
+p.FronterPageTBox2, li.FronterPageTBox2, div.FronterPageTBox2
+	{mso-style-name:FronterPageTBox2;
+	margin:0in;
+	margin-bottom:.0001pt;
+	font-size:10.0pt;
+	font-family:"Times New Roman",serif;}
+p.FronterPageTextBox, li.FronterPageTextBox, div.FronterPageTextBox
+	{mso-style-name:FronterPageTextBox;
+	margin:0in;
+	margin-bottom:.0001pt;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	font-weight:bold;}
+p.FronterSameAs, li.FronterSameAs, div.FronterSameAs
+	{mso-style-name:FronterSameAs;
+	margin:0in;
+	margin-bottom:.0001pt;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;}
+p.Pg2Footer, li.Pg2Footer, div.Pg2Footer
+	{mso-style-name:Pg2Footer;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	font-size:8.0pt;
+	font-family:"Times New Roman",serif;
+	font-weight:bold;}
+span.Style10pt
+	{mso-style-name:"Style 10 pt";
+	font-family:"Times New Roman",serif;}
+p.StyleFronterPage11pt, li.StyleFronterPage11pt, div.StyleFronterPage11pt
+	{mso-style-name:"Style FronterPage + 11 pt";
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;}
+p.StyleFronterPageLoweredby3pt, li.StyleFronterPageLoweredby3pt, div.StyleFronterPageLoweredby3pt
+	{mso-style-name:"Style FronterPage + Lowered by  3 pt";
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	font-size:10.0pt;
+	font-family:"Times New Roman",serif;
+	position:relative;
+	top:3.0pt;}
+p.StyleFronterSameAsPatternSolid100White, li.StyleFronterSameAsPatternSolid100White, div.StyleFronterSameAsPatternSolid100White
+	{mso-style-name:"Style FronterSameAs + Pattern\: Solid \(100%\) \(White\)";
+	margin:0in;
+	margin-bottom:.0001pt;
+	background:white;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;}
+p.Style1, li.Style1, div.Style1
+	{mso-style-name:Style1;
+	margin-top:0in;
+	margin-right:0in;
+	margin-bottom:0in;
+	margin-left:.5in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	font-size:10.0pt;
+	font-family:"Times New Roman",serif;}
+span.Whereas
+	{mso-style-name:Whereas;
+	font-family:"Times New Roman",serif;
+	font-variant:small-caps;
+	font-weight:bold;}
+p.bpuWpGraphic, li.bpuWpGraphic, div.bpuWpGraphic
+	{mso-style-name:bpuWpGraphic;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:center;
+	line-height:120%;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	letter-spacing:.2pt;}
+span.LeftBrackt
+	{mso-style-name:LeftBrackt;
+	font-family:"Albertus Extra Bold",sans-serif;
+	font-weight:bold;}
+span.RightBrackt
+	{mso-style-name:RightBrackt;
+	font-family:"Albertus Extra Bold",sans-serif;
+	font-weight:bold;}
+span.Superscript
+	{mso-style-name:Superscript;
+	font-family:"Albertus",sans-serif;
+	font-weight:bold;
+	vertical-align:super;}
+p.sponUdate, li.sponUdate, div.sponUdate
+	{mso-style-name:sponUdate;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:center;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	font-weight:bold;}
+span.BoldItal
+	{mso-style-name:BoldItal;
+	font-weight:bold;
+	font-style:italic;}
+p.amendfooter, li.amendfooter, div.amendfooter
+	{mso-style-name:amendfooter;
+	margin:0in;
+	margin-bottom:.0001pt;
+	font-size:9.0pt;
+	font-family:"Times New Roman",serif;
+	font-weight:bold;}
+p.HangingSup, li.HangingSup, div.HangingSup
+	{mso-style-name:HangingSup;
+	margin-top:0in;
+	margin-right:0in;
+	margin-bottom:0in;
+	margin-left:.2in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	text-indent:-.2in;
+	line-height:120%;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	letter-spacing:.2pt;}
+p.HangingTableBottom, li.HangingTableBottom, div.HangingTableBottom
+	{mso-style-name:HangingTableBottom;
+	margin-top:0in;
+	margin-right:1.0in;
+	margin-bottom:0in;
+	margin-left:.8in;
+	margin-bottom:.0001pt;
+	text-indent:-.8in;
+	line-height:120%;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	letter-spacing:.2pt;}
+p.HangingTableTop, li.HangingTableTop, div.HangingTableTop
+	{mso-style-name:HangingTableTop;
+	margin-top:0in;
+	margin-right:.5in;
+	margin-bottom:0in;
+	margin-left:.8in;
+	margin-bottom:.0001pt;
+	text-indent:-.8in;
+	line-height:120%;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	letter-spacing:.2pt;}
+span.BalloonTextChar
+	{mso-style-name:"Balloon Text Char";
+	mso-style-link:"Balloon Text";
+	font-family:"Segoe UI",sans-serif;
+	letter-spacing:.2pt;}
+.MsoChpDefault
+	{font-size:10.0pt;}
+ /* Page Definitions */
+ @page WordSection1
+	{size:8.5in 14.0in;
+	margin:1.5in 1.0in 1.0in 1.0in;}
+div.WordSection1
+	{page:WordSection1;}
+@page WordSection2
+	{size:8.5in 14.0in;
+	margin:1.5in 113.75pt 1.0in 113.75pt;}
+div.WordSection2
+	{page:WordSection2;}
+@page WordSection3
+	{size:8.5in 14.0in;
+	margin:1.0in 1.75in 1.2in 2.0in;}
+div.WordSection3
+	{page:WordSection3;}
+-->
+</style>
+
+</head>
+
+<body lang=EN-US>
+
+<div class=WordSection1>
+
+<p class=bpuBill><a name=bpuFrontPg></a>ASSEMBLY, No. 613 </p>
+
+<p class=bpuWpGraphic></p>
+
+<p class=bpuState>STATE OF NEW JERSEY</p>
+
+<p class=bpuLegislature>221st LEGISLATURE</p>
+
+<p class=bpuWpGraphic>  </p>
+
+<p class=bpuIntro>PRE-FILED FOR INTRODUCTION IN THE 2024 SESSION</p>
+
+<p class=bpuIntro>&nbsp;</p>
+
+</div>
+
+<span style='font-size:12.0pt;line-height:120%;font-family:"Times New Roman",serif'><br
+clear=all style='page-break-before:auto'>
+</span>
+
+<div class=WordSection2>
+
+<p class=bpuIntro>&nbsp;</p>
+
+<p class=bpuSponsor>Sponsored by:</p>
+
+<p class=bpuSponsor>Assemblywoman  SHAVONDA E. SUMTER</p>
+
+<p class=bpuSponsor>District 35 (Bergen and Passaic)</p>
+
+<p class=bpuSponsor>Assemblywoman  VERLINA REYNOLDS-JACKSON</p>
+
+<p class=bpuSponsor>District 15 (Hunterdon and Mercer)</p>
+
+<p class=bpuSponsor>&nbsp;</p>
+
+<p class=bpuSponsor>Co-Sponsored by:</p>
+
+<p class=bpuSponsor>Assemblymen Venezia and Rodriguez</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=bpuSponsor>&nbsp;</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=bpuSponsor>&nbsp;</p>
+
+<p class=bpuSponsor>SYNOPSIS</p>
+
+<p class=bpuNormText>     Requires certain corporations to appoint women to
+board of directors. </p>
+
+<p class=bpuNormText>&nbsp;</p>
+
+<p class=bpuSponsor>CURRENT VERSION OF TEXT </p>
+
+<p class=bpuNormText>     Introduced Pending Technical Review by Legislative
+Counsel.</p>
+
+<p class=bpuNormText>   </p>
+
+</div>
+
+<span style='font-size:10.0pt;font-family:"Times New Roman",serif'><br
+clear=all style='page-break-before:always'>
+</span>
+
+<div class=WordSection3>
+
+<p class=HangingAnAct style='line-height:150%'><span class=BillHead>An Act</span><span
+class=HangingAnActChar> </span>concerning appointments to corporate boards of
+directors and supplementing chapter 6 of Title 14A of the New Jersey Statutes.</p>
+
+<p class=HangingAnAct style='line-height:150%'><span class=HangingAnActChar>&nbsp;</span></p>
+
+<p class=MsoNormal style='line-height:150%'>     <span class=BillHeading2>Be It
+Enacted </span><span class=BillLanguage>by the Senate and General Assembly of
+the State of New Jersey:</span></p>
+
+<p class=MsoNormal style='line-height:150%'>&nbsp;</p>
+
+<p class=MsoNormal style='line-height:150%'>     1.    The Legislature finds
+and declares that:</p>
+
+<p class=MsoNormal style='line-height:150%'>     a.     Numerous independent
+studies have concluded that publicly held companies with women serving on their
+boards of directors perform significantly better and have higher reported
+earnings per share, higher average return on equity, stronger governance
+structures and transparency, improved stock performance, and higher net income
+growth.</p>
+
+<p class=MsoNormal style='line-height:150%'>     b.    Outside of the United
+States, other countries have addressed the lack of gender diversity on
+corporate boards by instituting quotas mandating 30 to 40 percent of seats to
+be held by women directors, including in Norway, which since 2003 requires 40
+percent female representation on corporate boards, and many other European
+nations, such as France, Germany, Iceland, the Netherlands, and Spain.</p>
+
+<p class=MsoNormal style='line-height:150%'>     c.     If measures are not
+taken to proactively increase the numbers of women serving on corporate boards,
+studies estimate that it will take 40 to 50 years to achieve gender parity
+among directors.  This research is supported by: a 2015 study conducted by the
+United States Government Accountability Office, which estimated that it could
+take more than 40 years for the numbers of women on boards to match men; the
+2017 Equilar Gender Diversity Index (GDI), which revealed that it will take
+nearly 40 years for the Russell 3000 companies nationwide to reach gender
+parity — the year 2055; and the fact that nearly one-half of the 75 largest
+IPOs from 2014 to 2016 went public with no women on their boards. </p>
+
+<p class=MsoNormal style='line-height:150%'>     d.    Further, several studies
+conclude that having three women on the board or in the highest executive
+ranks, rather than just one token woman or no women on the board, increases the
+effectiveness of boards by: creating an environment where women are no longer
+seen as outsiders and are able to influence the content and process of board
+discussions more substantially; positively affecting the level of organizational
+innovation within corporations; performing the best in profitability,
+productivity, and workforce engagement; having fewer governance-related
+controversies; and scoring even more highly, on average, on the organizational
+performance profile, than companies without women on the board. </p>
+
+<p class=MsoNormal style='line-height:150%'>     e.     According to one
+nonprofit which tracks women on corporate boards, nationally women hold only
+15.5 percent of the board seats.  New Jersey is a leader in the nation with 31
+Fortune 1000 companies based in the State having boards composed of at least
+20% female directors; however, a number of companies in New Jersey have no
+women on their boards. </p>
+
+<p class=MsoNormal style='line-height:150%'>     f.     More women directors
+serving on boards of directors of publicly held corporations will boost the New
+Jersey economy, improve opportunities for women in the workplace, and protect
+the value of corporations for shareholders and stockholders, including retirees
+in this State.</p>
+
+<p class=MsoNormal style='line-height:150%'>     g.    The Legislature
+therefore determines that it is in the public interest to encourage equitable
+and diverse gender representation on corporate boards of directors and in
+senior management positions of New Jersey companies.</p>
+
+<p class=MsoNormal style='line-height:150%'>&nbsp;</p>
+
+<p class=MsoNormal style='line-height:150%'>     2.    As used in P.L.    ,
+c.    (C.     ) (pending before the Legislature as this bill):</p>
+
+<p class=MsoNormal style='line-height:150%'>     “Female” means an individual
+who self-identifies her gender as a woman, without regard to the individual’s
+designated sex at birth.</p>
+
+<p class=MsoNormal style='line-height:150%'>     “Principal executive office”
+means the principal executive office according to the corporation’s Form 10-K
+reports filed with the Securities and Exchange Commission.</p>
+
+<p class=MsoNormal style='line-height:150%'>     “Publicly held domestic or
+foreign corporation” means a domestic or foreign corporation with outstanding
+shares listed on a major United States stock exchange.</p>
+
+<p class=MsoNormal style='line-height:150%'>&nbsp;</p>
+
+<p class=MsoNormal style='line-height:150%'>     3.    a.  By December 31, 2023,
+a publicly held domestic or foreign corporation whose principal executive
+office is located in this State shall have a minimum of one female director on
+its board. A corporation may increase the number of directors, pursuant to
+N.J.S.14A:6-2, on its board to comply with this section.</p>
+
+<p class=MsoNormal style='line-height:150%'>     b.    By December 31, 2025, a publicly
+held domestic or foreign corporation whose principal executive office is
+located in this State shall comply with the following:</p>
+
+<p class=MsoNormal style='line-height:150%'>     (1)   a corporation with six
+or more directors shall have a minimum of three female directors;</p>
+
+<p class=MsoNormal style='line-height:150%'>     (2)   a corporation with five
+directors shall have a minimum of two female directors; or</p>
+
+<p class=MsoNormal style='line-height:150%'>     (3)   a corporation with four
+or fewer directors shall have a minimum of one female director.</p>
+
+<p class=MsoNormal style='line-height:150%'>     c.     For the purpose of
+determining compliance with subsection a. or b. of this section, a publicly
+held domestic or foreign corporation whose principal executive office is
+located in this State shall file with the Secretary of State, on an annual
+basis, a list of all directors and each director’s term of service, and
+identify how many directors are female.</p>
+
+<p class=MsoNormal style='line-height:150%'>&nbsp;</p>
+
+<p class=MsoNormal style='line-height:150%'>     4.    A publicly held domestic
+or foreign corporation that violates the provisions of P.L.     , c.   
+(C.       ) (pending before the Legislature as this bill) shall be subject to
+the following penalties:</p>
+
+<p class=MsoNormal style='line-height:150%'>     a.     For each director seat
+required to be held by a female, pursuant to subsection a. or b. of section 3
+of P.L.      , c.    (C.        ) (pending before the Legislature as this
+bill), which is not held by a female during at least a portion of a calendar
+year, a corporation shall be subject to a civil penalty of $100,000 for a first
+violation and $300,000 for each subsequent violation.</p>
+
+<p class=MsoNormal style='line-height:150%'>     For the purposes of this
+subsection, a female director having held a seat for at least a portion of the
+year shall not be a violation.</p>
+
+<p class=MsoNormal style='line-height:150%'>     b.    For failure to file
+board member information in a timely manner with the Secretary of State
+pursuant to subsection c. of section 3 of P.L.     , c.    (C.       ) (pending
+before the Legislature as this bill), a corporation shall be subject to a civil
+penalty of $100,000.</p>
+
+<p class=MsoNormal style='line-height:150%'>     c.     Any fine collected by
+the Secretary of State pursuant to this section shall be used by the secretary
+to offset the cost of administering P.L.     , c.    (C.       ) (pending
+before the Legislature as this bill).</p>
+
+<p class=MsoNormal style='line-height:150%'>&nbsp;</p>
+
+<p class=MsoNormal style='line-height:150%'>     5.    a.  By July 1, 2023, the
+Secretary of State shall prepare and submit a report to the Governor and the
+Legislature, pursuant to section 2 of P.L.1991, c.164 (C.52:14-19.1), and
+publish the report on the Department of State Internet website documenting the
+number of publicly held domestic and foreign corporations whose principal
+executive office is located in this State and the number of female directors on
+each corporation’s board.</p>
+
+<p class=MsoNormal style='line-height:150%'>     b.    By March 1, 2024, and
+annually thereafter, the Secretary of State shall prepare and submit a report
+to the Governor and the Legislature, pursuant to section 2 of P.L.1991, c.164
+(C.52:14-19.1), and publish the report on the department’s Internet website
+regarding, at a minimum, all of the following:</p>
+
+<p class=MsoNormal style='line-height:150%'>     (1)   a list of publicly held domestic
+and foreign corporations subject to, and in compliance with, the requirements
+of subsection a. or b. of section 3 of P.L.     , c.    (C.       ) (pending
+before the Legislature as this bill) during at least one point during the
+preceding calendar year;</p>
+
+<p class=MsoNormal style='line-height:150%'>     (2)   the number of publicly
+held domestic and foreign corporations that moved their United States
+headquarters during the preceding calendar year to New Jersey from another
+state or from New Jersey to another state; and </p>
+
+<p class=MsoNormal style='line-height:150%'>     (3)   the number of domestic
+and foreign corporations that were subject to subsection a. or b. of section 3
+of P.L.     , c.    (C.       ) (pending before the Legislature as this bill)
+during the preceding year, but are no longer publicly traded.</p>
+
+<p class=MsoNormal style='line-height:150%'>&nbsp;</p>
+
+<p class=MsoNormal style='line-height:150%'>     6.    The Secretary of State
+shall adopt, pursuant to the “Administrative Procedure Act,” P.L.1968, c.410
+(C.52:14B-1 et seq.), rules and regulations to implement P.L.     , c.   
+(C.       ) (pending before the Legislature as this bill).  The rules and
+regulations shall set forth requirements for a publicly held domestic and
+foreign corporation to file board member information with the Secretary of
+State in a timely manner.</p>
+
+<p class=MsoNormal style='line-height:150%'>&nbsp;</p>
+
+<p class=MsoNormal style='line-height:150%'>     7.    This act shall take
+effect immediately.</p>
+
+<p class=MsoNormal style='line-height:150%'>&nbsp;</p>
+
+<p class=MsoNormal style='line-height:150%'>&nbsp;</p>
+
+<p class=MsoNormal align=center style='text-align:center;line-height:150%'>STATEMENT</p>
+
+<p class=MsoNormal style='line-height:150%'>&nbsp;</p>
+
+<p class=MsoNormal style='line-height:150%'>     This bill requires publicly
+held domestic and foreign corporations based in New Jersey to appoint women to
+their boards of directors, in order to increase gender diversity in corporate
+governing roles.  Research indicates that women serving on boards of directors
+of publicly held corporations will boost the economy, improve opportunities for
+women in the workplace, and improve the performance and protect the value of
+corporations for shareholders and stockholders, including retirees.</p>
+
+<p class=MsoNormal style='line-height:150%'>     Under the bill, a publicly
+held domestic or foreign corporation whose principal executive office is
+located in this State would be required to have a minimum of one female
+director on its board by December 31, 2023.  Additionally, by December 31, 2025
+a publicly held domestic or foreign corporation located in this State would be
+required to have a minimum of: one female director if the corporation has four
+or fewer directors; two female directors if the corporation has five directors;
+and at least three female directors if the corporation has six or more
+directors.  To determine compliance with this requirement, the bill requires a
+corporation to file with the Secretary of State a list of all of its directors
+and their terms of service and identify the number of directors that are
+female.</p>
+
+<p class=MsoNormal style='line-height:150%'>     The bill provides that a
+corporation that violates the bill is subject to the following penalties:
+$100,000 for a first violation and $300,000 for a subsequent violation for each
+director seat required to be held by a female which is not held by a female
+during at least a portion of a calendar year; and $100,000 for failure to file
+board member information with the Secretary of State in a timely manner.  Any
+fine collected would be used by the Secretary of State to offset the cost of
+administering the bill’s provisions.</p>
+
+<p class=MsoNormal style='line-height:150%'>     Additionally, the bill
+requires the Secretary of State to report, by July 1, 2023, the number of
+publicly held domestic and foreign corporations in this State and the number of
+female directors on each corporation’s board.  By March 1, 2024, and annually
+thereafter, the Secretary of State would report: (1) a list of corporations
+subject to, and in compliance with, the requirements of this bill; (2) the
+number of publicly held domestic and foreign corporations that moved their
+United States headquarters to New Jersey from another state or from New Jersey
+to another state; and (3) the number of corporations that were subject to the
+bill’s provisions during the preceding year, but are no longer publicly traded.</p>
+
+<p class=MsoNormal style='line-height:150%'>     This bill is similar to a
+California law to increase the gender diversity of corporate leadership, by
+requiring California-based publicly held corporations to appoint women to their
+boards of directors.  Other countries have also addressed the lack of gender
+diversity on corporate boards by instituting quotas mandating 30 to 40 percent
+of seats to be held by women directors, including in Norway, which since 2003
+requires 40 percent female representation on corporate boards, and many other
+European nations, such as France, Germany, Iceland, the Netherlands, and Spain.</p>
+
+</div>
+
+</body>
+
+</html>

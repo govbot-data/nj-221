@@ -1,0 +1,743 @@
+<html>
+
+<head>
+<meta http-equiv=Content-Type content="text/html; charset=windows-1252">
+<meta name=Generator content="Microsoft Word 15 (filtered)">
+<title>S1543</title>
+<style>
+<!--
+ /* Font Definitions */
+ @font-face
+	{font-family:"Cambria Math";
+	panose-1:2 4 5 3 5 4 6 3 2 4;}
+@font-face
+	{font-family:"Albertus Extra Bold";
+	panose-1:2 14 8 2 4 3 4 2 2 4;}
+@font-face
+	{font-family:Marlett;
+	panose-1:0 0 0 0 0 0 0 0 0 0;}
+@font-face
+	{font-family:Tahoma;
+	panose-1:2 11 6 4 3 5 4 4 2 4;}
+@font-face
+	{font-family:Times;
+	panose-1:2 2 6 3 6 4 5 2 3 4;}
+@font-face
+	{font-family:Albertus;
+	panose-1:0 0 0 0 0 0 0 0 0 0;}
+@font-face
+	{font-family:"Segoe UI";
+	panose-1:2 11 5 2 4 2 4 2 2 3;}
+ /* Style Definitions */
+ p.MsoNormal, li.MsoNormal, div.MsoNormal
+	{margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	line-height:120%;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	letter-spacing:.2pt;}
+p.MsoHeader, li.MsoHeader, div.MsoHeader
+	{margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;}
+p.MsoFooter, li.MsoFooter, div.MsoFooter
+	{margin:0in;
+	margin-bottom:.0001pt;
+	font-size:9.0pt;
+	font-family:"Times New Roman",serif;
+	font-weight:bold;}
+p.MsoDocumentMap, li.MsoDocumentMap, div.MsoDocumentMap
+	{margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	background:navy;
+	font-size:12.0pt;
+	font-family:"Tahoma",sans-serif;}
+p.MsoAcetate, li.MsoAcetate, div.MsoAcetate
+	{mso-style-link:"Balloon Text Char";
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	font-size:9.0pt;
+	font-family:"Segoe UI",sans-serif;
+	letter-spacing:.2pt;}
+p.FronterPage, li.FronterPage, div.FronterPage
+	{mso-style-name:FronterPage;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	font-size:10.0pt;
+	font-family:"Times New Roman",serif;}
+span.Para10pt
+	{mso-style-name:Para10pt;
+	font-family:"Times New Roman",serif;}
+p.PrefileFronterTitle, li.PrefileFronterTitle, div.PrefileFronterTitle
+	{mso-style-name:PrefileFronterTitle;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:center;
+	font-size:17.0pt;
+	font-family:"Times New Roman",serif;
+	letter-spacing:.2pt;}
+p.StylePrefileFronterTitleLeft, li.StylePrefileFronterTitleLeft, div.StylePrefileFronterTitleLeft
+	{mso-style-name:"Style PrefileFronterTitle + Left";
+	margin-top:0in;
+	margin-right:-.2in;
+	margin-bottom:0in;
+	margin-left:0in;
+	margin-bottom:.0001pt;
+	font-size:17.0pt;
+	font-family:"Times New Roman",serif;
+	letter-spacing:.2pt;}
+span.BillHead
+	{mso-style-name:BillHead;
+	font-family:"Times New Roman",serif;
+	font-variant:small-caps;
+	font-weight:bold;}
+span.BillHeading2
+	{mso-style-name:BillHeading2;
+	font-family:"Times New Roman",serif;
+	font-variant:small-caps;
+	font-weight:bold;}
+span.BillLanguage
+	{mso-style-name:BillLanguage;
+	font-family:"Times New Roman",serif;
+	font-style:italic;}
+p.HangingAnAct, li.HangingAnAct, div.HangingAnAct
+	{mso-style-name:HangingAnAct;
+	mso-style-link:"HangingAnAct Char";
+	margin-top:0in;
+	margin-right:0in;
+	margin-bottom:0in;
+	margin-left:.2in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	text-indent:-.2in;
+	line-height:120%;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	letter-spacing:.2pt;}
+span.HangingAnActChar
+	{mso-style-name:"HangingAnAct Char";
+	mso-style-link:HangingAnAct;
+	letter-spacing:.2pt;}
+span.11ptChar
+	{mso-style-name:11ptChar;
+	font-family:"Times New Roman",serif;}
+span.BillHeadUnBold
+	{mso-style-name:BillHeadUnBold;
+	font-family:"Times New Roman",serif;
+	font-variant:small-caps;}
+p.bpuBill, li.bpuBill, div.bpuBill
+	{mso-style-name:bpuBill;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:center;
+	line-height:120%;
+	font-size:26.0pt;
+	font-family:"Times New Roman",serif;
+	font-weight:bold;}
+p.bpuHeadSpon, li.bpuHeadSpon, div.bpuHeadSpon
+	{mso-style-name:bpuHeadSpon;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:center;
+	line-height:120%;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;}
+span.bpuHeadSponChar
+	{mso-style-name:bpuHeadSponChar;
+	font-family:"Times New Roman",serif;
+	font-weight:bold;}
+p.bpuIntro, li.bpuIntro, div.bpuIntro
+	{mso-style-name:bpuIntro;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:center;
+	line-height:120%;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;}
+p.bpuLegislature, li.bpuLegislature, div.bpuLegislature
+	{mso-style-name:bpuLegislature;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:center;
+	line-height:120%;
+	font-size:24.0pt;
+	font-family:"Times New Roman",serif;
+	font-weight:bold;}
+p.bpuNormText, li.bpuNormText, div.bpuNormText
+	{mso-style-name:bpuNormText;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	line-height:120%;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;}
+p.bpuReprint, li.bpuReprint, div.bpuReprint
+	{mso-style-name:bpuReprint;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:center;
+	line-height:120%;
+	font-size:22.0pt;
+	font-family:"Times New Roman",serif;
+	letter-spacing:.2pt;}
+p.bpuSponsor, li.bpuSponsor, div.bpuSponsor
+	{mso-style-name:bpuSponsor;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	line-height:120%;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	font-weight:bold;}
+p.bpuState, li.bpuState, div.bpuState
+	{mso-style-name:bpuState;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:center;
+	line-height:120%;
+	font-size:32.0pt;
+	font-family:"Arial",sans-serif;
+	font-weight:bold;}
+span.charMarlett
+	{mso-style-name:charMarlett;
+	font-family:Marlett;}
+p.ElevenPt, li.ElevenPt, div.ElevenPt
+	{mso-style-name:ElevenPt;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	font-size:11.0pt;
+	font-family:"Times New Roman",serif;}
+p.FronterPage12pt, li.FronterPage12pt, div.FronterPage12pt
+	{mso-style-name:FronterPage12pt;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;}
+p.FronterPageBillHeading, li.FronterPageBillHeading, div.FronterPageBillHeading
+	{mso-style-name:FronterPageBillHeading;
+	margin-top:0in;
+	margin-right:0in;
+	margin-bottom:0in;
+	margin-left:.2in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	text-indent:-.2in;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	font-variant:small-caps;}
+p.FronterPageNOCAPS, li.FronterPageNOCAPS, div.FronterPageNOCAPS
+	{mso-style-name:FronterPageNOCAPS;
+	margin-top:0in;
+	margin-right:0in;
+	margin-bottom:0in;
+	margin-left:.2in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	text-indent:-.2in;
+	font-size:12.0pt;
+	font-family:"Times",serif;}
+p.FronterPageTBox2, li.FronterPageTBox2, div.FronterPageTBox2
+	{mso-style-name:FronterPageTBox2;
+	margin:0in;
+	margin-bottom:.0001pt;
+	font-size:10.0pt;
+	font-family:"Times New Roman",serif;}
+p.FronterPageTextBox, li.FronterPageTextBox, div.FronterPageTextBox
+	{mso-style-name:FronterPageTextBox;
+	margin:0in;
+	margin-bottom:.0001pt;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	font-weight:bold;}
+p.FronterSameAs, li.FronterSameAs, div.FronterSameAs
+	{mso-style-name:FronterSameAs;
+	margin:0in;
+	margin-bottom:.0001pt;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;}
+p.Pg2Footer, li.Pg2Footer, div.Pg2Footer
+	{mso-style-name:Pg2Footer;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	font-size:8.0pt;
+	font-family:"Times New Roman",serif;
+	font-weight:bold;}
+span.Style10pt
+	{mso-style-name:"Style 10 pt";
+	font-family:"Times New Roman",serif;}
+p.StyleFronterPage11pt, li.StyleFronterPage11pt, div.StyleFronterPage11pt
+	{mso-style-name:"Style FronterPage + 11 pt";
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;}
+p.StyleFronterPageLoweredby3pt, li.StyleFronterPageLoweredby3pt, div.StyleFronterPageLoweredby3pt
+	{mso-style-name:"Style FronterPage + Lowered by  3 pt";
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	font-size:10.0pt;
+	font-family:"Times New Roman",serif;
+	position:relative;
+	top:3.0pt;}
+p.StyleFronterSameAsPatternSolid100White, li.StyleFronterSameAsPatternSolid100White, div.StyleFronterSameAsPatternSolid100White
+	{mso-style-name:"Style FronterSameAs + Pattern\: Solid \(100%\) \(White\)";
+	margin:0in;
+	margin-bottom:.0001pt;
+	background:white;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;}
+p.Style1, li.Style1, div.Style1
+	{mso-style-name:Style1;
+	margin-top:0in;
+	margin-right:0in;
+	margin-bottom:0in;
+	margin-left:.5in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	font-size:10.0pt;
+	font-family:"Times New Roman",serif;}
+span.Whereas
+	{mso-style-name:Whereas;
+	font-family:"Times New Roman",serif;
+	font-variant:small-caps;
+	font-weight:bold;}
+p.bpuWpGraphic, li.bpuWpGraphic, div.bpuWpGraphic
+	{mso-style-name:bpuWpGraphic;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:center;
+	line-height:120%;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	letter-spacing:.2pt;}
+span.LeftBrackt
+	{mso-style-name:LeftBrackt;
+	font-family:"Albertus Extra Bold",sans-serif;
+	font-weight:bold;}
+span.RightBrackt
+	{mso-style-name:RightBrackt;
+	font-family:"Albertus Extra Bold",sans-serif;
+	font-weight:bold;}
+span.Superscript
+	{mso-style-name:Superscript;
+	font-family:"Albertus",sans-serif;
+	font-weight:bold;
+	vertical-align:super;}
+p.sponUdate, li.sponUdate, div.sponUdate
+	{mso-style-name:sponUdate;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:center;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	font-weight:bold;}
+span.BoldItal
+	{mso-style-name:BoldItal;
+	font-weight:bold;
+	font-style:italic;}
+p.amendfooter, li.amendfooter, div.amendfooter
+	{mso-style-name:amendfooter;
+	margin:0in;
+	margin-bottom:.0001pt;
+	font-size:9.0pt;
+	font-family:"Times New Roman",serif;
+	font-weight:bold;}
+p.HangingSup, li.HangingSup, div.HangingSup
+	{mso-style-name:HangingSup;
+	margin-top:0in;
+	margin-right:0in;
+	margin-bottom:0in;
+	margin-left:.2in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	text-indent:-.2in;
+	line-height:120%;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	letter-spacing:.2pt;}
+p.HangingTableBottom, li.HangingTableBottom, div.HangingTableBottom
+	{mso-style-name:HangingTableBottom;
+	margin-top:0in;
+	margin-right:1.0in;
+	margin-bottom:0in;
+	margin-left:.8in;
+	margin-bottom:.0001pt;
+	text-indent:-.8in;
+	line-height:120%;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	letter-spacing:.2pt;}
+p.HangingTableTop, li.HangingTableTop, div.HangingTableTop
+	{mso-style-name:HangingTableTop;
+	margin-top:0in;
+	margin-right:.5in;
+	margin-bottom:0in;
+	margin-left:.8in;
+	margin-bottom:.0001pt;
+	text-indent:-.8in;
+	line-height:120%;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	letter-spacing:.2pt;}
+span.BalloonTextChar
+	{mso-style-name:"Balloon Text Char";
+	mso-style-link:"Balloon Text";
+	font-family:"Segoe UI",sans-serif;
+	letter-spacing:.2pt;}
+.MsoChpDefault
+	{font-size:10.0pt;}
+ /* Page Definitions */
+ @page WordSection1
+	{size:8.5in 14.0in;
+	margin:1.5in 1.0in 1.0in 1.0in;}
+div.WordSection1
+	{page:WordSection1;}
+@page WordSection2
+	{size:8.5in 14.0in;
+	margin:1.5in 113.75pt 1.0in 113.75pt;}
+div.WordSection2
+	{page:WordSection2;}
+@page WordSection3
+	{size:8.5in 14.0in;
+	margin:1.0in 1.75in 1.2in 2.0in;}
+div.WordSection3
+	{page:WordSection3;}
+-->
+</style>
+
+</head>
+
+<body lang=EN-US>
+
+<div class=WordSection1>
+
+<p class=bpuBill><a name=bpuFrontPg></a>SENATE, No. 1543 </p>
+
+<p class=bpuWpGraphic></p>
+
+<p class=bpuState>STATE OF NEW JERSEY</p>
+
+<p class=bpuLegislature>221st LEGISLATURE</p>
+
+<p class=bpuWpGraphic>  </p>
+
+<p class=bpuIntro>PRE-FILED FOR INTRODUCTION IN THE 2024 SESSION</p>
+
+<p class=bpuIntro>&nbsp;</p>
+
+</div>
+
+<span style='font-size:12.0pt;line-height:120%;font-family:"Times New Roman",serif'><br
+clear=all style='page-break-before:auto'>
+</span>
+
+<div class=WordSection2>
+
+<p class=bpuIntro>&nbsp;</p>
+
+<p class=bpuSponsor>Sponsored by:</p>
+
+<p class=bpuSponsor>Senator  SHIRLEY K. TURNER</p>
+
+<p class=bpuSponsor>District 15 (Hunterdon and Mercer)</p>
+
+<p class=bpuSponsor>&nbsp;</p>
+
+<p class=bpuSponsor>&nbsp;</p>
+
+<p class=bpuSponsor>&nbsp;</p>
+
+<p class=bpuSponsor>&nbsp;</p>
+
+<p class=bpuSponsor>SYNOPSIS</p>
+
+<p class=bpuNormText>     Requires Type I school districts and charter schools
+to establish citizen budget oversight committee to monitor district’s or
+charter school’s financial position. </p>
+
+<p class=bpuNormText>&nbsp;</p>
+
+<p class=bpuSponsor>CURRENT VERSION OF TEXT </p>
+
+<p class=bpuNormText>     Introduced Pending Technical Review by Legislative
+Counsel.</p>
+
+<p class=bpuNormText>   </p>
+
+</div>
+
+<span style='font-size:10.0pt;font-family:"Times New Roman",serif'><br
+clear=all style='page-break-before:always'>
+</span>
+
+<div class=WordSection3>
+
+<p class=HangingAnAct style='line-height:150%'><span class=BillHead>An Act</span><span
+class=HangingAnActChar> concerning the establishment of citizen budget
+oversight committees in Type I school districts and charter schools and
+supplementing chapters 22 and 36A of Title 18A of the New Jersey Statutes.</span></p>
+
+<p class=MsoNormal style='line-height:150%'>&nbsp;</p>
+
+<p class=MsoNormal style='line-height:150%'>     <span class=BillHeading2>Be It
+Enacted </span><span class=BillLanguage>by the Senate and General Assembly of
+the State of New Jersey:</span></p>
+
+<p class=MsoNormal style='line-height:150%'>&nbsp;</p>
+
+<p class=MsoNormal style='line-height:150%'>     1.    a.   The board of
+education of a Type I school district shall establish a citizen budget
+oversight committee.  The committee shall act as an advisor to the board of
+education and work with the board to monitor the financial position of the
+school district.  The committee shall have access to financial documents and
+financial information of the school district that are relevant to the financial
+position of the school district, subject to redaction of information deemed to
+be confidential for the purposes of P.L.1963, c.73 (C.47:1A-1 et seq.). </p>
+
+<p class=MsoNormal style='line-height:150%'>     The committee’s
+responsibilities shall include, but need not be limited to:</p>
+
+<p class=MsoNormal style='line-height:150%'>     (1)   Reviewing the school
+district’s revenues and expenditures on a monthly basis with the school
+business administrator and reporting monthly to the entire board of education
+on the financial status of the district and the committee’s activities;</p>
+
+<p class=MsoNormal style='line-height:150%'>     (2)   At the discretion of the
+committee or at the request of a majority of the board of education, providing
+a review, analysis, and recommendations regarding special district initiatives
+or the school district budget;</p>
+
+<p class=MsoNormal style='line-height:150%'>     (3)   Reviewing the school
+district’s recommended school tax levy; and</p>
+
+<p class=MsoNormal style='line-height:150%'>     (4)   Making information
+requests to the board of education through a person designated by the board to
+be its committee liaison.</p>
+
+<p class=MsoNormal style='line-height:150%'>     b.    The citizen budget
+oversight committee shall consist of at least five members, including parents
+with students enrolled in the school district, educators residing in the school
+district, and taxpayers residing in the school district.  To the extent
+feasible, at least two of the members shall have the educational or vocational
+expertise to review financial statements.  </p>
+
+<p class=MsoNormal style='line-height:150%'>     The board of education shall
+post membership openings for the citizen budget oversight committee on the
+school district’s website and in a prominent location in each school building
+at least 15 working days prior to the start of the selection process.  The
+board of education shall designate a selection committee comprised of two
+educators from the school district, one of whom shall be a teacher, a member of
+the board of education, and at least two parents or community members who are not
+school district employees or members of the board of education.  The selection
+committee shall evaluate applications submitted by individuals seeking
+appointment to the citizen budget oversight committee and, using a rubric
+designated by the Department of Education, identify individuals for the citizen
+budget oversight committee.  The individuals identified by the selection
+committee shall be presented to the board of education for approval at a
+regular meeting of the board.</p>
+
+<p class=MsoNormal style='line-height:150%'>     The Department of Education shall
+develop a model application form for membership on the citizen budget oversight
+committee, which shall be made available to all Type I school districts.  The
+model membership application form shall include, but need not be limited to,
+the following information:  name and address; identification of any potential
+conflicts of interest; educational background; experience; and a statement of
+interest for participation on the committee.  The school district may include
+on its application form requests for additional information that it deems
+appropriate for evaluating individuals interested in becoming members of the
+committee. </p>
+
+<p class=MsoNormal style='line-height:150%'>     c.     A member of the citizen
+budget oversight committee shall serve for a term of two years and until his
+successor is appointed, except that the members first appointed shall serve for
+staggered terms determined by the board of education.  An individual’s
+appointment to the committee may be terminated by the board of education for an
+identified conflict of interest, a lack of participation, or any other act
+deemed by the board of education as detrimental to the successful support of
+the district.</p>
+
+<p class=MsoNormal style='line-height:150%'>     d.    The citizen budget
+oversight committee shall select, by a majority vote of the members of the
+committee, a chairperson, co-chairperson, and recording secretary from among
+its members.</p>
+
+<p class=MsoNormal style='line-height:150%'>     e.     Members of the citizen
+budget oversight committee shall serve without compensation, but shall be
+eligible for reimbursement for necessary and reasonable expenses incurred in
+the performance of their official duties, within the limits of funds
+appropriated or otherwise made available to the committee for its purposes.</p>
+
+<p class=MsoNormal style='line-height:150%'>     f.     Each new member of the
+citizen budget oversight committee shall complete a training program developed
+by the Department of Education within the first two months of the member’s
+first term.  The training program shall, at a minimum, consist of two hours and
+cover the following topics: an overview of the school district budget process
+and timelines; instruction in the basic rules of budgeting, including State
+funds, local funds, and federal funds; and reporting requirements.</p>
+
+<p class=MsoNormal style='line-height:150%'>&nbsp;</p>
+
+<p class=MsoNormal style='line-height:150%'>     2.    a.     The board of
+trustees of a charter school shall establish a citizen budget oversight
+committee.  The committee shall act as an advisor to the board of trustees and
+work with the board to monitor the financial position of the charter school. 
+The committee shall have access to financial documents and financial
+information of the charter school that are relevant to the financial position
+of the charter school, subject to redaction of information deemed to be
+confidential for the purposes of P.L.1963, c.73 (C.47:1A-1 et seq.).</p>
+
+<p class=MsoNormal style='line-height:150%'>     The committee’s
+responsibilities shall include, but need not be limited to:</p>
+
+<p class=MsoNormal style='line-height:150%'>     (1)   Reviewing the charter
+school’s revenues and expenditures on a monthly basis with the school business
+administrator and reporting monthly to the entire board of trustees on the
+financial status of the charter school and the committee’s activities;</p>
+
+<p class=MsoNormal style='line-height:150%'>     (2)   At the discretion of the
+committee or at the request of a majority of the board of trustees, providing a
+review, analysis, and recommendations regarding special charter school
+initiatives or the charter school budget; and</p>
+
+<p class=MsoNormal style='line-height:150%'>     (3)   Making information
+requests to the board of trustees through a person designated by the board to
+be its committee liaison.</p>
+
+<p class=MsoNormal style='line-height:150%'>     b.    The citizen budget
+oversight committee shall consist of at least five members, including parents
+with students enrolled in the charter school, educators residing in the charter
+school district of residence, and a representative from the Department of
+Education.  To the extent feasible, at least two of the members shall have the
+educational or vocational expertise to review financial statements.</p>
+
+<p class=MsoNormal style='line-height:150%'>     The board of trustees shall
+post membership openings for the citizen budget oversight committee on the
+charter school’s website and in a prominent location in each school building at
+least 15 working days prior to the start of the selection process.  The board
+of trustees shall designate a selection committee comprised of two educators
+from the charter school, one of whom shall be a teacher, a member of the board
+of trustees, and at least two parents or community members who are not charter
+school employees or members of the board of trustees.  The selection committee
+shall evaluate applications submitted by individuals seeking appointment to the
+citizen budget oversight committee and, using a rubric designated by the
+Department of Education, identify individuals for the citizen budget oversight
+committee.  The individuals identified by the selection committee shall be
+presented to the board of trustees for approval at a regular meeting of the
+board.</p>
+
+<p class=MsoNormal style='line-height:150%'>     The Department of Education
+shall develop a model application form for membership on the citizen budget
+oversight committee, which shall be made available to all charter schools.  The
+model membership application form shall include, but need not be limited to,
+the following information:  name and address; identification of any potential
+conflicts of interest; educational background; experience; and a statement of
+interest for participation on the committee.  The charter school may include on
+its application form requests for additional information that it deems
+appropriate for evaluating individuals interested in becoming members of the committee.
+</p>
+
+<p class=MsoNormal style='line-height:150%'>     c.     A member of the citizen
+budget oversight committee shall serve for a term of two years and until his
+successor is appointed, except that the members first appointed shall serve for
+staggered terms determined by the board of trustees.  An individual’s
+appointment to the committee may be terminated by the board of trustees for an
+identified conflict of interest, a lack of participation, or any other act
+deemed by the board of trustees as detrimental to the successful support of the
+charter school.</p>
+
+<p class=MsoNormal style='line-height:150%'>     d.    The citizen budget
+oversight committee shall select, by a majority vote of the members of the
+committee, a chairperson, co-chairperson, and recording secretary from among
+its members.</p>
+
+<p class=MsoNormal style='line-height:150%'>     e.     Members of the citizen
+budget oversight committee shall serve without compensation, but shall be
+eligible for reimbursement for necessary and reasonable expenses incurred in
+the performance of their official duties, within the limits of funds
+appropriated or otherwise made available to the committee for its purposes.</p>
+
+<p class=MsoNormal style='line-height:150%'>     f.     Each new member of the
+citizen budget oversight committee shall complete a training program developed
+by the Department of Education within the first two months of the member’s
+first term.  The training program shall, at a minimum, consist of two hours and
+cover the following topics: an overview of the charter school budget process
+and timelines; instruction in the basic rules of budgeting, including State
+funds, local funds, and federal funds; and reporting requirements.</p>
+
+<p class=MsoNormal style='line-height:150%'>&nbsp;</p>
+
+<p class=MsoNormal style='line-height:150%'>     3.    This act shall take
+effect immediately and shall first apply to the first full school year
+following the date of enactment.</p>
+
+<p class=MsoNormal style='line-height:150%'>&nbsp;</p>
+
+<p class=MsoNormal style='line-height:150%'>&nbsp;</p>
+
+<p class=MsoNormal align=center style='text-align:center;line-height:150%'>STATEMENT</p>
+
+<p class=MsoNormal style='line-height:150%'>&nbsp;</p>
+
+<p class=MsoNormal style='line-height:150%'>     This bill requires that the
+board of education of a Type I school district and the board of trustees of a
+charter school establish a citizen budget oversight committee.  The committee
+would act as an advisor to the board and work with the board to monitor the
+financial position of the school district or charter school.  The committee’s
+responsibilities would include, but need not be limited to:</p>
+
+<p class=MsoNormal style='line-height:150%'>     (1)   Reviewing the school
+district’s or charter school’s revenues and expenditures on a monthly basis
+with the school business administrator and reporting monthly to the entire
+board on the financial status of the district or charter school and the
+committee’s activities;</p>
+
+<p class=MsoNormal style='line-height:150%'>     (2)   At the discretion of the
+committee or at the request of a majority of the board, providing a review,
+analysis, and recommendations regarding special school district or charter
+school initiatives or the school district or charter school budget; and </p>
+
+<p class=MsoNormal style='line-height:150%'>     (3)   Making information
+requests to the board through a person designated by the board to be its
+committee liaison.</p>
+
+<p class=MsoNormal style='line-height:150%'>In the case of a committee
+established in a Type I school district, the committee will also review the
+school district’s recommended school tax levy.</p>
+
+<p class=MsoNormal style='line-height:150%'>     The citizen budget oversight
+committee would consist of at least five members with, to the extent feasible,
+at least two of the members having the educational or vocational expertise to
+review financial statements.  For a Type I school district, the committee will
+consist of parents, educators, and taxpayers residing in the school district. 
+For a charter school, the committee will consist of parents with students in
+the charter school, educators residing in the charter school district of
+residence, and a representative of the Department of Education.  A selection
+committee designated by the board will evaluate applications submitted by
+individuals seeking appointment to the citizen budget oversight committee and
+present the candidates it has identified to the board of education or board of
+trustees for approval at a regular meeting of the board.  </p>
+
+<p class=MsoNormal style='line-height:150%'>     Each new member of the citizen
+budget oversight committee will be required to complete a training program
+developed by the Department of Education within the first two months of the
+member’s first term.  The training program will consist, at a minimum, of two
+hours and cover the following topics: an overview of the school district or
+charter school budget process and timelines; instruction in the basic rules of
+budgeting; and reporting requirements. </p>
+
+</div>
+
+</body>
+
+</html>

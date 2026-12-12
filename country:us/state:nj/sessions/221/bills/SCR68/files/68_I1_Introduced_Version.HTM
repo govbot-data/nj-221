@@ -1,0 +1,836 @@
+<html>
+
+<head>
+<meta http-equiv=Content-Type content="text/html; charset=windows-1252">
+<meta name=Generator content="Microsoft Word 15 (filtered)">
+<title>SCR68</title>
+
+<style>
+<!--
+ /* Font Definitions */
+ @font-face
+	{font-family:"Cambria Math";
+	panose-1:2 4 5 3 5 4 6 3 2 4;}
+@font-face
+	{font-family:"Albertus Extra Bold";
+	panose-1:2 14 8 2 4 3 4 2 2 4;}
+@font-face
+	{font-family:Marlett;
+	panose-1:0 0 0 0 0 0 0 0 0 0;}
+@font-face
+	{font-family:Tahoma;
+	panose-1:2 11 6 4 3 5 4 4 2 4;}
+@font-face
+	{font-family:Times;
+	panose-1:2 2 6 3 6 4 5 2 3 4;}
+@font-face
+	{font-family:Albertus;
+	panose-1:0 0 0 0 0 0 0 0 0 0;}
+@font-face
+	{font-family:"Segoe UI";
+	panose-1:2 11 5 2 4 2 4 2 2 3;}
+ /* Style Definitions */
+ p.MsoNormal, li.MsoNormal, div.MsoNormal
+	{margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	line-height:120%;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	letter-spacing:.2pt;}
+p.MsoHeader, li.MsoHeader, div.MsoHeader
+	{margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;}
+p.MsoFooter, li.MsoFooter, div.MsoFooter
+	{margin:0in;
+	margin-bottom:.0001pt;
+	font-size:9.0pt;
+	font-family:"Times New Roman",serif;
+	font-weight:bold;}
+p.MsoDocumentMap, li.MsoDocumentMap, div.MsoDocumentMap
+	{margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	background:navy;
+	font-size:12.0pt;
+	font-family:"Tahoma",sans-serif;}
+p.MsoAcetate, li.MsoAcetate, div.MsoAcetate
+	{mso-style-link:"Balloon Text Char";
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	font-size:9.0pt;
+	font-family:"Segoe UI",sans-serif;
+	letter-spacing:.2pt;}
+p.FronterPage, li.FronterPage, div.FronterPage
+	{mso-style-name:FronterPage;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	font-size:10.0pt;
+	font-family:"Times New Roman",serif;}
+span.Para10pt
+	{mso-style-name:Para10pt;
+	font-family:"Times New Roman",serif;}
+p.PrefileFronterTitle, li.PrefileFronterTitle, div.PrefileFronterTitle
+	{mso-style-name:PrefileFronterTitle;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:center;
+	font-size:17.0pt;
+	font-family:"Times New Roman",serif;
+	letter-spacing:.2pt;}
+p.StylePrefileFronterTitleLeft, li.StylePrefileFronterTitleLeft, div.StylePrefileFronterTitleLeft
+	{mso-style-name:"Style PrefileFronterTitle + Left";
+	margin-top:0in;
+	margin-right:-.2in;
+	margin-bottom:0in;
+	margin-left:0in;
+	margin-bottom:.0001pt;
+	font-size:17.0pt;
+	font-family:"Times New Roman",serif;
+	letter-spacing:.2pt;}
+span.BillHead
+	{mso-style-name:BillHead;
+	font-family:"Times New Roman",serif;
+	font-variant:small-caps;
+	font-weight:bold;}
+span.BillHeading2
+	{mso-style-name:BillHeading2;
+	font-family:"Times New Roman",serif;
+	font-variant:small-caps;
+	font-weight:bold;}
+span.BillLanguage
+	{mso-style-name:BillLanguage;
+	font-family:"Times New Roman",serif;
+	font-style:italic;}
+p.HangingAnAct, li.HangingAnAct, div.HangingAnAct
+	{mso-style-name:HangingAnAct;
+	mso-style-link:"HangingAnAct Char";
+	margin-top:0in;
+	margin-right:0in;
+	margin-bottom:0in;
+	margin-left:.2in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	text-indent:-.2in;
+	line-height:120%;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	letter-spacing:.2pt;}
+span.HangingAnActChar
+	{mso-style-name:"HangingAnAct Char";
+	mso-style-link:HangingAnAct;
+	letter-spacing:.2pt;}
+span.11ptChar
+	{mso-style-name:11ptChar;
+	font-family:"Times New Roman",serif;}
+span.BillHeadUnBold
+	{mso-style-name:BillHeadUnBold;
+	font-family:"Times New Roman",serif;
+	font-variant:small-caps;}
+p.bpuBill, li.bpuBill, div.bpuBill
+	{mso-style-name:bpuBill;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:center;
+	line-height:120%;
+	font-size:26.0pt;
+	font-family:"Times New Roman",serif;
+	font-weight:bold;}
+p.bpuHeadSpon, li.bpuHeadSpon, div.bpuHeadSpon
+	{mso-style-name:bpuHeadSpon;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:center;
+	line-height:120%;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;}
+span.bpuHeadSponChar
+	{mso-style-name:bpuHeadSponChar;
+	font-family:"Times New Roman",serif;
+	font-weight:bold;}
+p.bpuIntro, li.bpuIntro, div.bpuIntro
+	{mso-style-name:bpuIntro;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:center;
+	line-height:120%;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;}
+p.bpuLegislature, li.bpuLegislature, div.bpuLegislature
+	{mso-style-name:bpuLegislature;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:center;
+	line-height:120%;
+	font-size:24.0pt;
+	font-family:"Times New Roman",serif;
+	font-weight:bold;}
+p.bpuNormText, li.bpuNormText, div.bpuNormText
+	{mso-style-name:bpuNormText;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	line-height:120%;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;}
+p.bpuReprint, li.bpuReprint, div.bpuReprint
+	{mso-style-name:bpuReprint;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:center;
+	line-height:120%;
+	font-size:22.0pt;
+	font-family:"Times New Roman",serif;
+	letter-spacing:.2pt;}
+p.bpuSponsor, li.bpuSponsor, div.bpuSponsor
+	{mso-style-name:bpuSponsor;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	line-height:120%;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	font-weight:bold;}
+p.bpuState, li.bpuState, div.bpuState
+	{mso-style-name:bpuState;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:center;
+	line-height:120%;
+	font-size:32.0pt;
+	font-family:"Arial",sans-serif;
+	font-weight:bold;}
+span.charMarlett
+	{mso-style-name:charMarlett;
+	font-family:Marlett;}
+p.ElevenPt, li.ElevenPt, div.ElevenPt
+	{mso-style-name:ElevenPt;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	font-size:11.0pt;
+	font-family:"Times New Roman",serif;}
+p.FronterPage12pt, li.FronterPage12pt, div.FronterPage12pt
+	{mso-style-name:FronterPage12pt;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;}
+p.FronterPageBillHeading, li.FronterPageBillHeading, div.FronterPageBillHeading
+	{mso-style-name:FronterPageBillHeading;
+	margin-top:0in;
+	margin-right:0in;
+	margin-bottom:0in;
+	margin-left:.2in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	text-indent:-.2in;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	font-variant:small-caps;}
+p.FronterPageNOCAPS, li.FronterPageNOCAPS, div.FronterPageNOCAPS
+	{mso-style-name:FronterPageNOCAPS;
+	margin-top:0in;
+	margin-right:0in;
+	margin-bottom:0in;
+	margin-left:.2in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	text-indent:-.2in;
+	font-size:12.0pt;
+	font-family:"Times",serif;}
+p.FronterPageTBox2, li.FronterPageTBox2, div.FronterPageTBox2
+	{mso-style-name:FronterPageTBox2;
+	margin:0in;
+	margin-bottom:.0001pt;
+	font-size:10.0pt;
+	font-family:"Times New Roman",serif;}
+p.FronterPageTextBox, li.FronterPageTextBox, div.FronterPageTextBox
+	{mso-style-name:FronterPageTextBox;
+	margin:0in;
+	margin-bottom:.0001pt;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	font-weight:bold;}
+p.FronterSameAs, li.FronterSameAs, div.FronterSameAs
+	{mso-style-name:FronterSameAs;
+	margin:0in;
+	margin-bottom:.0001pt;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;}
+p.Pg2Footer, li.Pg2Footer, div.Pg2Footer
+	{mso-style-name:Pg2Footer;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	font-size:8.0pt;
+	font-family:"Times New Roman",serif;
+	font-weight:bold;}
+span.Style10pt
+	{mso-style-name:"Style 10 pt";
+	font-family:"Times New Roman",serif;}
+p.StyleFronterPage11pt, li.StyleFronterPage11pt, div.StyleFronterPage11pt
+	{mso-style-name:"Style FronterPage + 11 pt";
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;}
+p.StyleFronterPageLoweredby3pt, li.StyleFronterPageLoweredby3pt, div.StyleFronterPageLoweredby3pt
+	{mso-style-name:"Style FronterPage + Lowered by  3 pt";
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	font-size:10.0pt;
+	font-family:"Times New Roman",serif;
+	position:relative;
+	top:3.0pt;}
+p.StyleFronterSameAsPatternSolid100White, li.StyleFronterSameAsPatternSolid100White, div.StyleFronterSameAsPatternSolid100White
+	{mso-style-name:"Style FronterSameAs + Pattern\: Solid \(100%\) \(White\)";
+	margin:0in;
+	margin-bottom:.0001pt;
+	background:white;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;}
+p.Style1, li.Style1, div.Style1
+	{mso-style-name:Style1;
+	margin-top:0in;
+	margin-right:0in;
+	margin-bottom:0in;
+	margin-left:.5in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	font-size:10.0pt;
+	font-family:"Times New Roman",serif;}
+span.Whereas
+	{mso-style-name:Whereas;
+	font-family:"Times New Roman",serif;
+	font-variant:small-caps;
+	font-weight:bold;}
+p.bpuWpGraphic, li.bpuWpGraphic, div.bpuWpGraphic
+	{mso-style-name:bpuWpGraphic;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:center;
+	line-height:120%;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	letter-spacing:.2pt;}
+span.LeftBrackt
+	{mso-style-name:LeftBrackt;
+	font-family:"Albertus Extra Bold",sans-serif;
+	font-weight:bold;}
+span.RightBrackt
+	{mso-style-name:RightBrackt;
+	font-family:"Albertus Extra Bold",sans-serif;
+	font-weight:bold;}
+span.Superscript
+	{mso-style-name:Superscript;
+	font-family:"Albertus",sans-serif;
+	font-weight:bold;
+	vertical-align:super;}
+p.sponUdate, li.sponUdate, div.sponUdate
+	{mso-style-name:sponUdate;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:center;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	font-weight:bold;}
+span.BoldItal
+	{mso-style-name:BoldItal;
+	font-weight:bold;
+	font-style:italic;}
+p.amendfooter, li.amendfooter, div.amendfooter
+	{mso-style-name:amendfooter;
+	margin:0in;
+	margin-bottom:.0001pt;
+	font-size:9.0pt;
+	font-family:"Times New Roman",serif;
+	font-weight:bold;}
+p.HangingSup, li.HangingSup, div.HangingSup
+	{mso-style-name:HangingSup;
+	margin-top:0in;
+	margin-right:0in;
+	margin-bottom:0in;
+	margin-left:.2in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	text-indent:-.2in;
+	line-height:120%;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	letter-spacing:.2pt;}
+p.HangingTableBottom, li.HangingTableBottom, div.HangingTableBottom
+	{mso-style-name:HangingTableBottom;
+	margin-top:0in;
+	margin-right:1.0in;
+	margin-bottom:0in;
+	margin-left:.8in;
+	margin-bottom:.0001pt;
+	text-indent:-.8in;
+	line-height:120%;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	letter-spacing:.2pt;}
+p.HangingTableTop, li.HangingTableTop, div.HangingTableTop
+	{mso-style-name:HangingTableTop;
+	margin-top:0in;
+	margin-right:.5in;
+	margin-bottom:0in;
+	margin-left:.8in;
+	margin-bottom:.0001pt;
+	text-indent:-.8in;
+	line-height:120%;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	letter-spacing:.2pt;}
+span.BalloonTextChar
+	{mso-style-name:"Balloon Text Char";
+	mso-style-link:"Balloon Text";
+	font-family:"Segoe UI",sans-serif;
+	letter-spacing:.2pt;}
+.MsoChpDefault
+	{font-size:10.0pt;}
+ /* Page Definitions */
+ @page WordSection1
+	{size:8.5in 14.0in;
+	margin:1.5in 1.0in 1.0in 1.0in;}
+div.WordSection1
+	{page:WordSection1;}
+@page WordSection2
+	{size:8.5in 14.0in;
+	margin:1.5in 113.75pt 1.0in 113.75pt;}
+div.WordSection2
+	{page:WordSection2;}
+@page WordSection3
+	{size:8.5in 14.0in;
+	margin:1.0in 1.75in 1.2in 2.0in;}
+div.WordSection3
+	{page:WordSection3;}
+-->
+</style>
+
+</head>
+
+<body lang=EN-US>
+
+<div class=WordSection1>
+
+<p class=bpuBill><a name=bpuFrontPg></a>SENATE CONCURRENT RESOLUTION No. 68 </p>
+
+<p class=bpuWpGraphic></p>
+
+<p class=bpuState>STATE OF NEW JERSEY</p>
+
+<p class=bpuLegislature>221st LEGISLATURE</p>
+
+<p class=bpuWpGraphic>  </p>
+
+<p class=bpuIntro>PRE-FILED FOR INTRODUCTION IN THE 2024 SESSION</p>
+
+<p class=bpuIntro>&nbsp;</p>
+
+</div>
+
+<span style='font-size:12.0pt;line-height:120%;font-family:"Times New Roman",serif'><br
+clear=all style='page-break-before:auto'>
+</span>
+
+<div class=WordSection2>
+
+<p class=bpuIntro>&nbsp;</p>
+
+<p class=bpuSponsor>Sponsored by:</p>
+
+<p class=bpuSponsor>Senator  PARKER SPACE</p>
+
+<p class=bpuSponsor>District 24 (Morris, Sussex and Warren)</p>
+
+<p class=bpuSponsor>&nbsp;</p>
+
+<p class=bpuSponsor>&nbsp;</p>
+
+<p class=bpuSponsor>&nbsp;</p>
+
+<p class=bpuSponsor>&nbsp;</p>
+
+<p class=bpuSponsor>SYNOPSIS</p>
+
+<p class=bpuNormText>     Proposes constitutional amendment to restore the
+death penalty under certain circumstances. </p>
+
+<p class=bpuNormText>&nbsp;</p>
+
+<p class=bpuSponsor>CURRENT VERSION OF TEXT </p>
+
+<p class=bpuNormText>     Introduced Pending Technical Review by Legislative
+Counsel.</p>
+
+<p class=bpuNormText>   </p>
+
+</div>
+
+<span style='font-size:10.0pt;font-family:"Times New Roman",serif'><br
+clear=all style='page-break-before:always'>
+</span>
+
+<div class=WordSection3>
+
+<p class=HangingAnAct style='line-height:150%'><span class=BillHead>A
+Concurrent Resolution</span><span class=HangingAnActChar> proposing to amend
+Article I, paragraph 12 and </span>Article VI, Section II <span
+class=HangingAnActChar>of the Constitution of the State of New Jersey. </span></p>
+
+<p class=MsoNormal style='line-height:150%'>&nbsp;</p>
+
+<p class=MsoNormal style='line-height:150%'>     <span class=BillHeading2>Be It
+Resolved </span><span class=BillLanguage>by the Senate of the State of New
+  Jersey (the General Assembly concurring):</span></p>
+
+<p class=MsoNormal style='line-height:150%'>&nbsp;</p>
+
+<p class=MsoNormal style='line-height:150%'>     1.    The following proposed
+amendment to the Constitution of the State of New Jersey is hereby agreed to:</p>
+
+<p class=MsoNormal style='line-height:150%'>&nbsp;</p>
+
+<p class=MsoNormal align=center style='text-align:center;line-height:150%'>PROPOSED
+AMENDMENT</p>
+
+<p class=MsoNormal style='line-height:150%'>&nbsp;</p>
+
+<p class=MsoNormal style='line-height:150%'>     a.     Amend Article I,
+paragraph 12 to read as follows: </p>
+
+<p class=MsoNormal style='line-height:150%'>     12.  Excessive bail shall not
+be required, excessive fines shall not be imposed, and cruel and unusual
+punishments shall not be inflicted.  <u>The Legislature shall by law provide
+for the option of the imposition of the death penalty on certain persons
+convicted of murder.  Such law shall provide that a person shall be sentenced
+to death only if the jury or, if there is no jury, the court, finds without any
+doubt that all of the aggravating factors of the case outweigh all of the
+mitigating factors.  Such law shall provide that if any juror or the court has
+a residual or lingering doubt the defendant shall not be sentenced to death.</u></p>
+
+<p class=MsoNormal style='line-height:150%'>     It shall not be cruel and
+unusual punishment to impose the death penalty on a person convicted of
+purposely or knowingly causing death or purposely or knowingly causing serious
+bodily injury resulting in death who committed the homicidal act by his own conduct
+or who as an accomplice procured the commission of the offense by payment or
+promise of payment of anything of pecuniary value.  </p>
+
+<p class=MsoNormal style='line-height:150%'>(cf: Art. I, par.12; amended eff. December 3, 1992)</p>
+
+<p class=MsoNormal style='line-height:150%'>&nbsp;</p>
+
+<p class=MsoNormal style='line-height:150%'>     b.    Amend Article VI,
+Section II by adding a new paragraph 4 to read as follows: </p>
+
+<p class=MsoNormal style='line-height:150%'>     4.    a.  In all cases in
+which a sentence of death is imposed, the appeal to the Supreme Court of New
+Jersey and any proportionality review shall be decided and an opinion reaching
+the merits shall be filed within 150 days of the certification of the entire
+record by the sentencing court.  </p>
+
+<p class=MsoNormal style='line-height:150%'>     b.    In all cases in which a
+sentence of death is imposed and the Supreme Court of New Jersey affirms the
+defendant’s conviction and sentence, no application for post-conviction relief
+may be filed in the courts of this State after one year from the date of the
+denial of certiorari or other final action by the United States Supreme Court
+in respect of defendant’s direct appeal.  The provisions of this paragraph
+shall not apply to a motion for a new trial on the grounds that the defendant
+is innocent of the crime for which he was convicted and sentenced to death. </p>
+
+<p class=MsoNormal style='line-height:150%'>     c.     A failure to comply
+with the time requirements of this paragraph shall not be grounds for
+precluding the ultimate imposition of the death penalty. </p>
+
+<p class=MsoNormal style='line-height:150%'>&nbsp;</p>
+
+<p class=MsoNormal style='line-height:150%'>     2.    When this proposed
+amendment to the Constitution is finally agreed to pursuant to Article IX,
+paragraph 1 of the Constitution, it shall be submitted to the people at the
+next general election occurring more than three months after the final
+agreement and shall be published at least once in at least one newspaper of
+each county designated by the President of the Senate, the Speaker of the
+General Assembly and the Secretary of State, not less than three months prior
+to the general election.</p>
+
+<p class=MsoNormal style='line-height:150%'>&nbsp;</p>
+
+<p class=MsoNormal style='line-height:150%'>     3.    This proposed amendment
+to the Constitution shall be submitted to the people at that election in the
+following manner and form:</p>
+
+<p class=MsoNormal style='line-height:150%'>     There shall be printed on each
+official ballot to be used at the general election, the following:</p>
+
+<p class=MsoNormal style='line-height:150%'>     a.     In every municipality
+in which voting machines are not used, a legend which shall immediately precede
+the question as follows:</p>
+
+<p class=MsoNormal style='line-height:150%'>     If you favor the proposition
+printed below make a cross (X), plus (+), or check (<span class=charMarlett>a</span><span
+class=11ptChar>) in the square opposite the word &quot;Yes.&quot; If you are
+opposed thereto make a cross (X), plus (+) or check (</span><span
+class=charMarlett>a</span><span class=11ptChar>) in the square opposite the
+word &quot;No.&quot;</span></p>
+
+<p class=MsoNormal style='line-height:150%'><span class=11ptChar>     b.    In
+every municipality the following question:</span></p>
+
+<p class=MsoNormal style='line-height:150%'><span class=11ptChar>&nbsp;</span></p>
+
+<table class=MsoTableGrid border=1 cellspacing=0 cellpadding=0
+ style='margin-left:5.75pt;border-collapse:collapse;border:none'>
+ <tr style='page-break-inside:avoid;height:.4in'>
+  <td width=43 valign=top style='width:.45in;border:solid windowtext 1.0pt;
+  border-bottom:none;padding:0in 5.75pt 0in 5.75pt;height:.4in'>
+  <p class=MsoNormal style='line-height:150%'>&nbsp;</p>
+  </td>
+  <td width=72 valign=top style='width:.75in;border-top:solid windowtext 1.0pt;
+  border-left:none;border-bottom:none;border-right:solid windowtext 1.0pt;
+  padding:0in 5.75pt 0in 5.75pt;height:.4in'>
+  <p class=MsoNormal style='line-height:150%'>&nbsp;</p>
+  </td>
+  <td width=315 valign=top style='width:236.15pt;border-top:solid windowtext 1.0pt;
+  border-left:none;border-bottom:none;border-right:solid windowtext 1.0pt;
+  padding:2.9pt 5.75pt 0in 5.75pt;height:.4in'>
+  <p class=MsoNormal align=center style='text-align:center;line-height:150%'>CONSTITUTIONAL
+  AMENDMENT </p>
+  <p class=MsoNormal align=center style='text-align:center;line-height:150%'>TO
+  RESTORE THE DEATH PENALTY</p>
+  </td>
+ </tr>
+ <tr style='height:23.05pt'>
+  <td width=43 valign=top style='width:.45in;border:solid windowtext 1.0pt;
+  border-top:none;padding:0in 5.75pt 0in 5.75pt;height:23.05pt'>
+  <p class=MsoNormal style='line-height:150%'>&nbsp;</p>
+  </td>
+  <td width=72 style='width:.75in;border-top:none;border-left:none;border-bottom:
+  solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;padding:0in 5.75pt 0in 5.75pt;
+  height:23.05pt'>
+  <p class=MsoNormal align=center style='text-align:center;line-height:150%'><span
+  style='font-size:11.0pt;line-height:150%'>YES</span></p>
+  <p class=MsoNormal align=center style='text-align:center;line-height:150%'><span
+  style='font-size:11.0pt;line-height:150%'>&nbsp;</span></p>
+  <p class=MsoNormal align=center style='text-align:center;line-height:150%'><span
+  style='font-size:11.0pt;line-height:150%'>&nbsp;</span></p>
+  </td>
+  <td width=315 valign=top style='width:236.15pt;border-top:none;border-left:
+  none;border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
+  padding:0in 5.75pt 0in 5.75pt;height:23.05pt'>
+  <p class=MsoNormal style='line-height:150%'><span style='font-size:11.0pt;
+  line-height:150%'>Do you approve amending the Constitution to allow the death
+  penalty for certain persons convicted of murder? The amendment would also set
+  time limits for appeals of death penalty cases.</span> </p>
+  </td>
+ </tr>
+</table>
+
+<span style='font-size:12.0pt;line-height:150%;font-family:"Times New Roman",serif;
+letter-spacing:.2pt'><br clear=all style='page-break-before:always'>
+</span>
+
+<p class=MsoNormal style='line-height:150%'>&nbsp;</p>
+
+<table class=MsoTableGrid border=1 cellspacing=0 cellpadding=0
+ style='margin-left:5.75pt;border-collapse:collapse;border:none'>
+ <tr style='height:23.05pt'>
+  <td width=43 valign=top style='width:.45in;border:solid windowtext 1.0pt;
+  border-bottom:none;padding:0in 5.75pt 0in 5.75pt;height:23.05pt'>
+  <p class=MsoNormal style='line-height:150%'>&nbsp;</p>
+  </td>
+  <td width=72 valign=top style='width:.75in;border-top:solid windowtext 1.0pt;
+  border-left:none;border-bottom:none;border-right:solid windowtext 1.0pt;
+  padding:0in 5.75pt 0in 5.75pt;height:23.05pt'>
+  <p class=MsoNormal style='line-height:150%'>&nbsp;</p>
+  </td>
+  <td width=315 style='width:236.15pt;border-top:solid windowtext 1.0pt;
+  border-left:none;border-bottom:none;border-right:solid windowtext 1.0pt;
+  padding:0in 5.75pt 0in 5.75pt;height:23.05pt'>
+  <p class=MsoNormal align=center style='text-align:center;line-height:150%'>INTERPRETIVE
+  STATEMENT</p>
+  </td>
+ </tr>
+ <tr style='height:23.05pt'>
+  <td width=43 valign=top style='width:.45in;border:solid windowtext 1.0pt;
+  border-top:none;padding:0in 5.75pt 0in 5.75pt;height:23.05pt'>
+  <p class=MsoNormal style='line-height:150%'>&nbsp;</p>
+  </td>
+  <td width=72 valign=bottom style='width:.75in;border-top:none;border-left:
+  none;border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
+  padding:0in 5.75pt 0in 5.75pt;height:23.05pt'>
+  <p class=MsoNormal align=center style='text-align:center;line-height:150%'><span
+  style='font-size:11.0pt;line-height:150%'>&nbsp;</span></p>
+  <p class=MsoNormal align=center style='text-align:center;line-height:150%'><span
+  style='font-size:11.0pt;line-height:150%'>NO</span></p>
+  <p class=MsoNormal align=center style='text-align:center;line-height:150%'><span
+  style='font-size:11.0pt;line-height:150%'>&nbsp;</span></p>
+  <p class=MsoNormal align=center style='text-align:center;line-height:150%'><span
+  style='font-size:11.0pt;line-height:150%'>&nbsp;</span></p>
+  <p class=MsoNormal align=center style='text-align:center;line-height:150%'><span
+  style='font-size:11.0pt;line-height:150%'>&nbsp;</span></p>
+  <p class=MsoNormal align=center style='text-align:center;line-height:150%'><span
+  style='font-size:11.0pt;line-height:150%'>&nbsp;</span></p>
+  <p class=MsoNormal align=center style='text-align:center;line-height:150%'><span
+  style='font-size:11.0pt;line-height:150%'>&nbsp;</span></p>
+  <p class=MsoNormal align=center style='text-align:center;line-height:150%'><span
+  style='font-size:11.0pt;line-height:150%'>&nbsp;</span></p>
+  <p class=MsoNormal align=center style='text-align:center;line-height:150%'><span
+  style='font-size:11.0pt;line-height:150%'>&nbsp;</span></p>
+  <p class=MsoNormal align=center style='text-align:center;line-height:150%'><span
+  style='font-size:11.0pt;line-height:150%'>&nbsp;</span></p>
+  <p class=MsoNormal align=center style='text-align:center;line-height:150%'><span
+  style='font-size:11.0pt;line-height:150%'>&nbsp;</span></p>
+  <p class=MsoNormal align=center style='text-align:center;line-height:150%'><span
+  style='font-size:11.0pt;line-height:150%'>&nbsp;</span></p>
+  <p class=MsoNormal align=center style='text-align:center;line-height:150%'><span
+  style='font-size:11.0pt;line-height:150%'>&nbsp;</span></p>
+  <p class=MsoNormal align=center style='text-align:center;line-height:150%'><span
+  style='font-size:11.0pt;line-height:150%'>&nbsp;</span></p>
+  <p class=MsoNormal align=center style='text-align:center;line-height:150%'><span
+  style='font-size:11.0pt;line-height:150%'>&nbsp;</span></p>
+  <p class=MsoNormal align=center style='text-align:center;line-height:150%'><span
+  style='font-size:11.0pt;line-height:150%'>&nbsp;</span></p>
+  <p class=MsoNormal align=center style='text-align:center;line-height:150%'><span
+  style='font-size:11.0pt;line-height:150%'>&nbsp;</span></p>
+  <p class=MsoNormal align=center style='text-align:center;line-height:150%'><span
+  style='font-size:11.0pt;line-height:150%'>&nbsp;</span></p>
+  <p class=MsoNormal align=center style='text-align:center;line-height:150%'><span
+  style='font-size:11.0pt;line-height:150%'>&nbsp;</span></p>
+  <p class=MsoNormal align=center style='text-align:center;line-height:150%'><span
+  style='font-size:11.0pt;line-height:150%'>&nbsp;</span></p>
+  <p class=MsoNormal align=center style='text-align:center;line-height:150%'><span
+  style='font-size:11.0pt;line-height:150%'>&nbsp;</span></p>
+  <p class=MsoNormal align=center style='text-align:center;line-height:150%'><span
+  style='font-size:11.0pt;line-height:150%'>&nbsp;</span></p>
+  <p class=MsoNormal align=center style='text-align:center;line-height:150%'><span
+  style='font-size:11.0pt;line-height:150%'>&nbsp;</span></p>
+  <p class=MsoNormal align=center style='text-align:center;line-height:150%'><span
+  style='font-size:11.0pt;line-height:150%'>&nbsp;</span></p>
+  <p class=MsoNormal align=center style='text-align:center;line-height:150%'><span
+  style='font-size:11.0pt;line-height:150%'>&nbsp;</span></p>
+  </td>
+  <td width=315 valign=top style='width:236.15pt;border-top:none;border-left:
+  none;border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
+  padding:0in 5.75pt 0in 5.75pt;height:23.05pt'>
+  <p class=MsoNormal style='line-height:150%'><span style='font-size:11.0pt;
+  line-height:150%'>     In 2007, a law was enacted that eliminated the death
+  penalty. This constitutional amendment requires the Legislature to pass a new
+  law to impose the death penalty in certain murder cases.  The amendment also
+  sets time limits on appeals of death penalty cases in State courts. </span></p>
+  <p class=MsoNormal style='line-height:150%'><span style='font-size:11.0pt;
+  line-height:150%'>    Compared to the prior death penalty law, the new law
+  would make it more difficult for a prosecutor to prove that a person should
+  be sentenced to death. This is intended as a safeguard against the
+  possibility that an innocent person might be sentenced to death. </span></p>
+  <p class=MsoNormal style='line-height:150%'><span style='font-size:11.0pt;
+  line-height:150%'>   Under the new law, a person could be sentenced to death
+  only if the jury finds that there is no doubt that all of the “aggravating
+  factors” of the case outweigh all of the “mitigating factors.” This is a new
+  standard. </span></p>
+  <p class=MsoNormal style='line-height:150%'><span style='font-size:11.0pt;
+  line-height:150%'>   Under the prior death penalty law, a person could be
+  sentenced to death if the jury found that the aggravating factors outweighed
+  the mitigating factors beyond a reasonable doubt. Aggravating and mitigating
+  factors are circumstances related to the murder and the defendant’s
+  character. The new law would also provide that if any juror has any doubt about
+  the aggravating and mitigating factors, the defendant could not be sentenced
+  to death.  </span></p>
+  <p class=MsoNormal style='line-height:150%'><span style='font-size:11.0pt;
+  line-height:150%'>   The amendment establishes deadlines to shorten the time
+  period for death penalty appeals.  The New Jersey Supreme Court would have
+  150 days to issue an opinion in the case and to decide any “proportionality
+  review.”  A proportionality review analyzes whether a defendant’s death sentence
+  is disproportionate to the sentences of other defendants convicted of similar
+  crimes.  If the case is appealed to the United States Supreme Court, the
+  defendant would have one year after that court’s final decision to file any other
+  appeals. </span></p>
+  </td>
+ </tr>
+</table>
+
+<p class=MsoNormal align=center style='text-align:center;line-height:150%'>&nbsp;</p>
+
+<p class=MsoNormal align=center style='text-align:center;line-height:150%'>SCHEDULE</p>
+
+<p class=MsoNormal style='line-height:150%'>&nbsp;</p>
+
+<p class=MsoNormal style='line-height:150%'>     This constitutional amendment
+shall only apply to persons convicted and sentenced for crimes committed on or
+after noon on the first day of January next following approval.<br clear=all
+style='page-break-before:always'>
+</p>
+
+<p class=MsoNormal align=center style='text-align:center;line-height:150%'>STATEMENT</p>
+
+<p class=MsoNormal style='line-height:150%'>&nbsp;</p>
+
+<p class=MsoNormal style='line-height:150%'>     This constitutional amendment
+would restore the death penalty, which was abolished in 2007 by the enactment
+of P.L.2007, c.204. </p>
+
+<p class=MsoNormal style='line-height:150%'>     The amendment provides that the
+Legislature shall by law provide for the imposition of the death penalty on
+persons convicted of certain murders.  </p>
+
+<p class=MsoNormal style='line-height:150%'>     The law would heighten the
+burden of proof as a safeguard against the possibility that an innocent person
+might receive the death penalty. Under the law, a person would be sentenced to
+death only if the jury or, if there is no jury, the court, finds <i>with no
+doubt</i> that all of the aggravating factors of the case outweigh all of the
+mitigating factors.  Aggravating and mitigating factors are relevant
+circumstances concerning the murder and the defendant’s character and history.
+The law would also provide that if any juror or the court has a residual or lingering
+doubt the defendant shall not be sentenced to death. Under the prior death
+penalty statute, a defendant could be sentenced to death upon the lesser
+finding of <i>“beyond a reasonable doubt.”</i></p>
+
+<p class=MsoNormal style='line-height:150%'>     The amendment also establishes
+deadlines to shorten the time period for death penalty appeals.  Under the
+amendment, in all cases in which a sentence of death is imposed the appeal to
+the New Jersey Supreme Court and any proportionality review shall be decided
+and an opinion reaching the merits filed within 150 days of the certification
+of the entire record by the sentencing court.  A proportionality review is a
+review to determine whether a defendant’s death sentence is disproportionate to
+the sentences of other defendants convicted of factually similar crimes.  </p>
+
+<p class=MsoNormal style='line-height:150%'>     The amendment also provides
+that in all cases in which a sentence of death is imposed and the New Jersey
+Supreme Court affirms the defendant’s conviction and sentence, no application
+for post-conviction relief may be filed in the courts of this State after one
+year from the date of the denial of certiorari or other final action by the
+United States Supreme Court in respect of defendant’s direct appeal.  However,
+the amendment would not prohibit a defendant from applying for a new trial on
+the grounds that he is innocent of the crime for which he was convicted.</p>
+
+<p class=MsoNormal style='line-height:150%'>     The amendment also includes a
+provision stating that a failure to comply with the time requirements shall not
+be grounds for precluding the ultimate imposition of the death penalty.  </p>
+
+<p class=MsoNormal style='line-height:150%'>     If approved, the amendment
+would apply only to persons convicted and sentenced for crimes committed on or
+after noon on the first day of January next following approval of the amendment
+by the voters.</p>
+
+<p class=MsoNormal style='line-height:150%'>     The sponsor is naming the
+proposed amendment the “Respect for the Majority of New Jersey Voters Amendment”
+in recognition of the fact that opinion polls at the time of the abolition of
+the death penalty showed that the majority of New Jersey voters supported the
+death penalty and opposed its abolition.  According to a December 2007
+Quinnipiac University poll, 78% of New Jersey voters supported keeping the
+death penalty for “the most violent cases.”</p>
+
+</div>
+
+</body>
+
+</html>

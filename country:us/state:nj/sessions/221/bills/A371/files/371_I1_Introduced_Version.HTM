@@ -1,0 +1,860 @@
+<html>
+
+<head>
+<meta http-equiv=Content-Type content="text/html; charset=windows-1252">
+<meta name=Generator content="Microsoft Word 15 (filtered)">
+<title>A371</title>
+<style>
+<!--
+ /* Font Definitions */
+ @font-face
+	{font-family:"Cambria Math";
+	panose-1:2 4 5 3 5 4 6 3 2 4;}
+@font-face
+	{font-family:"Albertus Extra Bold";
+	panose-1:2 14 8 2 4 3 4 2 2 4;}
+@font-face
+	{font-family:Marlett;
+	panose-1:0 0 0 0 0 0 0 0 0 0;}
+@font-face
+	{font-family:Tahoma;
+	panose-1:2 11 6 4 3 5 4 4 2 4;}
+@font-face
+	{font-family:"Segoe UI";
+	panose-1:2 11 5 2 4 2 4 2 2 3;}
+@font-face
+	{font-family:Times;
+	panose-1:2 2 6 3 6 4 5 2 3 4;}
+@font-face
+	{font-family:Albertus;
+	panose-1:0 0 0 0 0 0 0 0 0 0;}
+ /* Style Definitions */
+ p.MsoNormal, li.MsoNormal, div.MsoNormal
+	{margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	line-height:120%;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	letter-spacing:.2pt;}
+p.MsoHeader, li.MsoHeader, div.MsoHeader
+	{margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;}
+p.MsoFooter, li.MsoFooter, div.MsoFooter
+	{margin:0in;
+	margin-bottom:.0001pt;
+	font-size:9.0pt;
+	font-family:"Times New Roman",serif;
+	font-weight:bold;}
+p.MsoDocumentMap, li.MsoDocumentMap, div.MsoDocumentMap
+	{margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	background:navy;
+	font-size:12.0pt;
+	font-family:"Tahoma",sans-serif;}
+p.MsoAcetate, li.MsoAcetate, div.MsoAcetate
+	{mso-style-link:"Balloon Text Char";
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	font-size:9.0pt;
+	font-family:"Segoe UI",sans-serif;
+	letter-spacing:.2pt;}
+p.FronterPage, li.FronterPage, div.FronterPage
+	{mso-style-name:FronterPage;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	font-size:10.0pt;
+	font-family:"Times New Roman",serif;}
+span.Para10pt
+	{mso-style-name:Para10pt;
+	font-family:"Times New Roman",serif;}
+p.PrefileFronterTitle, li.PrefileFronterTitle, div.PrefileFronterTitle
+	{mso-style-name:PrefileFronterTitle;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:center;
+	font-size:17.0pt;
+	font-family:"Times New Roman",serif;
+	letter-spacing:.2pt;}
+p.StylePrefileFronterTitleLeft, li.StylePrefileFronterTitleLeft, div.StylePrefileFronterTitleLeft
+	{mso-style-name:"Style PrefileFronterTitle + Left";
+	margin-top:0in;
+	margin-right:-.2in;
+	margin-bottom:0in;
+	margin-left:0in;
+	margin-bottom:.0001pt;
+	font-size:17.0pt;
+	font-family:"Times New Roman",serif;
+	letter-spacing:.2pt;}
+span.BillHead
+	{mso-style-name:BillHead;
+	font-family:"Times New Roman",serif;
+	font-variant:small-caps;
+	font-weight:bold;}
+span.BillHeading2
+	{mso-style-name:BillHeading2;
+	font-family:"Times New Roman",serif;
+	font-variant:small-caps;
+	font-weight:bold;}
+span.BillLanguage
+	{mso-style-name:BillLanguage;
+	font-family:"Times New Roman",serif;
+	font-style:italic;}
+p.HangingAnAct, li.HangingAnAct, div.HangingAnAct
+	{mso-style-name:HangingAnAct;
+	mso-style-link:"HangingAnAct Char";
+	margin-top:0in;
+	margin-right:0in;
+	margin-bottom:0in;
+	margin-left:.2in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	text-indent:-.2in;
+	line-height:120%;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	letter-spacing:.2pt;}
+span.HangingAnActChar
+	{mso-style-name:"HangingAnAct Char";
+	mso-style-link:HangingAnAct;
+	letter-spacing:.2pt;}
+span.11ptChar
+	{mso-style-name:11ptChar;
+	font-family:"Times New Roman",serif;}
+span.BillHeadUnBold
+	{mso-style-name:BillHeadUnBold;
+	font-family:"Times New Roman",serif;
+	font-variant:small-caps;}
+p.bpuBill, li.bpuBill, div.bpuBill
+	{mso-style-name:bpuBill;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:center;
+	line-height:120%;
+	font-size:26.0pt;
+	font-family:"Times New Roman",serif;
+	font-weight:bold;}
+p.bpuHeadSpon, li.bpuHeadSpon, div.bpuHeadSpon
+	{mso-style-name:bpuHeadSpon;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:center;
+	line-height:120%;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;}
+span.bpuHeadSponChar
+	{mso-style-name:bpuHeadSponChar;
+	font-family:"Times New Roman",serif;
+	font-weight:bold;}
+p.bpuIntro, li.bpuIntro, div.bpuIntro
+	{mso-style-name:bpuIntro;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:center;
+	line-height:120%;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;}
+p.bpuLegislature, li.bpuLegislature, div.bpuLegislature
+	{mso-style-name:bpuLegislature;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:center;
+	line-height:120%;
+	font-size:24.0pt;
+	font-family:"Times New Roman",serif;
+	font-weight:bold;}
+p.bpuNormText, li.bpuNormText, div.bpuNormText
+	{mso-style-name:bpuNormText;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	line-height:120%;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;}
+p.bpuReprint, li.bpuReprint, div.bpuReprint
+	{mso-style-name:bpuReprint;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:center;
+	line-height:120%;
+	font-size:22.0pt;
+	font-family:"Times New Roman",serif;
+	letter-spacing:.2pt;}
+p.bpuSponsor, li.bpuSponsor, div.bpuSponsor
+	{mso-style-name:bpuSponsor;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	line-height:120%;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	font-weight:bold;}
+p.bpuState, li.bpuState, div.bpuState
+	{mso-style-name:bpuState;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:center;
+	line-height:120%;
+	font-size:32.0pt;
+	font-family:"Arial",sans-serif;
+	font-weight:bold;}
+span.charMarlett
+	{mso-style-name:charMarlett;
+	font-family:Marlett;}
+p.ElevenPt, li.ElevenPt, div.ElevenPt
+	{mso-style-name:ElevenPt;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	font-size:11.0pt;
+	font-family:"Times New Roman",serif;}
+p.FronterPage12pt, li.FronterPage12pt, div.FronterPage12pt
+	{mso-style-name:FronterPage12pt;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;}
+p.FronterPageBillHeading, li.FronterPageBillHeading, div.FronterPageBillHeading
+	{mso-style-name:FronterPageBillHeading;
+	margin-top:0in;
+	margin-right:0in;
+	margin-bottom:0in;
+	margin-left:.2in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	text-indent:-.2in;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	font-variant:small-caps;}
+p.FronterPageNOCAPS, li.FronterPageNOCAPS, div.FronterPageNOCAPS
+	{mso-style-name:FronterPageNOCAPS;
+	margin-top:0in;
+	margin-right:0in;
+	margin-bottom:0in;
+	margin-left:.2in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	text-indent:-.2in;
+	font-size:12.0pt;
+	font-family:"Times",serif;}
+p.FronterPageTBox2, li.FronterPageTBox2, div.FronterPageTBox2
+	{mso-style-name:FronterPageTBox2;
+	margin:0in;
+	margin-bottom:.0001pt;
+	font-size:10.0pt;
+	font-family:"Times New Roman",serif;}
+p.FronterPageTextBox, li.FronterPageTextBox, div.FronterPageTextBox
+	{mso-style-name:FronterPageTextBox;
+	margin:0in;
+	margin-bottom:.0001pt;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	font-weight:bold;}
+p.FronterSameAs, li.FronterSameAs, div.FronterSameAs
+	{mso-style-name:FronterSameAs;
+	margin:0in;
+	margin-bottom:.0001pt;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;}
+p.Pg2Footer, li.Pg2Footer, div.Pg2Footer
+	{mso-style-name:Pg2Footer;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	font-size:8.0pt;
+	font-family:"Times New Roman",serif;
+	font-weight:bold;}
+span.Style10pt
+	{mso-style-name:"Style 10 pt";
+	font-family:"Times New Roman",serif;}
+p.StyleFronterPage11pt, li.StyleFronterPage11pt, div.StyleFronterPage11pt
+	{mso-style-name:"Style FronterPage + 11 pt";
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;}
+p.StyleFronterPageLoweredby3pt, li.StyleFronterPageLoweredby3pt, div.StyleFronterPageLoweredby3pt
+	{mso-style-name:"Style FronterPage + Lowered by  3 pt";
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	font-size:10.0pt;
+	font-family:"Times New Roman",serif;
+	position:relative;
+	top:3.0pt;}
+p.StyleFronterSameAsPatternSolid100White, li.StyleFronterSameAsPatternSolid100White, div.StyleFronterSameAsPatternSolid100White
+	{mso-style-name:"Style FronterSameAs + Pattern\: Solid \(100%\) \(White\)";
+	margin:0in;
+	margin-bottom:.0001pt;
+	background:white;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;}
+p.Style1, li.Style1, div.Style1
+	{mso-style-name:Style1;
+	margin-top:0in;
+	margin-right:0in;
+	margin-bottom:0in;
+	margin-left:.5in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	font-size:10.0pt;
+	font-family:"Times New Roman",serif;}
+span.Whereas
+	{mso-style-name:Whereas;
+	font-family:"Times New Roman",serif;
+	font-variant:small-caps;
+	font-weight:bold;}
+p.bpuWpGraphic, li.bpuWpGraphic, div.bpuWpGraphic
+	{mso-style-name:bpuWpGraphic;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:center;
+	line-height:120%;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	letter-spacing:.2pt;}
+span.LeftBrackt
+	{mso-style-name:LeftBrackt;
+	font-family:"Albertus Extra Bold",sans-serif;
+	font-weight:bold;}
+span.RightBrackt
+	{mso-style-name:RightBrackt;
+	font-family:"Albertus Extra Bold",sans-serif;
+	font-weight:bold;}
+span.Superscript
+	{mso-style-name:Superscript;
+	font-family:"Albertus",sans-serif;
+	font-weight:bold;
+	vertical-align:super;}
+p.sponUdate, li.sponUdate, div.sponUdate
+	{mso-style-name:sponUdate;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:center;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	font-weight:bold;}
+span.BoldItal
+	{mso-style-name:BoldItal;
+	font-weight:bold;
+	font-style:italic;}
+p.amendfooter, li.amendfooter, div.amendfooter
+	{mso-style-name:amendfooter;
+	margin:0in;
+	margin-bottom:.0001pt;
+	font-size:9.0pt;
+	font-family:"Times New Roman",serif;
+	font-weight:bold;}
+p.HangingSup, li.HangingSup, div.HangingSup
+	{mso-style-name:HangingSup;
+	margin-top:0in;
+	margin-right:0in;
+	margin-bottom:0in;
+	margin-left:.2in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	text-indent:-.2in;
+	line-height:120%;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	letter-spacing:.2pt;}
+p.HangingTableBottom, li.HangingTableBottom, div.HangingTableBottom
+	{mso-style-name:HangingTableBottom;
+	margin-top:0in;
+	margin-right:1.0in;
+	margin-bottom:0in;
+	margin-left:.8in;
+	margin-bottom:.0001pt;
+	text-indent:-.8in;
+	line-height:120%;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	letter-spacing:.2pt;}
+p.HangingTableTop, li.HangingTableTop, div.HangingTableTop
+	{mso-style-name:HangingTableTop;
+	margin-top:0in;
+	margin-right:.5in;
+	margin-bottom:0in;
+	margin-left:.8in;
+	margin-bottom:.0001pt;
+	text-indent:-.8in;
+	line-height:120%;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	letter-spacing:.2pt;}
+span.BalloonTextChar
+	{mso-style-name:"Balloon Text Char";
+	mso-style-link:"Balloon Text";
+	font-family:"Segoe UI",sans-serif;
+	letter-spacing:.2pt;}
+.MsoChpDefault
+	{font-size:10.0pt;}
+ /* Page Definitions */
+ @page WordSection1
+	{size:8.5in 14.0in;
+	margin:1.5in 1.0in 1.0in 1.0in;}
+div.WordSection1
+	{page:WordSection1;}
+@page WordSection2
+	{size:8.5in 14.0in;
+	margin:1.5in 113.75pt 1.0in 113.75pt;}
+div.WordSection2
+	{page:WordSection2;}
+@page WordSection3
+	{size:8.5in 14.0in;
+	margin:1.0in 1.75in 1.2in 2.0in;}
+div.WordSection3
+	{page:WordSection3;}
+-->
+</style>
+
+</head>
+
+<body lang=EN-US>
+
+<div class=WordSection1>
+
+<p class=bpuBill><a name=bpuFrontPg></a>ASSEMBLY, No. 371 </p>
+
+<p class=bpuWpGraphic></p>
+
+<p class=bpuState>STATE OF NEW JERSEY</p>
+
+<p class=bpuLegislature>221st LEGISLATURE</p>
+
+<p class=bpuWpGraphic>  </p>
+
+<p class=bpuIntro>PRE-FILED FOR INTRODUCTION IN THE 2024 SESSION</p>
+
+<p class=bpuIntro>&nbsp;</p>
+
+</div>
+
+<span style='font-size:12.0pt;line-height:120%;font-family:"Times New Roman",serif'><br
+clear=all style='page-break-before:auto'>
+</span>
+
+<div class=WordSection2>
+
+<p class=bpuIntro>&nbsp;</p>
+
+<p class=bpuSponsor>Sponsored by:</p>
+
+<p class=bpuSponsor>Assemblyman  STERLEY S. STANLEY</p>
+
+<p class=bpuSponsor>District 18 (Middlesex)</p>
+
+<p class=bpuSponsor>&nbsp;</p>
+
+<p class=bpuSponsor>&nbsp;</p>
+
+<p class=bpuSponsor>&nbsp;</p>
+
+<p class=bpuSponsor>&nbsp;</p>
+
+<p class=bpuSponsor>SYNOPSIS</p>
+
+<p class=bpuNormText>     Concerns expenses to municipalities for tree
+purchase, planting, and removal. </p>
+
+<p class=bpuNormText> </p>
+
+<p class=bpuSponsor>CURRENT VERSION OF TEXT </p>
+
+<p class=bpuNormText>     Introduced Pending Technical Review by Legislative
+Counsel.</p>
+
+<p class=bpuNormText>   </p>
+
+</div>
+
+<span style='font-size:10.0pt;font-family:"Times New Roman",serif'><br
+clear=all style='page-break-before:always'>
+</span>
+
+<div class=WordSection3>
+
+<p class=HangingAnAct style='line-height:150%'><span class=BillHead>An Act</span><span
+class=HangingAnActChar> </span>concerning tree purchase, planting, and removal
+expenses, and amending N.J.S.40A:2-22 and N.J.S.40A:4-53.  </p>
+
+<p class=MsoNormal style='line-height:150%'>&nbsp;</p>
+
+<p class=MsoNormal style='line-height:150%'>     <span class=BillHeading2>Be It
+Enacted </span><span class=BillLanguage>by the Senate and General Assembly of
+the State of New Jersey:</span></p>
+
+<p class=MsoNormal style='line-height:150%'>&nbsp;</p>
+
+<p class=MsoNormal style='line-height:150%'>     1.    N.J.S.40A:2-22 is
+amended to read as follows:</p>
+
+<p class=MsoNormal style='line-height:150%'>     40A:2-22.  The governing body
+of the local unit shall determine the period of usefulness of any purpose
+according to its reasonable life computed from the date of the bonds, which
+period shall not be greater than the following:</p>
+
+<p class=MsoNormal style='line-height:150%'>     a.     Buildings and
+structures. </p>
+
+<p class=MsoNormal style='line-height:150%'>     1.    Bridges, including
+retaining walls and approaches, or permanent structures of brick, stone,
+concrete or metal, or similar durable construction, 30 years.</p>
+
+<p class=MsoNormal style='line-height:150%'>     2.    Buildings, including the
+original furnishings and equipment therefor:</p>
+
+<p class=MsoNormal style='line-height:150%'>     Class A:  A building, of which
+all walls, floors, partitions, stairs and roof are wholly of incombustible
+material, except the window frames, doors, top flooring and wooden handrails on
+the stairs, 40 years;</p>
+
+<p class=MsoNormal style='line-height:150%'>     Class B:  A building, the
+outer walls of which are wholly of incombustible material, except the window
+frames and doors, 30 years; </p>
+
+<p class=MsoNormal style='line-height:150%'>     Class C:  A building which
+does not meet the requirements of Class A or Class B, 20 years.</p>
+
+<p class=MsoNormal style='line-height:150%'>     3.    Buildings or structures
+acquired substantially reconstructed or additions thereto, one-half the period
+fixed in this subsection for such buildings or structures.</p>
+
+<p class=MsoNormal style='line-height:150%'>     4.    Additional furnishings,
+five years.</p>
+
+<p class=MsoNormal style='line-height:150%'>     b.    Marine improvements.</p>
+
+<p class=MsoNormal style='line-height:150%'>     1.    Harbor improvements,
+docks or marine terminals, 40 years.</p>
+
+<p class=MsoNormal style='line-height:150%'>     2.    Dikes, bulkheads,
+jetties or similar devices of stone, concrete or metal, 15 years; of wood or
+partly of wood, 10 years.  </p>
+
+<p class=MsoNormal style='line-height:150%'>     c.     Additional equipment
+and machinery.</p>
+
+<p class=MsoNormal style='line-height:150%'>     1.    Additional or
+replacement equipment and machinery, 15 years.</p>
+
+<p class=MsoNormal style='line-height:150%'>     2.    Voting machines, 15
+years.</p>
+
+<p class=MsoNormal style='line-height:150%'>     3.    Information technology
+and telecommunications equipment, 7 years, except that for items with a unit
+cost of less than $5,000, 5 years.</p>
+
+<p class=MsoNormal style='line-height:150%'>     d.    Real property.</p>
+
+<p class=MsoNormal style='line-height:150%'>     1.    Acquisition for any
+public purpose of lands or riparian rights, or both, and the original dredging,
+grading, draining or planting thereof, 40 years.</p>
+
+<p class=MsoNormal style='line-height:150%'>     2.    Improvement of airport,
+cemetery, golf course, park, playground, 15 years.  </p>
+
+<p class=MsoNormal style='line-height:150%'>     3.    Stadia of concrete or
+other incombustible materials, 20 years.</p>
+
+<p class=MsoNormal style='line-height:150%'>     e.     Streets or
+thoroughfares.</p>
+
+<p class=MsoNormal style='line-height:150%'>     1.    Elimination of grade
+crossings, 35 years.</p>
+
+<p class=MsoNormal style='line-height:150%'>     2.    Streets or roads:</p>
+
+<p class=MsoNormal style='line-height:150%'>     Class A:  Rigid pavement.  A
+pavement of not less than eight inches of cement concrete or a six-inch cement
+concrete base with not less than three-inch bituminous concrete surface course,
+or equivalent wearing surface, 20 years.</p>
+
+<p class=MsoNormal style='line-height:150%'>     Flexible pavement.  A pavement
+not less than 10 inches in depth consisting of five-inch macadam base,
+three-inch modified penetration macadam and three-inch bituminous concrete
+surface course or other pavements of equivalent strength, in accordance with
+the findings of the American Association of State Highway Officials (AASHO)
+Road Test, 20 years.</p>
+
+<p class=MsoNormal style='line-height:150%'>     Class B:  Mixed
+surface-treated road.  An eight-inch surface of gravel, stone or other selected
+material under partial control mixed with cement or lime and fly ash, six inches
+in compacted thickness with bituminous surface treatment and cover, 10 years.</p>
+
+<p class=MsoNormal style='line-height:150%'>     Bituminous penetration road. 
+A five-inch gravel or stone base course and a three-inch course bound with a
+bituminous or equivalent binder, 10 years.</p>
+
+<p class=MsoNormal style='line-height:150%'>     Class C:  Mixed bituminous
+road.  An eight-inch surface of gravel, stone, or other selected material under
+partial control mixed with bituminous material one inch or more in compacted
+thickness, five years.</p>
+
+<p class=MsoNormal style='line-height:150%'>     Penetration macadam road.  A
+road of sand, gravel or water-bound macadam, or surfacing with penetration
+macadam, five years.</p>
+
+<p class=MsoNormal style='line-height:150%'>     3.    Sidewalks, curbs and
+gutters of stone, concrete or brick, 10 years.</p>
+
+<p class=MsoNormal style='line-height:150%'>     The period of usefulness in
+this subsection shall apply to construction and reconstruction of streets and
+thoroughfares.</p>
+
+<p class=MsoNormal style='line-height:150%'>     f.     Utilities and municipal
+systems.</p>
+
+<p class=MsoNormal style='line-height:150%'>     1.    Sewerage system, whether
+sanitary or storm water, water supply or distribution system, 40 years.</p>
+
+<p class=MsoNormal style='line-height:150%'>     2.    Electric light, power or
+gas systems, garbage, refuse or ashes incinerator or disposal plant, 25 years.</p>
+
+<p class=MsoNormal style='line-height:150%'>     3.    Communication and signal
+systems, 10 years.</p>
+
+<p class=MsoNormal style='line-height:150%'>     4.    Service connections to
+publicly-owned gas, water or sewerage systems from the service main in the
+street to the curb or property lines where not part of original installation,
+five years.</p>
+
+<p class=MsoNormal style='line-height:150%'>     5.    Service connections to
+publicly-owned water systems, from the distribution main onto privately-owned
+real property and into the privately-owned structure, for the purpose of
+replacing residential, commercial, and institutional lead service lines, 30
+years. </p>
+
+<p class=MsoNormal style='line-height:150%'>     g.    Vehicles and apparatus.</p>
+
+<p class=MsoNormal style='line-height:150%'>     1.    Fire engines, apparatus
+and equipment, when purchased new, but not fire equipment purchased separately,
+10 years.</p>
+
+<p class=MsoNormal style='line-height:150%'>     2.    Automotive vehicles,
+including original apparatus and equipment (other than passenger cars and
+station wagons), when purchased new, five years.</p>
+
+<p class=MsoNormal style='line-height:150%'>     3.    Major repairs,
+reconditioning or overhaul of fire engines and apparatus, ambulances, rescue
+vehicles, and similar public safety vehicles (other than passenger cars and
+station wagons) which may reasonably be expected to extend for at least five
+years the period of usefulness thereof, five years.</p>
+
+<p class=MsoNormal style='line-height:150%'>     4.    Alternative fuel
+automotive vehicles, including but not limited to, electric vehicles, plug-in
+hybrid vehicles, hydrogen fuel cell vehicles, natural gas vehicles, and propane
+vehicles, when purchased new, five years.</p>
+
+<p class=MsoNormal style='line-height:150%'>     h.    The closure of a
+sanitary landfill facility utilized, owned or operated by a county or
+municipality, 15 years; provided that the closure has been approved by the
+Board of Public Utilities and the Department of Environmental Protection.  For
+the purposes of this subsection &quot;closure&quot; means all activities
+associated with the design, purchase or construction of all measures required
+by the Department of Environmental Protection, pursuant to law, in order to
+prevent, minimize or monitor pollution or health hazards resulting from
+sanitary landfill facilities subsequent to the termination of operations at any
+portion thereof, including, but not necessarily limited to, the costs of the
+placement of earthen or vegetative cover, and the installation of methane gas
+vents or monitors and leachate monitoring wells or collection systems at the
+site of any sanitary landfill facility.</p>
+
+<p class=MsoNormal style='line-height:150%'>     i.     (Deleted by amendment,
+P.L.2007, c.62.) </p>
+
+<p class=MsoNormal style='line-height:150%'>     j.     The prefunding of a
+claims account for environmental liability claims by an environmental
+impairment liability insurance pool pursuant to P.L.1993, c.269 (C.40A:10-38.1
+et al.), 20 years.</p>
+
+<p class=MsoNormal style='line-height:150%'>     k.    As used in this section:</p>
+
+<p class=MsoNormal style='line-height:150%'>     &quot;Alternative fuel
+automotive vehicle&quot; means any passenger car, station wagon, or other motor
+vehicle that is not solely propelled by gasoline or diesel fuel. </p>
+
+<p class=MsoNormal style='line-height:150%'>     &quot;Electric vehicle&quot;
+means any passenger car, station wagon, or other motor vehicle that is
+propelled solely by an electric motor or energy storage device.</p>
+
+<p class=MsoNormal style='line-height:150%'>     &quot;Hydrogen fuel cell
+vehicle&quot; means any passenger car, station wagon, or other motor vehicle
+that is propelled by power derived from one or more cells that convert chemical
+energy directly into electricity by combining oxygen with hydrogen fuel.</p>
+
+<p class=MsoNormal style='line-height:150%'>     &quot;Plug-in hybrid
+vehicle&quot; means any passenger car, station wagon, or other motor vehicle
+that can be charged from a source of electricity external to the vehicle
+through an electric plug, but which is not solely powered by electricity.</p>
+
+<p class=MsoNormal style='line-height:150%'>     <u>l.     The purchase, and
+planting or removal, or both, of trees and shrubbery, 15 years</u>.</p>
+
+<p class=MsoNormal style='line-height:150%'>(cf: P.L.2021, c.267, s.1) </p>
+
+<p class=MsoNormal style='line-height:150%'>&nbsp;</p>
+
+<p class=MsoNormal style='line-height:150%'>     2.    N.J.S.40A:4-53 is
+amended to read as follows:</p>
+
+<p class=MsoNormal style='line-height:150%'>     40A:4-53.  A local unit may
+adopt an ordinance authorizing special emergency appropriations for the
+carrying out of any of the following purposes:</p>
+
+<p class=MsoNormal style='line-height:150%'>     a.     Preparation of an
+approved tax map.</p>
+
+<p class=MsoNormal style='line-height:150%'>     b.    Preparation and
+execution of a complete program of revaluation of real property for the use of
+the local assessor, or of any program to update and make current any previous
+revaluation program when such is ordered by the county board of taxation.</p>
+
+<p class=MsoNormal style='line-height:150%'>     c.     Preparation of a
+revision and codification of its ordinances.</p>
+
+<p class=MsoNormal style='line-height:150%'>     d.    Engagement of special
+consultants for the preparation, and the preparation of a master plan or plans,
+when required to conform to the planning laws of the State.</p>
+
+<p class=MsoNormal style='line-height:150%'>     e.     Preparation of drainage
+maps for flood control purposes.</p>
+
+<p class=MsoNormal style='line-height:150%'>     f.     Preliminary engineering
+studies and planning necessary for the installation and construction of a
+sanitary sewer system.</p>
+
+<p class=MsoNormal style='line-height:150%'>     g.    Authorized expenses of a
+consolidation commission established pursuant to the &quot;Municipal
+Consolidation Act,&quot; P.L.1977, c.435 (C.40:43-66.35 et seq.) or sections 25
+through 29 of the &quot;Uniform Shared Services and Consolidation Act,&quot;
+P.L.2007, c.63 (C.40A:65-25 through C.40A:65-29).</p>
+
+<p class=MsoNormal style='line-height:150%'>     h.    Contractually required
+severance liabilities resulting from the layoff or retirement of employees. 
+Such liabilities shall be paid without interest and, at the sole discretion of
+the local unit, may be paid in equal annual installments over a period not to
+exceed five years.</p>
+
+<p class=MsoNormal style='line-height:150%'>     i.     Preparation of a sanitary
+or storm system map.</p>
+
+<p class=MsoNormal style='line-height:150%'>     j.     Liabilities incurred to
+the Department of Labor and Workforce Development for the reimbursement of
+unemployment benefits paid to former employees.</p>
+
+<p class=MsoNormal style='line-height:150%'>     k.    Subject to approval by
+the Director of the Division of Local Government Services, non-recurring
+expenses incurred by a municipality to implement a consolidation with another
+municipality, or municipalities, pursuant to the &quot;Municipal Consolidation
+Act,&quot; P.L.1977, c.435 (C.40:43-66.35 et seq.); the sparsely populated
+municipalities law, P.L.1995, c.376 (C.40:43-66.78 et seq.); sections 25
+through 29 of the &quot;Uniform Shared Services and Consolidation Act,&quot;
+P.L.2007, c.63 (C.40A:65-25 through C.40A:65-29); or N.J.S.40A:7-1 et seq., in
+the case of a consolidation effectuated through the annexation of land
+comprising an entire municipality or entire municipalities, to another
+municipality.  The director shall approve the ordinance if he or she determines
+that the non-recurring expenses are reasonable and permissible by law and that
+the consolidation will result in long-term savings for the municipality.</p>
+
+<p class=MsoNormal style='line-height:150%'>     A copy of all ordinances or
+resolutions as adopted relating to special emergency appropriations shall be
+filed with the director.</p>
+
+<p class=MsoNormal style='line-height:150%'>     l.     The immediate
+preparation, response, recovery, and restoration of public services during such
+time as a public health emergency, pursuant to the &quot;Emergency Health
+Powers Act,&quot; P.L.2005, c.222 (C.26:13-1 et seq.), declared in response to
+COVID-19 remains in effect.</p>
+
+<p class=MsoNormal style='line-height:150%'>     m.   Notwithstanding the
+provisions of any law or regulation to the contrary, a deficit in prior year
+operations experienced by any municipality, utility, or enterprise during, or
+in the fiscal year immediately following, a fiscal year in which a public
+health emergency pursuant to the &quot;Emergency Health Powers Act,&quot;
+P.L.2005, c.222 (C.26:13-1 et seq.), or a state of emergency, pursuant to
+P.L.1942, c.251 (C.App.A:9-33 et seq.), or both, has been declared by the
+Governor in response to COVID 19, the adoption of which shall be subject to
+approval of the Director.  The deficit in operations shall be certified by the
+chief financial officer of the local unit to be directly attributable to
+COVID-19.  The local unit shall apply for any financial assistance that may be
+available to the local unit from the federal government, the State, and other
+sources to offset any operating deficit directly attributable to COVID-19, and
+any such financial assistance obtained by the local unit shall be utilized to
+offset any operating deficit.  The chief financial officer of a local unit
+seeking approval pursuant to this subsection shall submit a certification
+approved by a majority vote of the full governing body.  The director shall
+provide a form, application, schedule and process for review, approval or
+denial, and reconsideration of the application.</p>
+
+<p class=MsoNormal style='line-height:150%'>     The director shall approve or
+deny, in writing, any application submitted pursuant to this subsection within
+45 days, or the next business day following the 45th day if the 45th day falls
+on a Saturday, Sunday, or holiday.  If a written decision is not rendered
+within this time period, the application shall be deemed to be approved, and
+the local unit may proceed to adopt the appropriate resolution or ordinance. 
+If an application is denied, the local unit may resubmit the application with
+such changes as the local unit deems appropriate, with submission and review
+subject to the same procedures set forth in this subsection.</p>
+
+<p class=MsoNormal style='line-height:150%'>     As used in this subsection,
+&quot;Deficit in operations&quot; means a deficit balance reported on a local unit's
+&quot;Results of Operation&quot; schedule of the annual financial statement.</p>
+
+<p class=MsoNormal style='line-height:150%'>     As used in subsections l. and
+m., &quot;COVID-19&quot; means the coronavirus disease 2019, as announced by
+the World Health Organization on February 11, 2020, and first identified in
+Wuhan, China.</p>
+
+<p class=MsoNormal style='line-height:150%'>     <u>n.    The purchase, and
+planting or removal, or both, of trees and shrubbery following natural disaster</u>.</p>
+
+<p class=MsoNormal style='line-height:150%'>(cf: P.L.2020, c.74, s.2) </p>
+
+<p class=MsoNormal style='line-height:150%'>&nbsp;</p>
+
+<p class=MsoNormal style='line-height:150%'>     3.    This act shall take
+effect immediately.</p>
+
+<p class=MsoNormal style='line-height:150%'>&nbsp;</p>
+
+<p class=MsoNormal align=center style='text-align:center;line-height:150%'>&nbsp;</p>
+
+<p class=MsoNormal align=center style='text-align:center;line-height:150%'>STATEMENT</p>
+
+<p class=MsoNormal style='line-height:150%'>&nbsp;</p>
+
+<p class=MsoNormal style='line-height:150%'><span style='line-height:150%;
+letter-spacing:0pt'>      This bill allows local government units to finance
+the purchase, planting, and removal of trees and shrubbery through the issuance
+of long-term and short-term debt.</span></p>
+
+<p class=MsoNormal style='line-height:150%'><span style='line-height:150%;
+letter-spacing:0pt'>      The bill amends the “Local Bond Law,” N.J.S.40A:2-1
+et seq., to provide that the purchase, planting, and removal of trees and
+shrubbery constitutes a period of usefulness of 15 years.  Consequently, the
+bill permits local government units to issue 15-year bonds to defray the costs
+of these expenses.</span></p>
+
+<p class=MsoNormal style='line-height:150%'><span style='line-height:150%;
+letter-spacing:0pt'>     The bill also amends the “Local Budget Law,”
+N.J.S.40A:4-1 et seq., to permit a local government unit to adopt a special
+emergency appropriation for the purchase, planting, and removal of trees and
+shrubbery following a natural disaster.  This authorization would allow the
+local government unit to issue special emergency notes to defray the costs of
+these expenses.  Under current law, special emergency notes are required to
+mature no later than five years after the issuance.</span> </p>
+
+</div>
+
+</body>
+
+</html>

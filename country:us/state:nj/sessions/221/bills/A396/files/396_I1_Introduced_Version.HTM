@@ -1,0 +1,893 @@
+<html>
+
+<head>
+<meta http-equiv=Content-Type content="text/html; charset=windows-1252">
+<meta name=Generator content="Microsoft Word 15 (filtered)">
+<title>A396</title>
+<style>
+<!--
+ /* Font Definitions */
+ @font-face
+	{font-family:Wingdings;
+	panose-1:5 0 0 0 0 0 0 0 0 0;}
+@font-face
+	{font-family:"Cambria Math";
+	panose-1:2 4 5 3 5 4 6 3 2 4;}
+@font-face
+	{font-family:"Albertus Extra Bold";
+	panose-1:2 14 8 2 4 3 4 2 2 4;}
+@font-face
+	{font-family:Marlett;
+	panose-1:0 0 0 0 0 0 0 0 0 0;}
+@font-face
+	{font-family:Tahoma;
+	panose-1:2 11 6 4 3 5 4 4 2 4;}
+@font-face
+	{font-family:Times;
+	panose-1:2 2 6 3 6 4 5 2 3 4;}
+@font-face
+	{font-family:Albertus;
+	panose-1:0 0 0 0 0 0 0 0 0 0;}
+ /* Style Definitions */
+ p.MsoNormal, li.MsoNormal, div.MsoNormal
+	{margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	line-height:120%;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	letter-spacing:.2pt;}
+p.MsoHeader, li.MsoHeader, div.MsoHeader
+	{margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;}
+p.MsoFooter, li.MsoFooter, div.MsoFooter
+	{margin:0in;
+	margin-bottom:.0001pt;
+	font-size:9.0pt;
+	font-family:"Times New Roman",serif;
+	font-weight:bold;}
+p.MsoDocumentMap, li.MsoDocumentMap, div.MsoDocumentMap
+	{margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	background:navy;
+	font-size:12.0pt;
+	font-family:"Tahoma",sans-serif;}
+p.MsoListParagraph, li.MsoListParagraph, div.MsoListParagraph
+	{margin-top:0in;
+	margin-right:0in;
+	margin-bottom:0in;
+	margin-left:.5in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	line-height:120%;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	letter-spacing:.2pt;}
+p.MsoListParagraphCxSpFirst, li.MsoListParagraphCxSpFirst, div.MsoListParagraphCxSpFirst
+	{margin-top:0in;
+	margin-right:0in;
+	margin-bottom:0in;
+	margin-left:.5in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	line-height:120%;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	letter-spacing:.2pt;}
+p.MsoListParagraphCxSpMiddle, li.MsoListParagraphCxSpMiddle, div.MsoListParagraphCxSpMiddle
+	{margin-top:0in;
+	margin-right:0in;
+	margin-bottom:0in;
+	margin-left:.5in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	line-height:120%;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	letter-spacing:.2pt;}
+p.MsoListParagraphCxSpLast, li.MsoListParagraphCxSpLast, div.MsoListParagraphCxSpLast
+	{margin-top:0in;
+	margin-right:0in;
+	margin-bottom:0in;
+	margin-left:.5in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	line-height:120%;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	letter-spacing:.2pt;}
+p.FronterPage, li.FronterPage, div.FronterPage
+	{mso-style-name:FronterPage;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	font-size:10.0pt;
+	font-family:"Times New Roman",serif;}
+span.Para10pt
+	{mso-style-name:Para10pt;
+	font-family:"Times New Roman",serif;}
+p.PrefileFronterTitle, li.PrefileFronterTitle, div.PrefileFronterTitle
+	{mso-style-name:PrefileFronterTitle;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:center;
+	font-size:17.0pt;
+	font-family:"Times New Roman",serif;
+	letter-spacing:.2pt;}
+p.StylePrefileFronterTitleLeft, li.StylePrefileFronterTitleLeft, div.StylePrefileFronterTitleLeft
+	{mso-style-name:"Style PrefileFronterTitle + Left";
+	margin-top:0in;
+	margin-right:-.2in;
+	margin-bottom:0in;
+	margin-left:0in;
+	margin-bottom:.0001pt;
+	font-size:17.0pt;
+	font-family:"Times New Roman",serif;
+	letter-spacing:.2pt;}
+span.BillHead
+	{mso-style-name:BillHead;
+	font-family:"Times New Roman",serif;
+	font-variant:small-caps;
+	font-weight:bold;}
+span.BillHeading2
+	{mso-style-name:BillHeading2;
+	font-family:"Times New Roman",serif;
+	font-variant:small-caps;
+	font-weight:bold;}
+span.BillLanguage
+	{mso-style-name:BillLanguage;
+	font-family:"Times New Roman",serif;
+	font-style:italic;}
+p.HangingAnAct, li.HangingAnAct, div.HangingAnAct
+	{mso-style-name:HangingAnAct;
+	mso-style-link:"HangingAnAct Char";
+	margin-top:0in;
+	margin-right:0in;
+	margin-bottom:0in;
+	margin-left:.2in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	text-indent:-.2in;
+	line-height:120%;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	letter-spacing:.2pt;}
+span.HangingAnActChar
+	{mso-style-name:"HangingAnAct Char";
+	mso-style-link:HangingAnAct;
+	letter-spacing:.2pt;}
+span.11ptChar
+	{mso-style-name:11ptChar;
+	font-family:"Times New Roman",serif;}
+span.BillHeadUnBold
+	{mso-style-name:BillHeadUnBold;
+	font-family:"Times New Roman",serif;
+	font-variant:small-caps;}
+p.bpuBill, li.bpuBill, div.bpuBill
+	{mso-style-name:bpuBill;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:center;
+	line-height:120%;
+	font-size:26.0pt;
+	font-family:"Times New Roman",serif;
+	font-weight:bold;}
+p.bpuHeadSpon, li.bpuHeadSpon, div.bpuHeadSpon
+	{mso-style-name:bpuHeadSpon;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:center;
+	line-height:120%;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;}
+span.bpuHeadSponChar
+	{mso-style-name:bpuHeadSponChar;
+	font-family:"Times New Roman",serif;
+	font-weight:bold;}
+p.bpuIntro, li.bpuIntro, div.bpuIntro
+	{mso-style-name:bpuIntro;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:center;
+	line-height:120%;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;}
+p.bpuLegislature, li.bpuLegislature, div.bpuLegislature
+	{mso-style-name:bpuLegislature;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:center;
+	line-height:120%;
+	font-size:24.0pt;
+	font-family:"Times New Roman",serif;
+	font-weight:bold;}
+p.bpuNormText, li.bpuNormText, div.bpuNormText
+	{mso-style-name:bpuNormText;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	line-height:120%;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;}
+p.bpuReprint, li.bpuReprint, div.bpuReprint
+	{mso-style-name:bpuReprint;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:center;
+	line-height:120%;
+	font-size:22.0pt;
+	font-family:"Times New Roman",serif;
+	letter-spacing:.2pt;}
+p.bpuSponsor, li.bpuSponsor, div.bpuSponsor
+	{mso-style-name:bpuSponsor;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	line-height:120%;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	font-weight:bold;}
+p.bpuState, li.bpuState, div.bpuState
+	{mso-style-name:bpuState;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:center;
+	line-height:120%;
+	font-size:32.0pt;
+	font-family:"Arial",sans-serif;
+	font-weight:bold;}
+span.charMarlett
+	{mso-style-name:charMarlett;
+	font-family:Marlett;}
+p.ElevenPt, li.ElevenPt, div.ElevenPt
+	{mso-style-name:ElevenPt;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	font-size:11.0pt;
+	font-family:"Times New Roman",serif;}
+p.FronterPage12pt, li.FronterPage12pt, div.FronterPage12pt
+	{mso-style-name:FronterPage12pt;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;}
+p.FronterPageBillHeading, li.FronterPageBillHeading, div.FronterPageBillHeading
+	{mso-style-name:FronterPageBillHeading;
+	margin-top:0in;
+	margin-right:0in;
+	margin-bottom:0in;
+	margin-left:.2in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	text-indent:-.2in;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	font-variant:small-caps;}
+p.FronterPageNOCAPS, li.FronterPageNOCAPS, div.FronterPageNOCAPS
+	{mso-style-name:FronterPageNOCAPS;
+	margin-top:0in;
+	margin-right:0in;
+	margin-bottom:0in;
+	margin-left:.2in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	text-indent:-.2in;
+	font-size:12.0pt;
+	font-family:"Times",serif;}
+p.FronterPageTBox2, li.FronterPageTBox2, div.FronterPageTBox2
+	{mso-style-name:FronterPageTBox2;
+	margin:0in;
+	margin-bottom:.0001pt;
+	font-size:10.0pt;
+	font-family:"Times New Roman",serif;}
+p.FronterPageTextBox, li.FronterPageTextBox, div.FronterPageTextBox
+	{mso-style-name:FronterPageTextBox;
+	margin:0in;
+	margin-bottom:.0001pt;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	font-weight:bold;}
+p.FronterSameAs, li.FronterSameAs, div.FronterSameAs
+	{mso-style-name:FronterSameAs;
+	margin:0in;
+	margin-bottom:.0001pt;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;}
+p.Pg2Footer, li.Pg2Footer, div.Pg2Footer
+	{mso-style-name:Pg2Footer;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	font-size:8.0pt;
+	font-family:"Times New Roman",serif;
+	font-weight:bold;}
+span.Style10pt
+	{mso-style-name:"Style 10 pt";
+	font-family:"Times New Roman",serif;}
+p.StyleFronterPage11pt, li.StyleFronterPage11pt, div.StyleFronterPage11pt
+	{mso-style-name:"Style FronterPage + 11 pt";
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;}
+p.StyleFronterPageLoweredby3pt, li.StyleFronterPageLoweredby3pt, div.StyleFronterPageLoweredby3pt
+	{mso-style-name:"Style FronterPage + Lowered by  3 pt";
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	font-size:10.0pt;
+	font-family:"Times New Roman",serif;
+	position:relative;
+	top:3.0pt;}
+p.StyleFronterSameAsPatternSolid100White, li.StyleFronterSameAsPatternSolid100White, div.StyleFronterSameAsPatternSolid100White
+	{mso-style-name:"Style FronterSameAs + Pattern\: Solid \(100%\) \(White\)";
+	margin:0in;
+	margin-bottom:.0001pt;
+	background:white;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;}
+p.Style1, li.Style1, div.Style1
+	{mso-style-name:Style1;
+	margin-top:0in;
+	margin-right:0in;
+	margin-bottom:0in;
+	margin-left:.5in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	font-size:10.0pt;
+	font-family:"Times New Roman",serif;}
+span.Whereas
+	{mso-style-name:Whereas;
+	font-family:"Times New Roman",serif;
+	font-variant:small-caps;
+	font-weight:bold;}
+p.bpuWpGraphic, li.bpuWpGraphic, div.bpuWpGraphic
+	{mso-style-name:bpuWpGraphic;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:center;
+	line-height:120%;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	letter-spacing:.2pt;}
+span.LeftBrackt
+	{mso-style-name:LeftBrackt;
+	font-family:"Albertus Extra Bold",sans-serif;
+	font-weight:bold;}
+span.RightBrackt
+	{mso-style-name:RightBrackt;
+	font-family:"Albertus Extra Bold",sans-serif;
+	font-weight:bold;}
+span.Superscript
+	{mso-style-name:Superscript;
+	font-family:"Albertus",sans-serif;
+	font-weight:bold;
+	vertical-align:super;}
+p.sponUdate, li.sponUdate, div.sponUdate
+	{mso-style-name:sponUdate;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:center;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	font-weight:bold;}
+span.BoldItal
+	{mso-style-name:BoldItal;
+	font-weight:bold;
+	font-style:italic;}
+p.amendfooter, li.amendfooter, div.amendfooter
+	{mso-style-name:amendfooter;
+	margin:0in;
+	margin-bottom:.0001pt;
+	font-size:9.0pt;
+	font-family:"Times New Roman",serif;
+	font-weight:bold;}
+p.HangingSup, li.HangingSup, div.HangingSup
+	{mso-style-name:HangingSup;
+	margin-top:0in;
+	margin-right:0in;
+	margin-bottom:0in;
+	margin-left:.2in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	text-indent:-.2in;
+	line-height:120%;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	letter-spacing:.2pt;}
+p.HangingTableBottom, li.HangingTableBottom, div.HangingTableBottom
+	{mso-style-name:HangingTableBottom;
+	margin-top:0in;
+	margin-right:1.0in;
+	margin-bottom:0in;
+	margin-left:.8in;
+	margin-bottom:.0001pt;
+	text-indent:-.8in;
+	line-height:120%;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	letter-spacing:.2pt;}
+p.HangingTableTop, li.HangingTableTop, div.HangingTableTop
+	{mso-style-name:HangingTableTop;
+	margin-top:0in;
+	margin-right:.5in;
+	margin-bottom:0in;
+	margin-left:.8in;
+	margin-bottom:.0001pt;
+	text-indent:-.8in;
+	line-height:120%;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	letter-spacing:.2pt;}
+.MsoChpDefault
+	{font-size:10.0pt;}
+ /* Page Definitions */
+ @page WordSection1
+	{size:8.5in 14.0in;
+	margin:1.5in 1.0in 1.0in 1.0in;}
+div.WordSection1
+	{page:WordSection1;}
+@page WordSection2
+	{size:8.5in 14.0in;
+	margin:1.5in 113.75pt 1.0in 113.75pt;}
+div.WordSection2
+	{page:WordSection2;}
+@page WordSection3
+	{size:8.5in 14.0in;
+	margin:1.0in 1.75in 1.2in 2.0in;}
+div.WordSection3
+	{page:WordSection3;}
+ /* List Definitions */
+ ol
+	{margin-bottom:0in;}
+ul
+	{margin-bottom:0in;}
+-->
+</style>
+
+</head>
+
+<body lang=EN-US>
+
+<div class=WordSection1>
+
+<p class=bpuBill><a name=bpuFrontPg></a>ASSEMBLY, No. 396 </p>
+
+<p class=bpuWpGraphic></p>
+
+<p class=bpuState>STATE OF NEW JERSEY</p>
+
+<p class=bpuLegislature>221st LEGISLATURE</p>
+
+<p class=bpuWpGraphic>  </p>
+
+<p class=bpuIntro>PRE-FILED FOR INTRODUCTION IN THE 2024 SESSION</p>
+
+<p class=bpuIntro>&nbsp;</p>
+
+</div>
+
+<span style='font-size:12.0pt;line-height:120%;font-family:"Times New Roman",serif'><br
+clear=all style='page-break-before:auto'>
+</span>
+
+<div class=WordSection2>
+
+<p class=bpuIntro>&nbsp;</p>
+
+<p class=bpuSponsor>Sponsored by:</p>
+
+<p class=bpuSponsor>Assemblyman  ROBERT AUTH</p>
+
+<p class=bpuSponsor>District 39 (Bergen and Passaic)</p>
+
+<p class=bpuSponsor>&nbsp;</p>
+
+<p class=bpuSponsor>Co-Sponsored by:</p>
+
+<p class=bpuSponsor>Assemblyman DiMaio</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=bpuSponsor>&nbsp;</p>
+
+<p class=bpuSponsor>&nbsp;</p>
+
+<p class=bpuSponsor>SYNOPSIS</p>
+
+<p class=bpuNormText>     Establishes New Jersey Property Tax Relief and
+Education Empowerment Program to provide both property tax relief to citizens
+and educational grants to certain students enrolled in nonpublic schools. </p>
+
+<p class=bpuNormText>&nbsp;</p>
+
+<p class=bpuSponsor>CURRENT VERSION OF TEXT </p>
+
+<p class=bpuNormText>     Introduced Pending Technical Review by Legislative
+Counsel.</p>
+
+<p class=bpuNormText>   </p>
+
+</div>
+
+<span style='font-size:10.0pt;font-family:"Times New Roman",serif'><br
+clear=all style='page-break-before:always'>
+</span>
+
+<div class=WordSection3>
+
+<p class=HangingAnAct style='line-height:150%'><span class=BillHead>An Act</span><span
+class=HangingAnActChar> establishing the </span>New Jersey Property Tax Relief
+and Education Empowerment Program and supplementing Title 18A of the New Jersey
+Statutes.<span class=HangingAnActChar> </span></p>
+
+<p class=MsoNormal style='line-height:150%'>&nbsp;</p>
+
+<p class=MsoNormal style='line-height:150%'>     <span class=BillHeading2>Be It
+Enacted </span><span class=BillLanguage>by the Senate and General Assembly of
+the State of New Jersey:</span></p>
+
+<p class=MsoNormal style='line-height:150%'>&nbsp;</p>
+
+<p class=MsoNormal style='line-height:150%'>     1.    This act shall be known
+and may be cited as the “New Jersey Property Tax Relief and Education
+Empowerment Act.”</p>
+
+<p class=MsoNormal style='line-height:150%'>&nbsp;</p>
+
+<p class=MsoNormal style='line-height:150%'>     2.    As used in this act:</p>
+
+<p class=MsoNormal style='line-height:150%'>     “Department” means the
+Department of Education.</p>
+
+<p class=MsoNormal style='line-height:150%'>     “Education empowerment grant”
+means a grant from a resident school district which is provided directly to a
+participating nonpublic school on behalf of an eligible student through the
+direction of the eligible student’s parent or guardian.  The education
+empowerment grant shall equal the lesser of the participating nonpublic
+school’s per pupil cost to educate and fees or 50 percent of the resident
+school district’s annual spending per pupil prorated based upon the number of
+days remaining in the school year.  The education empowerment grant is the
+entitlement of the eligible student under the supervision of the eligible
+student’s parent or guardian and not the entitlement or subsidy of any
+participating nonpublic school.  A participating nonpublic school may not
+refund, rebate, or share a student’s education empowerment grant with the
+eligible student’s parent or guardian or with the eligible student in any
+manner.  An eligible student’s education empowerment grant may only be used for
+educational purposes.  Upon the transfer of a student from the resident school
+district to a nonpublic school, the resident school district shall manage the
+average annual spending per student as follows: one half of the amount of the
+annual spending per pupil, or less depending on the amount of the nonpublic
+school yearly per pupil cost to educate and fees, shall be maintained in the
+school district budget for allocation to the education empowerment grant; and
+of the remaining portion of the amount of the annual spending per pupil, the
+amount derived from State aid shall be dedicated to the purposes of the
+“Homestead Property Tax Credit Act,” P.L.1990, c.61 (C.54:4-8.57 et seq.), with
+the amount collected within each school district to be disbursed by the State
+to all eligible recipients residing within that school district, and the amount
+derived from local property taxes shall be deducted from the school district’s
+budget in the subsequent school year.  The reduction realized in the school
+district’s budget shall be utilized by the local municipalities to lower the
+local school tax burden in the subsequent school year.</p>
+
+<p class=MsoNormal style='line-height:150%'>     “Eligible student” means a
+student: from a household with an income that does not exceed 3.70 times the
+official federal poverty threshold for a family of four for the calendar year
+preceding the school year for which the education empowerment grant is
+initially distributed; who was not enrolled in a nonpublic school in the school
+year preceding the school year for which the education empowerment grant is
+initially distributed; who attended a public school for at least 100 school
+days in the school year preceding the school year for which the education
+empowerment grant is initially distributed; who is not classified as eligible
+for special education programs and services pursuant to chapter 46 of Title 18A
+of the New Jersey Statutes; and who is a New Jersey resident and eligible to
+enroll in the resident school district in a grade kindergarten through 12.</p>
+
+<p class=MsoNormal style='line-height:150%'>     “Household income” means
+income as defined for the purposes of determining eligibility for a free or
+reduced price lunch pursuant to the National School Lunch Program.</p>
+
+<p class=MsoNormal style='line-height:150%'>     “Participating nonpublic
+school” means a nonpublic school that provides education to students in grades
+kindergarten through 12, or any combination thereof, and complies with the
+program requirements.</p>
+
+<p class=MsoNormal style='line-height:150%'>     “Program” means the New Jersey
+Property Tax Relief and Education Empowerment Program established pursuant to
+section 3 of this act.</p>
+
+<p class=MsoNormal style='line-height:150%'>     “Resident school district”
+means the school district in which the eligible student resides.</p>
+
+<p class=MsoNormal style='line-height:150%'>&nbsp;</p>
+
+<p class=MsoNormal style='line-height:150%'>     3.    a. The Department of
+Education shall oversee the implementation and execution of the New Jersey
+Property Tax Relief and Education Empowerment Program.</p>
+
+<p class=MsoNormal style='line-height:150%'>     b.    All nonpublic schools
+intending to participate in the program shall file an application with the Department
+of Education.  The application shall include an agreement on the part of the
+nonpublic school to maintain safety and educational standards.</p>
+
+<p class=MsoNormal style='line-height:150%'>     c.     Under the program, an
+eligible student shall qualify for an education empowerment grant to enroll in
+a participating nonpublic school provided that:</p>
+
+<p class=MsoNormal style='line-height:150%'>     (1)   the parent or guardian
+has applied to a participating nonpublic school for the admission of the
+eligible student; and</p>
+
+<p class=MsoNormal style='line-height:150%'>     (2)   the nonpublic school has
+accepted the eligible student for admission and provided the parent or guardian
+of the student with an official notice of acceptance.</p>
+
+<p class=MsoNormal style='line-height:150%'>     d.    The parent or guardian
+of an eligible student who wishes to participate in the program shall apply to
+a participating nonpublic school either in person or on-line.  The participating
+nonpublic school may be located anywhere in the State.  The participating
+nonpublic school application process shall require the parent or guardian to
+provide it with verifiable information to support the student’s eligibility for
+an education empowerment grant.  If the participating nonpublic school accepts
+the eligible student, it shall issue an official acceptance notice to the
+parent or guardian of the eligible student which shall include the amount of
+the annual per pupil cost to educate and fees and the expected education
+empowerment grant under the program.  If the participating nonpublic school
+rejects the application, a reason for rejecting the student shall be provided
+by the nonpublic school.</p>
+
+<p class=MsoNormal style='line-height:150%'>     e.     The parent or guardian
+of an eligible student who is accepted for admission to a participating
+nonpublic school shall apply to the resident school district for the education
+empowerment grant and provide the following: the official acceptance notice
+from the participating nonpublic school; and information to support the
+student’s eligibility for the education empowerment grant.  The resident school
+district shall immediately assign a school district employee to process the
+application for an education empowerment grant.  The school district employee shall
+contact the parent or guardian to verify the information to support the
+student’s eligibility for the education empowerment grant.  Upon the
+verification of the information, the resident school district shall disburse
+the funds for the education empowerment grant to the participating nonpublic
+school.  Disbursement of the funds shall be made to the participating nonpublic
+school within 10 business days of the first day of the student’s attendance at
+the nonpublic school.</p>
+
+<p class=MsoNormal style='line-height:150%'>&nbsp;</p>
+
+<p class=MsoNormal style='line-height:150%'>     4.    a.  The resident school
+district shall provide public notice of the number of eligible students from
+the district participating in the program no later than September 15 of each
+school year.</p>
+
+<p class=MsoNormal style='line-height:150%'>     b.    The portion of the
+amount of the annual spending per pupil derived from State aid which is
+required to be allocated to the purposes of the “Homestead Property Tax Credit
+Act,” P.L.1990, c.61 (C.54:4-8.57 et seq.), shall be used for no other purpose
+than to increase funding for the homestead benefit program.  The increased
+funding for the homestead benefit program shall be applied to increase that tax
+credit benefit on a dollar-for-dollar basis and on a localized basis.  The
+contribution to the homestead benefit program as a result of the provisions of
+this act shall be transparent and shall be itemized in the local tax bill.  The
+portion of the amount of the annual spending per pupil derived from local
+property taxes which is required to be used reduce the school district budget
+shall be reflected in the school district budget in the subsequent school year.
+ The savings shall be returned to the residents and businesses in the municipality
+or municipalities in which the school district is located through a reduction
+in their school tax rate.</p>
+
+<p class=MsoNormal style='line-height:150%'>     c.     The savings identified
+in subsection b. of this section shall be reflected as a separate line item in
+the school budget and individual tax bills.</p>
+
+<p class=MsoNormal style='line-height:150%'>&nbsp;</p>
+
+<p class=MsoNormal style='line-height:150%'>     5.    A student shall remain
+eligible for an education empowerment grant unless the student enrolls in a
+public school, graduates from high school, no longer resides in the State, or
+reaches the age of 21, whichever occurs first.</p>
+
+<p class=MsoNormal style='line-height:150%'>&nbsp;</p>
+
+<p class=MsoNormal style='line-height:150%'>     6.    The parent or guardian
+of an eligible student receiving an education empowerment grant may at any time
+remove the student from the participating nonpublic school.  In the event that a
+parent or guardian transfers the student to another participating nonpublic
+school, the amount of the education empowerment grant shall be prorated between
+the participating nonpublic schools according to the period of attendance at
+each nonpublic school.</p>
+
+<p class=MsoNormal style='line-height:150%'>&nbsp;</p>
+
+<p class=MsoNormal style='line-height:150%'>     7.    a.  A resident school
+district shall annually provide notification of the availability of the program
+to the parents and guardians of students enrolled in the district.</p>
+
+<p class=MsoNormal style='line-height:150%'>     b.    In the event that a
+participating nonpublic school admits an eligible student, the resident school
+district shall provide the participating nonpublic school with a copy of the
+student’s records.</p>
+
+<p class=MsoNormal style='line-height:150%'>     c.     The resident school
+district shall provide transportation to and from the participating nonpublic
+school in accordance within the provisions of N.J.S.18A:39-1, to eligible
+students participating in the program.</p>
+
+<p class=MsoNormal style='line-height:150%'>&nbsp;</p>
+
+<p class=MsoNormal style='line-height:150%'>     8.    a.  To be eligible to
+participate in the program, a nonpublic school shall be located in the State,
+and the chief school administrator of the nonpublic school shall apply to the
+department and demonstrate that the nonpublic school:</p>
+
+<p class=MsoNormal style='line-height:150%'>     (1) complies with all
+applicable health and safety codes;</p>
+
+<p class=MsoNormal style='line-height:150%'>     (2) does not discriminate in
+admissions on the basis of race, color, national origin, or religion; </p>
+
+<p class=MsoNormal style='line-height:150%'>     (3) does not teach or advocate
+any type of domestic subversion, including the violent overthrow of the
+government of the United States; and</p>
+
+<p class=MsoNormal style='line-height:150%'>     (4) requires criminal
+background checks on school employees in accordance with procedures established
+pursuant to P.L.1989, c.229 (C.18A:6-4.13 et seq.).</p>
+
+<p class=MsoNormal style='line-height:150%'>     b.    To be eligible to
+participate in the program, the nonpublic school shall also demonstrate its
+financial viability as follows:</p>
+
+<p class=MsoNormal style='line-height:150%'>     (1)   the nonpublic school
+shall provide the department with a financial information report completed by a
+certified public accountant that complies with the standards adopted by the
+State Board of Education pursuant to section 11 of this act.  The scope of the
+report shall be limited to those records that the department determines to be
+necessary to make grant payments to the school; and</p>
+
+<p class=MsoNormal style='line-height:150%'>     (2)   the certified public
+accountant certifies that the report is free of material misstatements.</p>
+
+<p class=MsoNormal style='line-height:150%'>     c.     Except as otherwise
+provided pursuant to the provisions of this act, the department may not
+regulate the education programs of a participating nonpublic school.  The
+establishment of the program and the participation of nonpublic schools in the
+program shall not be construed to impose additional regulatory requirements on
+a nonpublic school beyond those reasonably necessary to enforce the provisions
+of this act.  A participating nonpublic school shall be provided with maximum
+flexibility in providing for the educational needs of students participating in
+the program.</p>
+
+<p class=MsoNormal style='line-height:150%'>     d.    The department shall
+list the participating nonpublic schools on the department’s Internet website
+and update the list on the first Monday of each month.  The list shall include
+the address and contact information for each participating nonpublic school,
+including the Internet website of the school.  A participating nonpublic school
+shall notify the department in writing if it ceases operation or determines to
+end its participation in the program.</p>
+
+<p class=MsoNormal style='line-height:150%'>&nbsp;</p>
+
+<p class=MsoNormal style='line-height:150%'>     9.    In order to ensure
+academic accountability, a participating nonpublic school shall report on a
+regular basis to the parent or guardian of an eligible student on the student’s
+academic progress.</p>
+
+<p class=MsoNormal style='line-height:150%'>&nbsp;</p>
+
+<p class=MsoNormal style='line-height:150%'>     10.  The department may bar a
+nonpublic school from participating in the program if the department determines
+that the nonpublic school has failed to meet the eligibility requirements or
+has not met its educational responsibilities to eligible students or their
+parents or guardians.  In the event that the department determines that a
+nonpublic school is no longer permitted to participate in the program, the
+department shall immediately notify the parents or guardians of the eligible
+students enrolled in the nonpublic school.</p>
+
+<p class=MsoNormal style='line-height:150%'>&nbsp;</p>
+
+<p class=MsoNormal style='line-height:150%'>     11.  The State Board of Education
+shall adopt rules and regulations necessary for the implementation of the
+provisions of this act in accordance with the “Administrative Procedure Act,”
+P.L.1968, c.410 (C.52:14B-1 et seq.), including but not limited to:</p>
+
+<p class=MsoNormal style='line-height:150%'>     a.     the eligibility and
+participation of nonpublic schools, including timelines that maximize the
+participation of students and nonpublic schools; and</p>
+
+<p class=MsoNormal style='line-height:150%'>     b.    the calculation and
+distribution of education empowerment grants to eligible students.</p>
+
+<p class=MsoNormal style='line-height:150%'>&nbsp;</p>
+
+<p class=MsoNormal style='line-height:150%'>     12.  This act shall take
+effect in the second full school year after the date of enactment.</p>
+
+<p class=MsoNormal style='line-height:150%'>&nbsp;</p>
+
+<p class=MsoNormal align=center style='text-align:center;line-height:150%'>&nbsp;</p>
+
+<p class=MsoNormal align=center style='text-align:center;line-height:150%'>STATEMENT</p>
+
+<p class=MsoNormal style='line-height:150%'>&nbsp;</p>
+
+<p class=MsoNormal style='line-height:150%'>     This bill directs the
+Department of Education to oversee the implementation and execution of the New
+Jersey Property Tax Relief and Education Empowerment Program.  Under the
+program, an eligible student will qualify for an education empowerment grant to
+enroll in a participating nonpublic school.  The grant will equal the lesser of
+the participating nonpublic school’s per pupil cost to educate and fees or 50
+percent of the annual spending per pupil of the district in which the eligible
+student resides.  To be eligible, the student must be from a household with an
+income that does not exceed 3.70 times the federal poverty threshold for a
+family of four for the school year preceding the school year for which the
+education empowerment grant is initially distributed.  The 2018 federal poverty
+guidelines provide that for a family of four the poverty threshold is $25,100,
+so the income limit in the bill would be $92,870.  In addition the student must
+be eligible for enrollment in the resident school district in grades
+kindergarten through 12, must not be classified as eligible for special
+education programs and services pursuant to chapter 46 of Title 18A of the New
+Jersey Statutes, must not have been enrolled in a nonpublic school in the
+school year preceding the school year for which the education empowerment grant
+is initially distributed, and must have attended a public school for at least
+100 days in the school year preceding the school year for which the education
+empowerment grant is initially distributed.</p>
+
+<p class=MsoNormal style='line-height:150%'>     A parent of a student who is
+accepted for admission to a participating nonpublic school must apply to the
+school district in which the student resides for the grant.  Upon verification
+of certain information, the district will disburse the grant amount directly to
+the participating nonpublic school.</p>
+
+<p class=MsoNormal style='line-height:150%'>     Savings generated from the
+program must be applied to property tax relief within the resident school
+district in the form of a reduced local school tax burden and a
+dollar-for-dollar increase in the homestead benefit program.</p>
+
+<p class=MsoNormal style='line-height:150%'>     A nonpublic school that wishes
+to participate in the program must apply to the department and demonstrate that
+it: </p>
+
+<p class=MsoListParagraphCxSpFirst style='margin-left:49.5pt;text-indent:-.25in;
+line-height:150%'><span style='font-family:Symbol'>·<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</span></span>complies with all applicable health and safety codes;</p>
+
+<p class=MsoListParagraphCxSpMiddle style='margin-left:49.5pt;text-indent:-.25in;
+line-height:150%'><span style='font-family:Symbol'>·<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</span></span>does not discriminate in admissions on the basis of race, color,
+national origin, or religion; </p>
+
+<p class=MsoListParagraphCxSpMiddle style='margin-left:49.5pt;text-indent:-.25in;
+line-height:150%'><span style='font-family:Symbol'>·<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</span></span>does not teach or advocate any type of domestic subversion; and</p>
+
+<p class=MsoListParagraphCxSpLast style='margin-left:49.5pt;text-indent:-.25in;
+line-height:150%'><span style='font-family:Symbol'>·<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</span></span>requires criminal background checks on school employees.</p>
+
+<p class=MsoNormal style='line-height:150%'>     In order to participate in the
+program, a nonpublic school must also demonstrate its financial viability by providing
+the department a financial information report completed by a certified public
+accountant who must also certify that the report is free of material
+misstatements. <br clear=all style='page-break-before:always'>
+</p>
+
+<p class=MsoNormal style='line-height:150%'>     The bill stipulates that the
+amount of any reduction in school district budgets as a result of the bill’s
+implementation must be used exclusively and for no other purpose than the
+reduction of the school tax levy portion of the property tax burden on
+individual taxpayers and business entities.</p>
+
+</div>
+
+</body>
+
+</html>

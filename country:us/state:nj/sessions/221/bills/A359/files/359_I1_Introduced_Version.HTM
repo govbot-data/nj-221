@@ -1,0 +1,824 @@
+<html>
+
+<head>
+<meta http-equiv=Content-Type content="text/html; charset=windows-1252">
+<meta name=Generator content="Microsoft Word 15 (filtered)">
+<title>A359</title>
+<style>
+<!--
+ /* Font Definitions */
+ @font-face
+	{font-family:"Cambria Math";
+	panose-1:2 4 5 3 5 4 6 3 2 4;}
+@font-face
+	{font-family:"Albertus Extra Bold";
+	panose-1:2 14 8 2 4 3 4 2 2 4;}
+@font-face
+	{font-family:Marlett;
+	panose-1:0 0 0 0 0 0 0 0 0 0;}
+@font-face
+	{font-family:Tahoma;
+	panose-1:2 11 6 4 3 5 4 4 2 4;}
+@font-face
+	{font-family:"Segoe UI";
+	panose-1:2 11 5 2 4 2 4 2 2 3;}
+@font-face
+	{font-family:Times;
+	panose-1:2 2 6 3 6 4 5 2 3 4;}
+@font-face
+	{font-family:Albertus;
+	panose-1:0 0 0 0 0 0 0 0 0 0;}
+ /* Style Definitions */
+ p.MsoNormal, li.MsoNormal, div.MsoNormal
+	{margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	line-height:120%;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	letter-spacing:.2pt;}
+p.MsoHeader, li.MsoHeader, div.MsoHeader
+	{margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;}
+p.MsoFooter, li.MsoFooter, div.MsoFooter
+	{margin:0in;
+	margin-bottom:.0001pt;
+	font-size:9.0pt;
+	font-family:"Times New Roman",serif;
+	font-weight:bold;}
+p.MsoDocumentMap, li.MsoDocumentMap, div.MsoDocumentMap
+	{margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	background:navy;
+	font-size:12.0pt;
+	font-family:"Tahoma",sans-serif;}
+p.MsoAcetate, li.MsoAcetate, div.MsoAcetate
+	{mso-style-link:"Balloon Text Char";
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	font-size:9.0pt;
+	font-family:"Segoe UI",sans-serif;
+	letter-spacing:.2pt;}
+p.FronterPage, li.FronterPage, div.FronterPage
+	{mso-style-name:FronterPage;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	font-size:10.0pt;
+	font-family:"Times New Roman",serif;}
+span.Para10pt
+	{mso-style-name:Para10pt;
+	font-family:"Times New Roman",serif;}
+p.PrefileFronterTitle, li.PrefileFronterTitle, div.PrefileFronterTitle
+	{mso-style-name:PrefileFronterTitle;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:center;
+	font-size:17.0pt;
+	font-family:"Times New Roman",serif;
+	letter-spacing:.2pt;}
+p.StylePrefileFronterTitleLeft, li.StylePrefileFronterTitleLeft, div.StylePrefileFronterTitleLeft
+	{mso-style-name:"Style PrefileFronterTitle + Left";
+	margin-top:0in;
+	margin-right:-.2in;
+	margin-bottom:0in;
+	margin-left:0in;
+	margin-bottom:.0001pt;
+	font-size:17.0pt;
+	font-family:"Times New Roman",serif;
+	letter-spacing:.2pt;}
+span.BillHead
+	{mso-style-name:BillHead;
+	font-family:"Times New Roman",serif;
+	font-variant:small-caps;
+	font-weight:bold;}
+span.BillHeading2
+	{mso-style-name:BillHeading2;
+	font-family:"Times New Roman",serif;
+	font-variant:small-caps;
+	font-weight:bold;}
+span.BillLanguage
+	{mso-style-name:BillLanguage;
+	font-family:"Times New Roman",serif;
+	font-style:italic;}
+p.HangingAnAct, li.HangingAnAct, div.HangingAnAct
+	{mso-style-name:HangingAnAct;
+	mso-style-link:"HangingAnAct Char";
+	margin-top:0in;
+	margin-right:0in;
+	margin-bottom:0in;
+	margin-left:.2in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	text-indent:-.2in;
+	line-height:120%;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	letter-spacing:.2pt;}
+span.HangingAnActChar
+	{mso-style-name:"HangingAnAct Char";
+	mso-style-link:HangingAnAct;
+	letter-spacing:.2pt;}
+span.11ptChar
+	{mso-style-name:11ptChar;
+	font-family:"Times New Roman",serif;}
+span.BillHeadUnBold
+	{mso-style-name:BillHeadUnBold;
+	font-family:"Times New Roman",serif;
+	font-variant:small-caps;}
+p.bpuBill, li.bpuBill, div.bpuBill
+	{mso-style-name:bpuBill;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:center;
+	line-height:120%;
+	font-size:26.0pt;
+	font-family:"Times New Roman",serif;
+	font-weight:bold;}
+p.bpuHeadSpon, li.bpuHeadSpon, div.bpuHeadSpon
+	{mso-style-name:bpuHeadSpon;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:center;
+	line-height:120%;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;}
+span.bpuHeadSponChar
+	{mso-style-name:bpuHeadSponChar;
+	font-family:"Times New Roman",serif;
+	font-weight:bold;}
+p.bpuIntro, li.bpuIntro, div.bpuIntro
+	{mso-style-name:bpuIntro;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:center;
+	line-height:120%;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;}
+p.bpuLegislature, li.bpuLegislature, div.bpuLegislature
+	{mso-style-name:bpuLegislature;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:center;
+	line-height:120%;
+	font-size:24.0pt;
+	font-family:"Times New Roman",serif;
+	font-weight:bold;}
+p.bpuNormText, li.bpuNormText, div.bpuNormText
+	{mso-style-name:bpuNormText;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	line-height:120%;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;}
+p.bpuReprint, li.bpuReprint, div.bpuReprint
+	{mso-style-name:bpuReprint;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:center;
+	line-height:120%;
+	font-size:22.0pt;
+	font-family:"Times New Roman",serif;
+	letter-spacing:.2pt;}
+p.bpuSponsor, li.bpuSponsor, div.bpuSponsor
+	{mso-style-name:bpuSponsor;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	line-height:120%;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	font-weight:bold;}
+p.bpuState, li.bpuState, div.bpuState
+	{mso-style-name:bpuState;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:center;
+	line-height:120%;
+	font-size:32.0pt;
+	font-family:"Arial",sans-serif;
+	font-weight:bold;}
+span.charMarlett
+	{mso-style-name:charMarlett;
+	font-family:Marlett;}
+p.ElevenPt, li.ElevenPt, div.ElevenPt
+	{mso-style-name:ElevenPt;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	font-size:11.0pt;
+	font-family:"Times New Roman",serif;}
+p.FronterPage12pt, li.FronterPage12pt, div.FronterPage12pt
+	{mso-style-name:FronterPage12pt;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;}
+p.FronterPageBillHeading, li.FronterPageBillHeading, div.FronterPageBillHeading
+	{mso-style-name:FronterPageBillHeading;
+	margin-top:0in;
+	margin-right:0in;
+	margin-bottom:0in;
+	margin-left:.2in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	text-indent:-.2in;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	font-variant:small-caps;}
+p.FronterPageNOCAPS, li.FronterPageNOCAPS, div.FronterPageNOCAPS
+	{mso-style-name:FronterPageNOCAPS;
+	margin-top:0in;
+	margin-right:0in;
+	margin-bottom:0in;
+	margin-left:.2in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	text-indent:-.2in;
+	font-size:12.0pt;
+	font-family:"Times",serif;}
+p.FronterPageTBox2, li.FronterPageTBox2, div.FronterPageTBox2
+	{mso-style-name:FronterPageTBox2;
+	margin:0in;
+	margin-bottom:.0001pt;
+	font-size:10.0pt;
+	font-family:"Times New Roman",serif;}
+p.FronterPageTextBox, li.FronterPageTextBox, div.FronterPageTextBox
+	{mso-style-name:FronterPageTextBox;
+	margin:0in;
+	margin-bottom:.0001pt;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	font-weight:bold;}
+p.FronterSameAs, li.FronterSameAs, div.FronterSameAs
+	{mso-style-name:FronterSameAs;
+	margin:0in;
+	margin-bottom:.0001pt;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;}
+p.Pg2Footer, li.Pg2Footer, div.Pg2Footer
+	{mso-style-name:Pg2Footer;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	font-size:8.0pt;
+	font-family:"Times New Roman",serif;
+	font-weight:bold;}
+span.Style10pt
+	{mso-style-name:"Style 10 pt";
+	font-family:"Times New Roman",serif;}
+p.StyleFronterPage11pt, li.StyleFronterPage11pt, div.StyleFronterPage11pt
+	{mso-style-name:"Style FronterPage + 11 pt";
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;}
+p.StyleFronterPageLoweredby3pt, li.StyleFronterPageLoweredby3pt, div.StyleFronterPageLoweredby3pt
+	{mso-style-name:"Style FronterPage + Lowered by  3 pt";
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	font-size:10.0pt;
+	font-family:"Times New Roman",serif;
+	position:relative;
+	top:3.0pt;}
+p.StyleFronterSameAsPatternSolid100White, li.StyleFronterSameAsPatternSolid100White, div.StyleFronterSameAsPatternSolid100White
+	{mso-style-name:"Style FronterSameAs + Pattern\: Solid \(100%\) \(White\)";
+	margin:0in;
+	margin-bottom:.0001pt;
+	background:white;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;}
+p.Style1, li.Style1, div.Style1
+	{mso-style-name:Style1;
+	margin-top:0in;
+	margin-right:0in;
+	margin-bottom:0in;
+	margin-left:.5in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	font-size:10.0pt;
+	font-family:"Times New Roman",serif;}
+span.Whereas
+	{mso-style-name:Whereas;
+	font-family:"Times New Roman",serif;
+	font-variant:small-caps;
+	font-weight:bold;}
+p.bpuWpGraphic, li.bpuWpGraphic, div.bpuWpGraphic
+	{mso-style-name:bpuWpGraphic;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:center;
+	line-height:120%;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	letter-spacing:.2pt;}
+span.LeftBrackt
+	{mso-style-name:LeftBrackt;
+	font-family:"Albertus Extra Bold",sans-serif;
+	font-weight:bold;}
+span.RightBrackt
+	{mso-style-name:RightBrackt;
+	font-family:"Albertus Extra Bold",sans-serif;
+	font-weight:bold;}
+span.Superscript
+	{mso-style-name:Superscript;
+	font-family:"Albertus",sans-serif;
+	font-weight:bold;
+	vertical-align:super;}
+p.sponUdate, li.sponUdate, div.sponUdate
+	{mso-style-name:sponUdate;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:center;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	font-weight:bold;}
+span.BoldItal
+	{mso-style-name:BoldItal;
+	font-weight:bold;
+	font-style:italic;}
+p.amendfooter, li.amendfooter, div.amendfooter
+	{mso-style-name:amendfooter;
+	margin:0in;
+	margin-bottom:.0001pt;
+	font-size:9.0pt;
+	font-family:"Times New Roman",serif;
+	font-weight:bold;}
+p.HangingSup, li.HangingSup, div.HangingSup
+	{mso-style-name:HangingSup;
+	margin-top:0in;
+	margin-right:0in;
+	margin-bottom:0in;
+	margin-left:.2in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	text-indent:-.2in;
+	line-height:120%;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	letter-spacing:.2pt;}
+p.HangingTableBottom, li.HangingTableBottom, div.HangingTableBottom
+	{mso-style-name:HangingTableBottom;
+	margin-top:0in;
+	margin-right:1.0in;
+	margin-bottom:0in;
+	margin-left:.8in;
+	margin-bottom:.0001pt;
+	text-indent:-.8in;
+	line-height:120%;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	letter-spacing:.2pt;}
+p.HangingTableTop, li.HangingTableTop, div.HangingTableTop
+	{mso-style-name:HangingTableTop;
+	margin-top:0in;
+	margin-right:.5in;
+	margin-bottom:0in;
+	margin-left:.8in;
+	margin-bottom:.0001pt;
+	text-indent:-.8in;
+	line-height:120%;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	letter-spacing:.2pt;}
+span.BalloonTextChar
+	{mso-style-name:"Balloon Text Char";
+	mso-style-link:"Balloon Text";
+	font-family:"Segoe UI",sans-serif;
+	letter-spacing:.2pt;}
+.MsoChpDefault
+	{font-size:10.0pt;}
+ /* Page Definitions */
+ @page WordSection1
+	{size:8.5in 14.0in;
+	margin:1.5in 1.0in 1.0in 1.0in;}
+div.WordSection1
+	{page:WordSection1;}
+@page WordSection2
+	{size:8.5in 14.0in;
+	margin:1.5in 113.75pt 1.0in 113.75pt;}
+div.WordSection2
+	{page:WordSection2;}
+@page WordSection3
+	{size:8.5in 14.0in;
+	margin:1.0in 1.75in 94.5pt 2.0in;}
+div.WordSection3
+	{page:WordSection3;}
+-->
+</style>
+
+</head>
+
+<body lang=EN-US>
+
+<div class=WordSection1>
+
+<p class=bpuBill><a name=bpuFrontPg></a>ASSEMBLY, No. 359 </p>
+
+<p class=bpuWpGraphic></p>
+
+<p class=bpuState>STATE OF NEW JERSEY</p>
+
+<p class=bpuLegislature>221st LEGISLATURE</p>
+
+<p class=bpuWpGraphic>  </p>
+
+<p class=bpuIntro>PRE-FILED FOR INTRODUCTION IN THE 2024 SESSION</p>
+
+<p class=bpuIntro>&nbsp;</p>
+
+</div>
+
+<span style='font-size:12.0pt;line-height:120%;font-family:"Times New Roman",serif'><br
+clear=all style='page-break-before:auto'>
+</span>
+
+<div class=WordSection2>
+
+<p class=bpuIntro>&nbsp;</p>
+
+<p class=bpuSponsor>Sponsored by:</p>
+
+<p class=bpuSponsor>Assemblyman  STERLEY S. STANLEY</p>
+
+<p class=bpuSponsor>District 18 (Middlesex)</p>
+
+<p class=bpuSponsor>&nbsp;</p>
+
+<p class=bpuSponsor>&nbsp;</p>
+
+<p class=bpuSponsor>&nbsp;</p>
+
+<p class=bpuSponsor>&nbsp;</p>
+
+<p class=bpuSponsor>SYNOPSIS</p>
+
+<p class=bpuNormText>     Removes requirement for promulgation by Governor of
+national census. </p>
+
+<p class=bpuNormText> </p>
+
+<p class=bpuSponsor>CURRENT VERSION OF TEXT </p>
+
+<p class=bpuNormText>     Introduced Pending Technical Review by Legislative
+Counsel.</p>
+
+<p class=bpuNormText>   </p>
+
+</div>
+
+<span style='font-size:10.0pt;font-family:"Times New Roman",serif'><br
+clear=all style='page-break-before:always'>
+</span>
+
+<div class=WordSection3>
+
+<p class=HangingAnAct style='line-height:150%'><span class=BillHead>An Act</span><span
+class=HangingAnActChar> concerning the promulgation by the Governor of the
+national census and amending various parts of the statutory law.</span></p>
+
+<p class=MsoNormal style='line-height:150%'>&nbsp;</p>
+
+<p class=MsoNormal style='line-height:150%'>     <span class=BillHeading2>Be It
+Enacted </span><span class=BillLanguage>by the Senate and General Assembly of
+the State of New Jersey:</span></p>
+
+<p class=MsoNormal style='line-height:150%'>&nbsp;</p>
+
+<p class=MsoNormal style='line-height:150%'>     1.    R.S.52:4-1 is amended to
+read as follows:</p>
+
+<p class=MsoNormal style='line-height:150%'>     52:4-1.    The governor is
+authorized to <b><span style='font-family:"Albertus Extra Bold",sans-serif'>[</span></b>file
+in the office of the secretary of state a copy of the bulletin issued by the
+director of the national census or other officer having charge thereof, and
+showing the population of the state<b><span style='font-family:"Albertus Extra Bold",sans-serif'>]</span></b>
+<u>issue a statement declaring the date on which the Governor received the
+federal decennial census</u>.  The <b><span style='font-family:"Albertus Extra Bold",sans-serif'>[</span></b>filing
+of such bulletin<b><span style='font-family:"Albertus Extra Bold",sans-serif'>]</span></b>
+<u>statement</u> shall be <b><span style='font-family:"Albertus Extra Bold",sans-serif'>[</span></b>an
+official promulgation<b><span style='font-family:"Albertus Extra Bold",sans-serif'>]</span></b>
+<u>deemed determinative</u> of <u>the date on which the Governor received</u>
+such census<b><span style='font-family:"Albertus Extra Bold",sans-serif'>[</span></b>,
+which shall take effect immediately<b><span style='font-family:"Albertus Extra Bold",sans-serif'>]</span></b>. 
+<u>Whenever in any statute or regulation reference is made to promulgation of
+the federal decennial census, the same shall mean and refer to the receipt by
+the Governor of the official federal decennial census.</u></p>
+
+<p class=MsoNormal style='line-height:150%'>(cf: R.S.52:4-1)</p>
+
+<p class=MsoNormal style='line-height:150%'>&nbsp;</p>
+
+<p class=MsoNormal style='line-height:150%'>     2.    Section 5 of P.L.1995,
+c.425 (C.34:13A-16.2) is amended to read as follows:</p>
+
+<p class=MsoNormal style='line-height:150%'>     5.    a.   The commission
+shall promulgate guidelines for determining the comparability of jurisdictions
+for the purposes of paragraph (2) of subsection g. of section 3 of P.L.1977,
+c.85 (C.34:13A-16).</p>
+
+<p class=MsoNormal style='line-height:150%'>     b.    The commission shall
+review the guidelines promulgated under this section at least once every four
+years and may modify or amend them as is deemed necessary; provided, however,
+that the commission shall review and modify those guidelines in each year in
+which a federal decennial census <b><span style='font-family:"Albertus Extra Bold",sans-serif'>[</span></b>becomes
+effective pursuant to R.S.52:4-1<b><span style='font-family:"Albertus Extra Bold",sans-serif'>]</span></b>
+<u>is received by the Governor</u>.</p>
+
+<p class=MsoNormal style='line-height:150%'>(cf: P.L.1995, c.425, s.5)</p>
+
+<p class=MsoNormal style='line-height:150%'>&nbsp;</p>
+
+<p class=MsoNormal style='line-height:150%'>     3.    N.J.S.40A:6-2 is amended
+to read as follows:</p>
+
+<p class=MsoNormal style='line-height:150%'>     40A:6-2.     Whenever the
+classification of any county is changed by reason of increase of population as
+shown by any future federal decennial census, the change in class shall be
+deemed to take effect on July 1 following the <b><span style='font-family:"Albertus Extra Bold",sans-serif'>[</span></b>promulgation
+thereof pursuant to R.S.&nbsp;52:4-1<b><span style='font-family:"Albertus Extra Bold",sans-serif'>]</span></b>&nbsp;<u>receipt
+by the Governor of the federal decennial census</u>.</p>
+
+<p class=MsoNormal style='line-height:150%'>(cf: P.L.1981, c.462, s.45)<br
+clear=all style='page-break-before:always'>
+</p>
+
+<p class=MsoNormal style='line-height:150%'>     4.    N.J.S.40A:6-6 is amended
+to read as follows:</p>
+
+<p class=MsoNormal style='line-height:150%'>     40A:6-6.     A federal
+decennial census shall <b><span style='font-family:"Albertus Extra Bold",sans-serif'>[</span></b>take
+effect and<b><span style='font-family:"Albertus Extra Bold",sans-serif'>]</span></b>
+be applicable to the classification of all cities within 90 days after its <b><span
+style='font-family:"Albertus Extra Bold",sans-serif'>[</span></b>official
+promulgation pursuant to R.S. 52:4-1<b><span style='font-family:"Albertus Extra Bold",sans-serif'>]</span></b>
+<u>receipt by the Governor</u>.</p>
+
+<p class=MsoNormal style='line-height:150%'>(cf: P.L.1981, c.462, s.46)</p>
+
+<p class=MsoNormal style='line-height:150%'>&nbsp;</p>
+
+<p class=MsoNormal style='line-height:150%'>     5.    Section 5 of P.L.1981,
+c.496 (C.40:44-13) is amended to read as follows:</p>
+
+<p class=MsoNormal style='line-height:150%'>     5.  a.  Within 5 days
+following any election at which the voters of the municipality shall have
+adopted a charter, or an amendment thereof, or a form of government requiring
+the division of the municipality into a number of wards, the ward commissioners
+shall meet and, having first taken and subscribed, before an officer authorized
+to administer oaths, an oath to faithfully and impartially perform their
+duties, shall proceed to divide the municipality into wards as required by the
+charter or form of government and this act.</p>
+
+<p class=MsoNormal style='line-height:150%'>     b.    Within 30 days following
+the final adoption pursuant to law by the municipal governing body of any
+ordinance which by its terms requires that the municipality be divided into
+wards, or that the existing wards of the municipality be increased or
+decreased, or that the existing ward boundaries of  the municipality be
+adjusted to allow for the annexation or deannexation of  territory, the ward
+commissioners shall meet in the manner provided in subsection a. of this
+section and proceed to divide the municipality into wards, or to make such adjustments
+in ward boundaries, as shall be required to conform with the provisions of the
+ordinance and this act.</p>
+
+<p class=MsoNormal style='line-height:150%'>     c.     Within 3 months
+following the <b><span style='font-family:"Albertus Extra Bold",sans-serif'>[</span></b>promulgation<b><span
+style='font-family:"Albertus Extra Bold",sans-serif'>]</span></b> <u>receipt</u>
+by the Governor <b><span style='font-family:"Albertus Extra Bold",sans-serif'>[</span></b>pursuant
+to law<b><span style='font-family:"Albertus Extra Bold",sans-serif'>]</span></b>
+of each Federal decennial census, the ward commissioners shall meet in the
+manner provided in subsection a. of this section and proceed to make such
+adjustments in ward boundaries as shall be necessary to conform them to the
+requirements of this act.</p>
+
+<p class=MsoNormal style='line-height:150%'>(cf: P.L.1981, c.496, s.5)</p>
+
+<p class=MsoNormal style='line-height:150%'>&nbsp;</p>
+
+<p class=MsoNormal style='line-height:150%'>     6.    N.J.S.18A:64A-8 is
+amended to read as follows:</p>
+
+<p class=MsoNormal style='line-height:150%'>     18A:64A-8.  For each county
+college there shall be a board of trustees, consisting of the county
+superintendent of schools and 10 persons, eight of whom shall be appointed by
+the appointing authority of the county with the advice and consent of the board
+of chosen freeholders, at least two of whom shall be women and two of whom
+shall be appointed by the Governor, according to criteria and for such initial
+terms as shall be established.  However, no trustee shall be appointed after
+July 1, 1994 who is an employee of a constituent county.  The president of the
+college shall serve as an ex officio member of the board of trustees without
+vote.  In addition, the student body of each county college shall be entitled
+to elect from the graduating class one representative to serve as a member on
+the board of trustees for a term of one year commencing at the first meeting of
+the board in July following graduation of his class.  The student
+representative may be granted voting rights by a majority vote of the members
+of the board of trustees.  If the board of trustees grants the student
+representative voting rights and all members of the board are present at the
+board meeting and there is a tie vote, the chairman shall break the tie.</p>
+
+<p class=MsoNormal style='line-height:150%'>     The appointing authority of
+the county shall establish a trustee search committee of not less than five
+members who shall be residents of the county.  The members of the trustee
+search committee shall not be elected public officials and shall not be
+eligible for appointment to the board of trustees for a period of six months
+after their service on the trustee search committee.  The trustee search
+committee shall nominate individuals for consideration by the appointing
+authority of the county for appointment to the board of trustees.</p>
+
+<p class=MsoNormal style='line-height:150%'>     When a county college is
+established by more than one county, the board of trustees shall be increased
+by two members for each additional participating county.  The membership of the
+board of trustees shall be apportioned by the commission among the several
+counties as nearly as may be according to the number of inhabitants in each
+county as shown by the last federal census, officially <b><span
+style='font-family:"Albertus Extra Bold",sans-serif'>[</span></b>promulgated in<b><span
+style='font-family:"Albertus Extra Bold",sans-serif'>]</span></b> <u>received
+by the Governor of</u> this State.  Each apportionment shall continue in effect
+until a reapportionment shall become necessary by reason of <b><span
+style='font-family:"Albertus Extra Bold",sans-serif'>[</span></b>the official
+promulgation<b><span style='font-family:"Albertus Extra Bold",sans-serif'>]</span></b>
+<u>receipt by the Governor</u> of the next federal census or the enlargement of
+the board by the admission of one or more additional counties as provided for
+in section 18A:64A-24.  Each county shall be entitled to have at least two
+members and the county superintendent of the schools of said county on the
+board of trustees.</p>
+
+<p class=MsoNormal style='line-height:150%'>(cf: P.L.2007, c.147, s.1)</p>
+
+<p class=MsoNormal style='line-height:150%'>&nbsp;</p>
+
+<p class=MsoNormal style='line-height:150%'>     7.    Section 1 of P.L.1967,
+c.271 (C.18A:13-9) is amended to read as follows:</p>
+
+<p class=MsoNormal style='line-height:150%'>     1.    Each apportionment shall
+continue in effect unless and until a reapportionment shall become necessary by
+reason of the <b><span style='font-family:"Albertus Extra Bold",sans-serif'>[</span></b>official
+promulgation<b><span style='font-family:"Albertus Extra Bold",sans-serif'>]</span></b>
+<u>receipt by the Governor</u> of the next Federal census or the enlargement of
+the regional district by the admission of one or more local districts.  In any
+such case, immediately after the <b><span style='font-family:"Albertus Extra Bold",sans-serif'>[</span></b>official
+promulgation<b><span style='font-family:"Albertus Extra Bold",sans-serif'>]</span></b>
+<u>receipt by the Governor</u> of said census or the certification of a
+favorable result of the election for enlargement of the regional district the
+county superintendent or county superintendents of the county or counties in
+which the constituent districts are situate shall reapportion the members
+accordingly but all members shall continue in office for the terms for which
+they were elected or appointed notwithstanding any reapportionment.  If any
+constituent district shall become entitled to increased representation on the
+board the additional members shall be elected at the next annual school
+election of the regional district.  If, as a result of such reapportionment, a
+disproportionate number  of the total representatives of any one constituent
+district to a regional  board are to be elected at a single annual school
+election, the commissioner  shall have the power, on petition of a constituent
+district board of education,  to alter the term of any member representing such
+constituent district by not  more than 1 year, so as to temporarily apportion,
+as equally as possible over  any given 3-year period, the election of the
+members representing such  constituent district.</p>
+
+<p class=MsoNormal style='line-height:150%'>(cf: P.L.1977, c.327, s.1)</p>
+
+<p class=MsoNormal style='line-height:150%'>&nbsp;</p>
+
+<p class=MsoNormal style='line-height:150%'>     8.    Section 2 of P.L.2017,
+c.45 (C.18A:13-9a) is amended to read as follows:</p>
+
+<p class=MsoNormal style='line-height:150%'>     2.    Notwithstanding the
+provisions of N.J.S.18A:13-9 or any other section of law to the contrary, in
+the case in which the membership of the board of education of the regional
+district is apportioned pursuant to section 1 or section 3 of P.L.2017, c.45
+(C.18A:13-34a or C.18A:13-46.1), the apportionment shall continue in effect
+until the <b><span style='font-family:"Albertus Extra Bold",sans-serif'>[</span></b>official
+promulgation<b><span style='font-family:"Albertus Extra Bold",sans-serif'>]</span></b>
+<u>receipt by the Governor</u> of the next federal census.  Immediately after
+the <b><span style='font-family:"Albertus Extra Bold",sans-serif'>[</span></b>official
+promulgation<b><span style='font-family:"Albertus Extra Bold",sans-serif'>]</span></b>
+<u>receipt by the Governor</u> of a federal census, the Commissioner of
+Education shall consult with the constituent districts of the regional district
+to determine whether or not to reapportion the membership of the board of
+education of the regional district.  All members of the board of education of
+the regional district shall continue in office for the terms for which they
+were elected or appointed notwithstanding any reapportionment ordered by the
+commissioner.  If any constituent district receives increased representation on
+the board as a result of a reapportionment ordered by the commissioner, the
+additional members shall be elected at the next annual school election of the
+regional district. If, as a result of such reapportionment, a disproportionate
+number of the total representatives of any one constituent district to a
+regional board are to be elected at a single annual school election, the
+commissioner shall have the power, on petition of a constituent district board
+of education, to alter the term of any member representing such constituent
+district by not more than one year, so as to temporarily apportion, as equally
+as possible over any given three-year period, the election of the members
+representing such constituent district.</p>
+
+<p class=MsoNormal style='line-height:150%'>(cf: P.L.2017, c.45, s.2)</p>
+
+<p class=MsoNormal style='line-height:150%'>&nbsp;</p>
+
+<p class=MsoNormal style='line-height:150%'>     9.    Section 1 of P.L.1970,
+c.305 (C.18A:13-9.1) is amended to read as follows:</p>
+
+<p class=MsoNormal style='line-height:150%'>     1.    Whenever the board of
+education of a regional district shall, following the  taking of a Federal
+decennial census and the issuance of preliminary populations of the constituent
+districts pursuant to said census but prior to the issuance of the final
+populations of said districts and the <b><span style='font-family:"Albertus Extra Bold",sans-serif'>[</span></b>official
+promulgation<b><span style='font-family:"Albertus Extra Bold",sans-serif'>]</span></b>
+<u>receipt by the Governor</u> of said census in this State, determine that (a)
+said final populations and <b><span style='font-family:"Albertus Extra Bold",sans-serif'>[</span></b>official
+promulgation<b><span style='font-family:"Albertus Extra Bold",sans-serif'>]</span></b>
+<u>receipt by the Governor of the census</u> shall not be available in time for
+the next succeeding election of members of said board, (b) said preliminary
+figures  indicate that significant changes in the number of members to be
+allocated to  the constituent districts will result, and (c) the allocation of
+members among  the constituent districts on the basis of the present official
+census effective  in this State will result in inequitable representation, it
+may, by resolution  unanimously adopted and approved by the Commissioner of
+Education, provide  that, notwithstanding the provisions of any other law to
+the contrary, the  members to be next elected pursuant to article 7 of chapter
+13 of Title 18A of  the New Jersey Statutes shall be elected at a special
+election to be held on a  day no later than 60 days after the <b><span
+style='font-family:"Albertus Extra Bold",sans-serif'>[</span></b>official
+promulgation<b><span style='font-family:"Albertus Extra Bold",sans-serif'>]</span></b>
+<u>receipt by the Governor</u> of said census in  this State as specified in
+said resolution.</p>
+
+<p class=MsoNormal style='line-height:150%'>(cf: P.L.1970, c.305, s.1)</p>
+
+<p class=MsoNormal style='line-height:150%'>&nbsp;</p>
+
+<p class=MsoNormal style='line-height:150%'>     10.     Section 3 of P.L.1990,
+c.85 (C.52:27D-386) is amended to read as follows:</p>
+
+<p class=MsoNormal style='line-height:150%'>     3.    As used in this act,
+&quot;qualifying municipality&quot; means a municipality which:</p>
+
+<p class=MsoNormal style='line-height:150%'>     a.     does not receive aid
+under P.L.1978, c.14 (C.52:27D-178&nbsp;et&nbsp;seq.);</p>
+
+<p class=MsoNormal style='line-height:150%'>     b.    has a population density
+that exceeds six times the State population density, according to the most
+recent State population and area estimates reported by the New Jersey
+Department of Labor, Division of Labor Market and Demographic Research, except
+that in the year of <b><span style='font-family:"Albertus Extra Bold",sans-serif'>[</span></b>promulgation<b><span
+style='font-family:"Albertus Extra Bold",sans-serif'>]</span></b> <u>receipt by
+the Governor</u> of a federal decennial census, the census figures shall be
+used;  </p>
+
+<p class=MsoNormal style='line-height:150%'>     c.     has a population that
+exceeds 7,500 residents; and</p>
+
+<p class=MsoNormal style='line-height:150%'>     d.    is located in any of the
+five most densely populated counties, according to the most recent State
+population estimates reported by the New Jersey Department of Labor, Division
+of Labor Market and Demographic Research, except that in the year of <b><span
+style='font-family:"Albertus Extra Bold",sans-serif'>[</span></b>promulgation<b><span
+style='font-family:"Albertus Extra Bold",sans-serif'>]</span></b> <u>receipt by
+the Governor</u> of a federal decennial census, the census figures shall be
+used.</p>
+
+<p class=MsoNormal style='line-height:150%'>(cf: P.L.1990, c.85, s.3)</p>
+
+<p class=MsoNormal style='line-height:150%'>&nbsp;</p>
+
+<p class=MsoNormal style='line-height:150%'>     11.  This act shall take
+effect immediately and shall be retroactive to July 1, 2021.<br clear=all
+style='page-break-before:always'>
+</p>
+
+<p class=MsoNormal align=center style='text-align:center;line-height:150%'>STATEMENT</p>
+
+<p class=MsoNormal style='line-height:150%'>&nbsp;</p>
+
+<p class=MsoNormal style='line-height:150%'><span style='line-height:150%;
+letter-spacing:0pt'>      This bill removes the requirement for promulgation by
+the Governor of the national census. Under current law, the governor is
+authorized to file in the office of the Secretary of State a copy of the
+bulletin issued by the director of the national census.  The filing is an
+official promulgation of the census. This bill removes that requirement.</span></p>
+
+<p class=MsoNormal style='line-height:150%'><span style='line-height:150%;
+letter-spacing:0pt'>      The director of the national census no longer issues
+a bulletin regarding the census.  The information is now available online
+directly from the Census Bureau and has already been published online by the
+Secretary of State.  Thus, the Governor has already made this information
+available and the promulgation requirement is no longer necessary.  This bill
+authorizes the Governor to issue a statement declaring the date on which the
+census was received.  The bill also states that whenever in any statute or
+regulation reference is made to promulgation of the federal decennial census,
+the same will mean and refer to the receipt by the Governor of the official
+federal decennial census.</span></p>
+
+</div>
+
+</body>
+
+</html>

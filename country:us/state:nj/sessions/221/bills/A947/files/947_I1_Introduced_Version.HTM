@@ -1,0 +1,782 @@
+<html>
+
+<head>
+<meta http-equiv=Content-Type content="text/html; charset=windows-1252">
+<meta name=Generator content="Microsoft Word 15 (filtered)">
+<title>A947</title>
+
+<style>
+<!--
+ /* Font Definitions */
+ @font-face
+	{font-family:"Cambria Math";
+	panose-1:2 4 5 3 5 4 6 3 2 4;}
+@font-face
+	{font-family:"Albertus Extra Bold";
+	panose-1:2 14 8 2 4 3 4 2 2 4;}
+@font-face
+	{font-family:Marlett;
+	panose-1:0 0 0 0 0 0 0 0 0 0;}
+@font-face
+	{font-family:Tahoma;
+	panose-1:2 11 6 4 3 5 4 4 2 4;}
+@font-face
+	{font-family:Times;
+	panose-1:2 2 6 3 6 4 5 2 3 4;}
+@font-face
+	{font-family:Albertus;
+	panose-1:0 0 0 0 0 0 0 0 0 0;}
+@font-face
+	{font-family:"Segoe UI";
+	panose-1:2 11 5 2 4 2 4 2 2 3;}
+ /* Style Definitions */
+ p.MsoNormal, li.MsoNormal, div.MsoNormal
+	{margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	line-height:120%;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	letter-spacing:.2pt;}
+p.MsoHeader, li.MsoHeader, div.MsoHeader
+	{margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;}
+p.MsoFooter, li.MsoFooter, div.MsoFooter
+	{margin:0in;
+	margin-bottom:.0001pt;
+	font-size:9.0pt;
+	font-family:"Times New Roman",serif;
+	font-weight:bold;}
+p.MsoDocumentMap, li.MsoDocumentMap, div.MsoDocumentMap
+	{margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	background:navy;
+	font-size:12.0pt;
+	font-family:"Tahoma",sans-serif;}
+p.MsoAcetate, li.MsoAcetate, div.MsoAcetate
+	{mso-style-link:"Balloon Text Char";
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	font-size:9.0pt;
+	font-family:"Segoe UI",sans-serif;
+	letter-spacing:.2pt;}
+p.FronterPage, li.FronterPage, div.FronterPage
+	{mso-style-name:FronterPage;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	font-size:10.0pt;
+	font-family:"Times New Roman",serif;}
+span.Para10pt
+	{mso-style-name:Para10pt;
+	font-family:"Times New Roman",serif;}
+p.PrefileFronterTitle, li.PrefileFronterTitle, div.PrefileFronterTitle
+	{mso-style-name:PrefileFronterTitle;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:center;
+	font-size:17.0pt;
+	font-family:"Times New Roman",serif;
+	letter-spacing:.2pt;}
+p.StylePrefileFronterTitleLeft, li.StylePrefileFronterTitleLeft, div.StylePrefileFronterTitleLeft
+	{mso-style-name:"Style PrefileFronterTitle + Left";
+	margin-top:0in;
+	margin-right:-.2in;
+	margin-bottom:0in;
+	margin-left:0in;
+	margin-bottom:.0001pt;
+	font-size:17.0pt;
+	font-family:"Times New Roman",serif;
+	letter-spacing:.2pt;}
+span.BillHead
+	{mso-style-name:BillHead;
+	font-family:"Times New Roman",serif;
+	font-variant:small-caps;
+	font-weight:bold;}
+span.BillHeading2
+	{mso-style-name:BillHeading2;
+	font-family:"Times New Roman",serif;
+	font-variant:small-caps;
+	font-weight:bold;}
+span.BillLanguage
+	{mso-style-name:BillLanguage;
+	font-family:"Times New Roman",serif;
+	font-style:italic;}
+p.HangingAnAct, li.HangingAnAct, div.HangingAnAct
+	{mso-style-name:HangingAnAct;
+	mso-style-link:"HangingAnAct Char";
+	margin-top:0in;
+	margin-right:0in;
+	margin-bottom:0in;
+	margin-left:.2in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	text-indent:-.2in;
+	line-height:120%;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	letter-spacing:.2pt;}
+span.HangingAnActChar
+	{mso-style-name:"HangingAnAct Char";
+	mso-style-link:HangingAnAct;
+	letter-spacing:.2pt;}
+span.11ptChar
+	{mso-style-name:11ptChar;
+	font-family:"Times New Roman",serif;}
+span.BillHeadUnBold
+	{mso-style-name:BillHeadUnBold;
+	font-family:"Times New Roman",serif;
+	font-variant:small-caps;}
+p.bpuBill, li.bpuBill, div.bpuBill
+	{mso-style-name:bpuBill;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:center;
+	line-height:120%;
+	font-size:26.0pt;
+	font-family:"Times New Roman",serif;
+	font-weight:bold;}
+p.bpuHeadSpon, li.bpuHeadSpon, div.bpuHeadSpon
+	{mso-style-name:bpuHeadSpon;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:center;
+	line-height:120%;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;}
+span.bpuHeadSponChar
+	{mso-style-name:bpuHeadSponChar;
+	font-family:"Times New Roman",serif;
+	font-weight:bold;}
+p.bpuIntro, li.bpuIntro, div.bpuIntro
+	{mso-style-name:bpuIntro;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:center;
+	line-height:120%;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;}
+p.bpuLegislature, li.bpuLegislature, div.bpuLegislature
+	{mso-style-name:bpuLegislature;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:center;
+	line-height:120%;
+	font-size:24.0pt;
+	font-family:"Times New Roman",serif;
+	font-weight:bold;}
+p.bpuNormText, li.bpuNormText, div.bpuNormText
+	{mso-style-name:bpuNormText;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	line-height:120%;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;}
+p.bpuReprint, li.bpuReprint, div.bpuReprint
+	{mso-style-name:bpuReprint;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:center;
+	line-height:120%;
+	font-size:22.0pt;
+	font-family:"Times New Roman",serif;
+	letter-spacing:.2pt;}
+p.bpuSponsor, li.bpuSponsor, div.bpuSponsor
+	{mso-style-name:bpuSponsor;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	line-height:120%;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	font-weight:bold;}
+p.bpuState, li.bpuState, div.bpuState
+	{mso-style-name:bpuState;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:center;
+	line-height:120%;
+	font-size:32.0pt;
+	font-family:"Arial",sans-serif;
+	font-weight:bold;}
+span.charMarlett
+	{mso-style-name:charMarlett;
+	font-family:Marlett;}
+p.ElevenPt, li.ElevenPt, div.ElevenPt
+	{mso-style-name:ElevenPt;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	font-size:11.0pt;
+	font-family:"Times New Roman",serif;}
+p.FronterPage12pt, li.FronterPage12pt, div.FronterPage12pt
+	{mso-style-name:FronterPage12pt;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;}
+p.FronterPageBillHeading, li.FronterPageBillHeading, div.FronterPageBillHeading
+	{mso-style-name:FronterPageBillHeading;
+	margin-top:0in;
+	margin-right:0in;
+	margin-bottom:0in;
+	margin-left:.2in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	text-indent:-.2in;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	font-variant:small-caps;}
+p.FronterPageNOCAPS, li.FronterPageNOCAPS, div.FronterPageNOCAPS
+	{mso-style-name:FronterPageNOCAPS;
+	margin-top:0in;
+	margin-right:0in;
+	margin-bottom:0in;
+	margin-left:.2in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	text-indent:-.2in;
+	font-size:12.0pt;
+	font-family:"Times",serif;}
+p.FronterPageTBox2, li.FronterPageTBox2, div.FronterPageTBox2
+	{mso-style-name:FronterPageTBox2;
+	margin:0in;
+	margin-bottom:.0001pt;
+	font-size:10.0pt;
+	font-family:"Times New Roman",serif;}
+p.FronterPageTextBox, li.FronterPageTextBox, div.FronterPageTextBox
+	{mso-style-name:FronterPageTextBox;
+	margin:0in;
+	margin-bottom:.0001pt;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	font-weight:bold;}
+p.FronterSameAs, li.FronterSameAs, div.FronterSameAs
+	{mso-style-name:FronterSameAs;
+	margin:0in;
+	margin-bottom:.0001pt;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;}
+p.Pg2Footer, li.Pg2Footer, div.Pg2Footer
+	{mso-style-name:Pg2Footer;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	font-size:8.0pt;
+	font-family:"Times New Roman",serif;
+	font-weight:bold;}
+span.Style10pt
+	{mso-style-name:"Style 10 pt";
+	font-family:"Times New Roman",serif;}
+p.StyleFronterPage11pt, li.StyleFronterPage11pt, div.StyleFronterPage11pt
+	{mso-style-name:"Style FronterPage + 11 pt";
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;}
+p.StyleFronterPageLoweredby3pt, li.StyleFronterPageLoweredby3pt, div.StyleFronterPageLoweredby3pt
+	{mso-style-name:"Style FronterPage + Lowered by  3 pt";
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	font-size:10.0pt;
+	font-family:"Times New Roman",serif;
+	position:relative;
+	top:3.0pt;}
+p.StyleFronterSameAsPatternSolid100White, li.StyleFronterSameAsPatternSolid100White, div.StyleFronterSameAsPatternSolid100White
+	{mso-style-name:"Style FronterSameAs + Pattern\: Solid \(100%\) \(White\)";
+	margin:0in;
+	margin-bottom:.0001pt;
+	background:white;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;}
+p.Style1, li.Style1, div.Style1
+	{mso-style-name:Style1;
+	margin-top:0in;
+	margin-right:0in;
+	margin-bottom:0in;
+	margin-left:.5in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	font-size:10.0pt;
+	font-family:"Times New Roman",serif;}
+span.Whereas
+	{mso-style-name:Whereas;
+	font-family:"Times New Roman",serif;
+	font-variant:small-caps;
+	font-weight:bold;}
+p.bpuWpGraphic, li.bpuWpGraphic, div.bpuWpGraphic
+	{mso-style-name:bpuWpGraphic;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:center;
+	line-height:120%;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	letter-spacing:.2pt;}
+span.LeftBrackt
+	{mso-style-name:LeftBrackt;
+	font-family:"Albertus Extra Bold",sans-serif;
+	font-weight:bold;}
+span.RightBrackt
+	{mso-style-name:RightBrackt;
+	font-family:"Albertus Extra Bold",sans-serif;
+	font-weight:bold;}
+span.Superscript
+	{mso-style-name:Superscript;
+	font-family:"Albertus",sans-serif;
+	font-weight:bold;
+	vertical-align:super;}
+p.sponUdate, li.sponUdate, div.sponUdate
+	{mso-style-name:sponUdate;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:center;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	font-weight:bold;}
+span.BoldItal
+	{mso-style-name:BoldItal;
+	font-weight:bold;
+	font-style:italic;}
+p.amendfooter, li.amendfooter, div.amendfooter
+	{mso-style-name:amendfooter;
+	margin:0in;
+	margin-bottom:.0001pt;
+	font-size:9.0pt;
+	font-family:"Times New Roman",serif;
+	font-weight:bold;}
+p.HangingSup, li.HangingSup, div.HangingSup
+	{mso-style-name:HangingSup;
+	margin-top:0in;
+	margin-right:0in;
+	margin-bottom:0in;
+	margin-left:.2in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	text-indent:-.2in;
+	line-height:120%;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	letter-spacing:.2pt;}
+p.HangingTableBottom, li.HangingTableBottom, div.HangingTableBottom
+	{mso-style-name:HangingTableBottom;
+	margin-top:0in;
+	margin-right:1.0in;
+	margin-bottom:0in;
+	margin-left:.8in;
+	margin-bottom:.0001pt;
+	text-indent:-.8in;
+	line-height:120%;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	letter-spacing:.2pt;}
+p.HangingTableTop, li.HangingTableTop, div.HangingTableTop
+	{mso-style-name:HangingTableTop;
+	margin-top:0in;
+	margin-right:.5in;
+	margin-bottom:0in;
+	margin-left:.8in;
+	margin-bottom:.0001pt;
+	text-indent:-.8in;
+	line-height:120%;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	letter-spacing:.2pt;}
+span.BalloonTextChar
+	{mso-style-name:"Balloon Text Char";
+	mso-style-link:"Balloon Text";
+	font-family:"Segoe UI",sans-serif;
+	letter-spacing:.2pt;}
+.MsoChpDefault
+	{font-size:10.0pt;}
+ /* Page Definitions */
+ @page WordSection1
+	{size:8.5in 14.0in;
+	margin:1.5in 1.0in 1.0in 1.0in;}
+div.WordSection1
+	{page:WordSection1;}
+@page WordSection2
+	{size:8.5in 14.0in;
+	margin:1.5in 113.75pt 1.0in 113.75pt;}
+div.WordSection2
+	{page:WordSection2;}
+@page WordSection3
+	{size:8.5in 14.0in;
+	margin:1.0in 1.75in 1.2in 2.0in;}
+div.WordSection3
+	{page:WordSection3;}
+-->
+</style>
+
+</head>
+
+<body lang=EN-US>
+
+<div class=WordSection1>
+
+<p class=bpuBill><a name=bpuFrontPg></a>ASSEMBLY, No. 947 </p>
+
+<p class=bpuWpGraphic></p>
+
+<p class=bpuState>STATE OF NEW JERSEY</p>
+
+<p class=bpuLegislature>221st LEGISLATURE</p>
+
+<p class=bpuWpGraphic>  </p>
+
+<p class=bpuIntro>PRE-FILED FOR INTRODUCTION IN THE 2024 SESSION</p>
+
+<p class=bpuIntro>&nbsp;</p>
+
+</div>
+
+<span style='font-size:12.0pt;line-height:120%;font-family:"Times New Roman",serif'><br
+clear=all style='page-break-before:auto'>
+</span>
+
+<div class=WordSection2>
+
+<p class=bpuIntro>&nbsp;</p>
+
+<p class=bpuSponsor>Sponsored by:</p>
+
+<p class=bpuSponsor>Assemblywoman  NANCY F. MUNOZ</p>
+
+<p class=bpuSponsor>District 21 (Middlesex, Morris, Somerset and Union)</p>
+
+<p class=bpuSponsor>Assemblywoman  ANNETTE QUIJANO</p>
+
+<p class=bpuSponsor>District 20 (Union)</p>
+
+<p class=bpuSponsor>Assemblywoman  MICHELE MATSIKOUDIS</p>
+
+<p class=bpuSponsor>District 21 (Middlesex, Morris, Somerset and Union)</p>
+
+<p class=bpuSponsor>&nbsp;</p>
+
+<p class=bpuSponsor>Co-Sponsored by:</p>
+
+<p class=bpuSponsor>Assemblywomen Tucker and Swift</p>
+
+<p class=bpuSponsor>&nbsp;</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=bpuSponsor>&nbsp;</p>
+
+<p class=bpuSponsor>SYNOPSIS</p>
+
+<p class=bpuNormText>     Concerns stalking and related restraining order
+protections for adoptive children and their adoptive parents victimized by
+persons whose parental rights to the adoptive children have been terminated. </p>
+
+<p class=bpuNormText>&nbsp;</p>
+
+<p class=bpuSponsor>CURRENT VERSION OF TEXT </p>
+
+<p class=bpuNormText>     Introduced Pending Technical Review by Legislative
+Counsel.</p>
+
+<p class=bpuNormText>   </p>
+
+</div>
+
+<span style='font-size:10.0pt;font-family:"Times New Roman",serif'><br
+clear=all style='page-break-before:always'>
+</span>
+
+<div class=WordSection3>
+
+<p class=HangingAnAct style='line-height:150%'><span class=BillHead>An Act</span>
+concerning stalking and related restraining order protections for certain
+victimized persons, amending P.L.1992, c.209 and supplementing Title 2C of the
+New Jersey Statutes.</p>
+
+<p class=MsoNormal style='line-height:150%'>&nbsp;</p>
+
+<p class=MsoNormal style='line-height:150%'><b>     <span style='font-variant:
+small-caps'>Be It Enacted</span></b><span style='font-size:10.0pt;line-height:
+150%'> </span><i>by the Senate and General Assembly of the State of New
+  Jersey:</i></p>
+
+<p class=MsoNormal style='line-height:150%'>&nbsp;</p>
+
+<p class=MsoNormal style='line-height:150%'>     1.    Section 1 of P.L.1992,
+c.209 (C.2C:12-10) is amended to read as follows:</p>
+
+<p class=MsoNormal style='line-height:150%'>     1.    a.  As used in this act:</p>
+
+<p class=MsoNormal style='line-height:150%'>     (1)   &quot;Course of
+conduct&quot; means repeatedly maintaining a visual or physical proximity to a
+person; directly, indirectly, or through third parties, by any action, method,
+device, or means, following, monitoring, observing, surveilling, threatening,
+or communicating to or about, a person, or interfering with a person's
+property; repeatedly committing harassment against a person; or repeatedly
+conveying, or causing to be conveyed, verbal or written threats or threats
+conveyed by any other means of communication or threats implied by conduct or a
+combination thereof directed at or toward a person.  <u>“Course of conduct”
+shall include any of the aforementioned acts and any repeated communications or
+attempts to communicate, by any means, with an adoptive child under the age of
+18, made by a person whose parental rights for that child have been terminated,
+and being done contrary to the instructions of that child’s adoptive parent. </u></p>
+
+<p class=MsoNormal style='line-height:150%'>     (2)   &quot;Repeatedly&quot;
+means on two or more occasions.</p>
+
+<p class=MsoNormal style='line-height:150%'>     (3)   &quot;Emotional
+distress&quot; means significant mental suffering or distress.</p>
+
+<p class=MsoNormal style='line-height:150%'>     (4)   &quot;Cause a reasonable
+person to fear&quot; means to cause fear which a reasonable victim, similarly
+situated, would have under the circumstances.</p>
+
+<p class=MsoNormal style='line-height:150%'>     b.    A person is guilty of
+stalking, a crime of the fourth degree, if he purposefully or knowingly engages
+in a course of conduct directed at a specific person that would cause a
+reasonable person to fear for his safety or the safety of a third person or
+suffer other emotional distress.</p>
+
+<p class=MsoNormal style='line-height:150%'>     c.     A person is guilty of a
+crime of the third degree if he commits the crime of stalking in violation of
+an existing court order prohibiting the behavior.</p>
+
+<p class=MsoNormal style='line-height:150%'>     d.    A person who commits a
+second or subsequent offense of stalking against the same victim is guilty of a
+crime of the third degree.</p>
+
+<p class=MsoNormal style='line-height:150%'>     e.     A person is guilty of a
+crime of the third degree if he commits the crime of stalking while serving a
+term of imprisonment or while on parole or probation as the result of a
+conviction for any indictable offense under the laws of this State, any other
+state or the United States.</p>
+
+<p class=MsoNormal style='line-height:150%'>     f.     This act shall not
+apply to conduct which occurs during organized group picketing.</p>
+
+<p class=MsoNormal style='line-height:150%'>(cf: P.L.2009, c.28, s.1)</p>
+
+<p class=MsoNormal style='line-height:150%'>&nbsp;</p>
+
+<p class=MsoNormal style='line-height:150%'>     2.    (New section)  a.  If a
+person whose parental rights for a child have been terminated commits one or
+more of the following acts upon a parent who has adopted that child, a court
+may order, as a condition of pre-trial release or in a judgment of conviction,
+that the person refrain from any contact with the adoptive parent: </p>
+
+<p class=MsoNormal style='line-height:150%'>      (1)  Homicide&nbsp;&nbsp;&nbsp;
+N.J.S.2C:11-1 et seq.</p>
+
+<p class=MsoNormal style='line-height:150%'>      (2)  Assault&nbsp;&nbsp;&nbsp;
+N.J.S.2C:12-1</p>
+
+<p class=MsoNormal style='line-height:150%'>      (3)  Terroristic
+threats&nbsp; N.J.S.2C:12-3</p>
+
+<p class=MsoNormal style='line-height:150%'>      (4)  Kidnapping&nbsp;&nbsp;&nbsp;
+N.J.S.2C:13-1</p>
+
+<p class=MsoNormal style='line-height:150%'>      (5)  Criminal restraint&nbsp;
+N.J.S.2C:13-2</p>
+
+<p class=MsoNormal style='line-height:150%'>      (6)  False imprisonment&nbsp;
+N.J.S.2C:13-3</p>
+
+<p class=MsoNormal style='line-height:150%'>      (7)  Sexual
+assault&nbsp;&nbsp; N.J.S.2C:14-2</p>
+
+<p class=MsoNormal style='line-height:150%'>      (8)  Criminal sexual
+contact&nbsp; N.J.S.2C:14-3</p>
+
+<p class=MsoNormal style='line-height:150%'>      (9)  Lewdness&nbsp;&nbsp;&nbsp;
+N.J.S.2C:14-4</p>
+
+<p class=MsoNormal style='line-height:150%'>      (10) Criminal mischief&nbsp;
+N.J.S.2C:17-3</p>
+
+<p class=MsoNormal style='line-height:150%'>      (11)
+Burglary&nbsp;&nbsp;&nbsp; N.J.S.2C:18-2</p>
+
+<p class=MsoNormal style='line-height:150%'>      (12) Criminal trespass&nbsp;
+N.J.S.2C:18-3</p>
+
+<p class=MsoNormal style='line-height:150%'>      (13)
+Harassment&nbsp;&nbsp;&nbsp; N.J.S.2C:33-4</p>
+
+<p class=MsoNormal style='line-height:150%'>      (14)
+Stalking&nbsp;&nbsp;&nbsp; P.L.1992, c.209 (C.2C:12-10)&nbsp;&nbsp;&nbsp; </p>
+
+<p class=MsoNormal style='line-height:150%'>      b.   Restraints that a court
+may impose pursuant to subsection a. of this section may include:</p>
+
+<p class=MsoNormal style='line-height:150%'>      (1)  restraining the
+defendant from entering the residence, property, school, or place of employment
+of the adoptive parent and requiring the defendant to stay away from any place
+specifically named and frequented regularly by the adoptive parent;</p>
+
+<p class=MsoNormal style='line-height:150%'>      (2)  restraining the
+defendant from making contact with the adoptive parent, including forbidding
+the defendant from personally or through an agent initiating any communication
+likely to cause annoyance or alarm including, but not limited to, personal,
+written, or telephone contact, or contact via electronic device, with the
+adoptive parent, the adoptive parent's employers, employees, or fellow workers,
+or others with whom communication would be likely to cause annoyance or alarm
+to the adoptive parent.&nbsp; As used in this paragraph,
+&quot;communication&quot; shall have the same meaning as defined in subsection
+q. of N.J.S.2C:1-14; and</p>
+
+<p class=MsoNormal style='line-height:150%'>      (3)  any other relief
+necessary to protect the adoptive parent at the discretion of the court,
+including but not limited to requiring the defendant to pay to the victim
+monetary compensation for losses suffered as a direct result of the act or
+requiring the defendant to undergo a psychiatric evaluation.</p>
+
+<p class=MsoNormal style='line-height:150%'>      c.   (1) Restraints imposed
+by a court pursuant to this section shall remain in effect for the period of
+time fixed by the court, which shall not be longer than the maximum term of
+imprisonment, incarceration, or probation allowed by law for the offense for
+which the person subject to the order was convicted.</p>
+
+<p class=MsoNormal style='line-height:150%'>      (2)  When the court imposes restraints
+pursuant to this section and the defendant is sentenced to any form of
+probationary supervision or participation in the Intensive Supervision Program,
+the court shall make compliance with the restraints an express condition of
+probation or the Intensive Supervision Program, and this condition shall not
+dissolve sooner than the conclusion of the probationary supervision or
+participation in the Intensive Supervision Program.&nbsp; </p>
+
+<p class=MsoNormal style='line-height:150%'>      (3)  When the court imposes
+restraints pursuant to this section and the person is also sentenced to a term
+of incarceration, compliance with the terms and conditions of the restraints
+shall be made an express condition of the person's release from confinement or
+incarceration on parole, and this condition shall not dissolve sooner than the
+conclusion of that period of parole.&nbsp; </p>
+
+<p class=MsoNormal style='line-height:150%'>      d.   Notice of any restraints
+imposed pursuant to this section shall be sent by the clerk of the court or
+other person designated by the court to appropriate law enforcement
+agencies.&nbsp; The restraints ordered by the court shall be in effect
+throughout the State, and shall be enforced by all law enforcement officers.</p>
+
+<p class=MsoNormal style='line-height:150%'>      e.   A violation by the
+convicted defendant of any restraints imposed shall constitute an offense under
+subsection a. of N.J.S.2C:29-9 and each order which includes restraints imposed
+pursuant to this section shall so state.</p>
+
+<p class=MsoNormal style='line-height:150%'>&nbsp;</p>
+
+<p class=MsoNormal style='line-height:150%'>     3.    This act shall take
+effect on the first day of the third month next following enactment.</p>
+
+<p class=MsoNormal style='line-height:150%'>&nbsp;</p>
+
+<p class=MsoNormal style='line-height:150%'>&nbsp;</p>
+
+<p class=MsoNormal align=center style='text-align:center;line-height:150%'>STATEMENT</p>
+
+<p class=MsoNormal style='line-height:150%'>&nbsp;</p>
+
+<p class=MsoNormal style='line-height:150%'>      This bill concerns stalking
+and related restraining order protections with regard to situations involving
+adoptive children, their adoptive parents, and the persons whose parental
+rights for those adoptive children have been terminated.</p>
+
+<p class=MsoNormal style='line-height:150%'>     First, the bill would amend
+provisions under the current law with respect to stalking in order to make the
+crime of stalking and related restraining order protections expressly
+applicable to situations involving contact or attempted contact between an
+adoptive child and former parent whose parental rights have been terminated,
+which has occurred or is occurring contrary to the instructions of the child’s
+adoptive parent.  By doing so, the bill would expressly make such unwanted
+contact a crime of the third or fourth degree, depending upon various
+circumstances associated with the stalking.  A crime of the third degree is
+ordinarily punishable by a term of imprisonment of three to five years, a fine
+of up to $15,000, or both; a crime of the fourth degree is ordinarily punishable
+by a term of imprisonment of up to 18 months, a fine of up to $10,000, or both.</p>
+
+<p class=MsoNormal style='line-height:150%'>     By amending the current law’s
+stalking provisions, the bill would also permit an adoptive parent to obtain a
+temporary restraining order against the person whose parental rights to the
+child have been terminated.  <u>See</u> P.L.1999, c.47, s.2 (C:2C:12-10.2). 
+Such an order could also be converted into a permanent restraining order upon a
+ judgment of conviction against the person based on a conviction for the crime
+of stalking.  <u>See</u> P.L.1996, c.39, s.3 (C.2C:12-10.1).</p>
+
+<p class=MsoNormal style='line-height:150%'>     The bill would also establish
+restraining order protections for the parent of an adoptive child who is
+victimized by harassing or violent acts by the person whose parental rights for
+that adoptive child have been terminated.  The bill presents a range of
+criminal acts that could trigger the imposing of restraints, including assault,
+terroristic threats, kidnapping, false imprisonment, harassment, and stalking.</p>
+
+<p class=MsoNormal style='line-height:150%'>     Restraints that a court may
+impose pursuant to the bill include:</p>
+
+<p class=MsoNormal style='line-height:150%'>      (1)  restraining the
+defendant from entering the residence, property, school, or place of employment
+of the adoptive parent and requiring the defendant to stay away from any place
+specifically named and frequented regularly by the adoptive parent;</p>
+
+<p class=MsoNormal style='line-height:150%'>      (2)  restraining the
+defendant from making contact with the adoptive parent, including forbidding
+the defendant from personally or through an agent initiating any communication
+likely to cause annoyance or alarm including, but not limited to, personal, written,
+or telephone contact, or contact via electronic device, with the adoptive
+parent, the adoptive parent's employers, employees, or fellow workers, or
+others with whom communication would be likely to cause annoyance or alarm to
+the adoptive parent; and</p>
+
+<p class=MsoNormal style='line-height:150%'>      (3)  any other relief
+necessary to protect the adoptive parent at the discretion of the court,
+including but not limited to requiring the defendant to pay to the victim
+monetary compensation for losses suffered as a direct result of the act or
+requiring the defendant to undergo a psychiatric evaluation.</p>
+
+<p class=MsoNormal style='line-height:150%'>      Restraints imposed by a court
+pursuant to the bill shall remain in effect for the period of time fixed by the
+court, which shall not be longer than the maximum term of imprisonment,
+incarceration, or probation allowed by law for the offense for which the person
+subject to the order was convicted.</p>
+
+<p class=MsoNormal style='line-height:150%'>      When the court imposes
+restraints pursuant to the bill and the defendant is sentenced to any form of
+probationary supervision or participation in the Intensive Supervision Program,
+the court shall make compliance with the restraints an express condition of
+probation or the Intensive Supervision Program, and this condition shall not
+dissolve sooner than the conclusion of the probationary supervision or
+participation in the Intensive Supervision Program.&nbsp; </p>
+
+<p class=MsoNormal style='line-height:150%'>      When the court imposes
+restraints pursuant to the bill and the person is also sentenced to a term of
+incarceration, compliance with the terms and conditions of the restraints shall
+be made an express condition of the person's release from confinement or
+incarceration on parole, and this condition shall not dissolve sooner than the
+conclusion of that period of parole.&nbsp; </p>
+
+<p class=MsoNormal style='line-height:150%'>      Notice of any restraints
+imposed pursuant to the bill shall be sent by the clerk of the court or other
+person designated by the court to appropriate law enforcement agencies.  The
+restraints ordered by the court shall be in effect throughout the State, and
+shall be enforced by all law enforcement officers.</p>
+
+<p class=MsoNormal style='line-height:150%'>     A violation of any restraints
+imposed pursuant to the bill would constitute a criminal act of contempt, and
+each order including restraints would so state.  Criminal contempt is graded as
+a crime of the fourth degree (term of imprisonment of up to 18 months, fine of
+up to $10,000, or both).</p>
+
+</div>
+
+</body>
+
+</html>

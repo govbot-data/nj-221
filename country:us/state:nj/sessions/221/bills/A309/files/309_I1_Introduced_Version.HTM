@@ -1,0 +1,686 @@
+<html>
+
+<head>
+<meta http-equiv=Content-Type content="text/html; charset=windows-1252">
+<meta name=Generator content="Microsoft Word 15 (filtered)">
+<title>A309</title>
+<style>
+<!--
+ /* Font Definitions */
+ @font-face
+	{font-family:"Cambria Math";
+	panose-1:2 4 5 3 5 4 6 3 2 4;}
+@font-face
+	{font-family:"Albertus Extra Bold";
+	panose-1:2 14 8 2 4 3 4 2 2 4;}
+@font-face
+	{font-family:Marlett;
+	panose-1:0 0 0 0 0 0 0 0 0 0;}
+@font-face
+	{font-family:Tahoma;
+	panose-1:2 11 6 4 3 5 4 4 2 4;}
+@font-face
+	{font-family:Times;
+	panose-1:2 2 6 3 6 4 5 2 3 4;}
+@font-face
+	{font-family:Albertus;
+	panose-1:0 0 0 0 0 0 0 0 0 0;}
+@font-face
+	{font-family:"Segoe UI";
+	panose-1:2 11 5 2 4 2 4 2 2 3;}
+ /* Style Definitions */
+ p.MsoNormal, li.MsoNormal, div.MsoNormal
+	{margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	line-height:120%;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	letter-spacing:.2pt;}
+p.MsoHeader, li.MsoHeader, div.MsoHeader
+	{margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;}
+p.MsoFooter, li.MsoFooter, div.MsoFooter
+	{margin:0in;
+	margin-bottom:.0001pt;
+	font-size:9.0pt;
+	font-family:"Times New Roman",serif;
+	font-weight:bold;}
+p.MsoDocumentMap, li.MsoDocumentMap, div.MsoDocumentMap
+	{margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	background:navy;
+	font-size:12.0pt;
+	font-family:"Tahoma",sans-serif;}
+p.MsoAcetate, li.MsoAcetate, div.MsoAcetate
+	{mso-style-link:"Balloon Text Char";
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	font-size:9.0pt;
+	font-family:"Segoe UI",sans-serif;
+	letter-spacing:.2pt;}
+p.FronterPage, li.FronterPage, div.FronterPage
+	{mso-style-name:FronterPage;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	font-size:10.0pt;
+	font-family:"Times New Roman",serif;}
+span.Para10pt
+	{mso-style-name:Para10pt;
+	font-family:"Times New Roman",serif;}
+p.PrefileFronterTitle, li.PrefileFronterTitle, div.PrefileFronterTitle
+	{mso-style-name:PrefileFronterTitle;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:center;
+	font-size:17.0pt;
+	font-family:"Times New Roman",serif;
+	letter-spacing:.2pt;}
+p.StylePrefileFronterTitleLeft, li.StylePrefileFronterTitleLeft, div.StylePrefileFronterTitleLeft
+	{mso-style-name:"Style PrefileFronterTitle + Left";
+	margin-top:0in;
+	margin-right:-.2in;
+	margin-bottom:0in;
+	margin-left:0in;
+	margin-bottom:.0001pt;
+	font-size:17.0pt;
+	font-family:"Times New Roman",serif;
+	letter-spacing:.2pt;}
+span.BillHead
+	{mso-style-name:BillHead;
+	font-family:"Times New Roman",serif;
+	font-variant:small-caps;
+	font-weight:bold;}
+span.BillHeading2
+	{mso-style-name:BillHeading2;
+	font-family:"Times New Roman",serif;
+	font-variant:small-caps;
+	font-weight:bold;}
+span.BillLanguage
+	{mso-style-name:BillLanguage;
+	font-family:"Times New Roman",serif;
+	font-style:italic;}
+p.HangingAnAct, li.HangingAnAct, div.HangingAnAct
+	{mso-style-name:HangingAnAct;
+	mso-style-link:"HangingAnAct Char";
+	margin-top:0in;
+	margin-right:0in;
+	margin-bottom:0in;
+	margin-left:.2in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	text-indent:-.2in;
+	line-height:120%;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	letter-spacing:.2pt;}
+span.HangingAnActChar
+	{mso-style-name:"HangingAnAct Char";
+	mso-style-link:HangingAnAct;
+	letter-spacing:.2pt;}
+span.11ptChar
+	{mso-style-name:11ptChar;
+	font-family:"Times New Roman",serif;}
+span.BillHeadUnBold
+	{mso-style-name:BillHeadUnBold;
+	font-family:"Times New Roman",serif;
+	font-variant:small-caps;}
+p.bpuBill, li.bpuBill, div.bpuBill
+	{mso-style-name:bpuBill;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:center;
+	line-height:120%;
+	font-size:26.0pt;
+	font-family:"Times New Roman",serif;
+	font-weight:bold;}
+p.bpuHeadSpon, li.bpuHeadSpon, div.bpuHeadSpon
+	{mso-style-name:bpuHeadSpon;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:center;
+	line-height:120%;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;}
+span.bpuHeadSponChar
+	{mso-style-name:bpuHeadSponChar;
+	font-family:"Times New Roman",serif;
+	font-weight:bold;}
+p.bpuIntro, li.bpuIntro, div.bpuIntro
+	{mso-style-name:bpuIntro;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:center;
+	line-height:120%;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;}
+p.bpuLegislature, li.bpuLegislature, div.bpuLegislature
+	{mso-style-name:bpuLegislature;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:center;
+	line-height:120%;
+	font-size:24.0pt;
+	font-family:"Times New Roman",serif;
+	font-weight:bold;}
+p.bpuNormText, li.bpuNormText, div.bpuNormText
+	{mso-style-name:bpuNormText;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	line-height:120%;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;}
+p.bpuReprint, li.bpuReprint, div.bpuReprint
+	{mso-style-name:bpuReprint;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:center;
+	line-height:120%;
+	font-size:22.0pt;
+	font-family:"Times New Roman",serif;
+	letter-spacing:.2pt;}
+p.bpuSponsor, li.bpuSponsor, div.bpuSponsor
+	{mso-style-name:bpuSponsor;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	line-height:120%;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	font-weight:bold;}
+p.bpuState, li.bpuState, div.bpuState
+	{mso-style-name:bpuState;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:center;
+	line-height:120%;
+	font-size:32.0pt;
+	font-family:"Arial",sans-serif;
+	font-weight:bold;}
+span.charMarlett
+	{mso-style-name:charMarlett;
+	font-family:Marlett;}
+p.ElevenPt, li.ElevenPt, div.ElevenPt
+	{mso-style-name:ElevenPt;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	font-size:11.0pt;
+	font-family:"Times New Roman",serif;}
+p.FronterPage12pt, li.FronterPage12pt, div.FronterPage12pt
+	{mso-style-name:FronterPage12pt;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;}
+p.FronterPageBillHeading, li.FronterPageBillHeading, div.FronterPageBillHeading
+	{mso-style-name:FronterPageBillHeading;
+	margin-top:0in;
+	margin-right:0in;
+	margin-bottom:0in;
+	margin-left:.2in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	text-indent:-.2in;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	font-variant:small-caps;}
+p.FronterPageNOCAPS, li.FronterPageNOCAPS, div.FronterPageNOCAPS
+	{mso-style-name:FronterPageNOCAPS;
+	margin-top:0in;
+	margin-right:0in;
+	margin-bottom:0in;
+	margin-left:.2in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	text-indent:-.2in;
+	font-size:12.0pt;
+	font-family:"Times",serif;}
+p.FronterPageTBox2, li.FronterPageTBox2, div.FronterPageTBox2
+	{mso-style-name:FronterPageTBox2;
+	margin:0in;
+	margin-bottom:.0001pt;
+	font-size:10.0pt;
+	font-family:"Times New Roman",serif;}
+p.FronterPageTextBox, li.FronterPageTextBox, div.FronterPageTextBox
+	{mso-style-name:FronterPageTextBox;
+	margin:0in;
+	margin-bottom:.0001pt;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	font-weight:bold;}
+p.FronterSameAs, li.FronterSameAs, div.FronterSameAs
+	{mso-style-name:FronterSameAs;
+	margin:0in;
+	margin-bottom:.0001pt;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;}
+p.Pg2Footer, li.Pg2Footer, div.Pg2Footer
+	{mso-style-name:Pg2Footer;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	font-size:8.0pt;
+	font-family:"Times New Roman",serif;
+	font-weight:bold;}
+span.Style10pt
+	{mso-style-name:"Style 10 pt";
+	font-family:"Times New Roman",serif;}
+p.StyleFronterPage11pt, li.StyleFronterPage11pt, div.StyleFronterPage11pt
+	{mso-style-name:"Style FronterPage + 11 pt";
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;}
+p.StyleFronterPageLoweredby3pt, li.StyleFronterPageLoweredby3pt, div.StyleFronterPageLoweredby3pt
+	{mso-style-name:"Style FronterPage + Lowered by  3 pt";
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	font-size:10.0pt;
+	font-family:"Times New Roman",serif;
+	position:relative;
+	top:3.0pt;}
+p.StyleFronterSameAsPatternSolid100White, li.StyleFronterSameAsPatternSolid100White, div.StyleFronterSameAsPatternSolid100White
+	{mso-style-name:"Style FronterSameAs + Pattern\: Solid \(100%\) \(White\)";
+	margin:0in;
+	margin-bottom:.0001pt;
+	background:white;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;}
+p.Style1, li.Style1, div.Style1
+	{mso-style-name:Style1;
+	margin-top:0in;
+	margin-right:0in;
+	margin-bottom:0in;
+	margin-left:.5in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	font-size:10.0pt;
+	font-family:"Times New Roman",serif;}
+span.Whereas
+	{mso-style-name:Whereas;
+	font-family:"Times New Roman",serif;
+	font-variant:small-caps;
+	font-weight:bold;}
+p.bpuWpGraphic, li.bpuWpGraphic, div.bpuWpGraphic
+	{mso-style-name:bpuWpGraphic;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:center;
+	line-height:120%;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	letter-spacing:.2pt;}
+span.LeftBrackt
+	{mso-style-name:LeftBrackt;
+	font-family:"Albertus Extra Bold",sans-serif;
+	font-weight:bold;}
+span.RightBrackt
+	{mso-style-name:RightBrackt;
+	font-family:"Albertus Extra Bold",sans-serif;
+	font-weight:bold;}
+span.Superscript
+	{mso-style-name:Superscript;
+	font-family:"Albertus",sans-serif;
+	font-weight:bold;
+	vertical-align:super;}
+p.sponUdate, li.sponUdate, div.sponUdate
+	{mso-style-name:sponUdate;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:center;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	font-weight:bold;}
+span.BoldItal
+	{mso-style-name:BoldItal;
+	font-weight:bold;
+	font-style:italic;}
+p.amendfooter, li.amendfooter, div.amendfooter
+	{mso-style-name:amendfooter;
+	margin:0in;
+	margin-bottom:.0001pt;
+	font-size:9.0pt;
+	font-family:"Times New Roman",serif;
+	font-weight:bold;}
+p.HangingSup, li.HangingSup, div.HangingSup
+	{mso-style-name:HangingSup;
+	margin-top:0in;
+	margin-right:0in;
+	margin-bottom:0in;
+	margin-left:.2in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	text-indent:-.2in;
+	line-height:120%;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	letter-spacing:.2pt;}
+p.HangingTableBottom, li.HangingTableBottom, div.HangingTableBottom
+	{mso-style-name:HangingTableBottom;
+	margin-top:0in;
+	margin-right:1.0in;
+	margin-bottom:0in;
+	margin-left:.8in;
+	margin-bottom:.0001pt;
+	text-indent:-.8in;
+	line-height:120%;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	letter-spacing:.2pt;}
+p.HangingTableTop, li.HangingTableTop, div.HangingTableTop
+	{mso-style-name:HangingTableTop;
+	margin-top:0in;
+	margin-right:.5in;
+	margin-bottom:0in;
+	margin-left:.8in;
+	margin-bottom:.0001pt;
+	text-indent:-.8in;
+	line-height:120%;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	letter-spacing:.2pt;}
+span.BalloonTextChar
+	{mso-style-name:"Balloon Text Char";
+	mso-style-link:"Balloon Text";
+	font-family:"Segoe UI",sans-serif;
+	letter-spacing:.2pt;}
+.MsoChpDefault
+	{font-size:10.0pt;}
+ /* Page Definitions */
+ @page WordSection1
+	{size:8.5in 14.0in;
+	margin:1.5in 1.0in 1.0in 1.0in;}
+div.WordSection1
+	{page:WordSection1;}
+@page WordSection2
+	{size:8.5in 14.0in;
+	margin:1.5in 113.75pt 1.0in 113.75pt;}
+div.WordSection2
+	{page:WordSection2;}
+@page WordSection3
+	{size:8.5in 14.0in;
+	margin:1.0in 1.75in 1.2in 2.0in;}
+div.WordSection3
+	{page:WordSection3;}
+-->
+</style>
+
+</head>
+
+<body lang=EN-US>
+
+<div class=WordSection1>
+
+<p class=bpuBill><a name=bpuFrontPg></a>ASSEMBLY, No. 309 </p>
+
+<p class=bpuWpGraphic></p>
+
+<p class=bpuState>STATE OF NEW JERSEY</p>
+
+<p class=bpuLegislature>221st LEGISLATURE</p>
+
+<p class=bpuWpGraphic>  </p>
+
+<p class=bpuIntro>PRE-FILED FOR INTRODUCTION IN THE 2024 SESSION</p>
+
+<p class=bpuIntro>&nbsp;</p>
+
+</div>
+
+<span style='font-size:12.0pt;line-height:120%;font-family:"Times New Roman",serif'><br
+clear=all style='page-break-before:auto'>
+</span>
+
+<div class=WordSection2>
+
+<p class=bpuIntro>&nbsp;</p>
+
+<p class=bpuSponsor>Sponsored by:</p>
+
+<p class=bpuSponsor>Assemblywoman  MICHELE MATSIKOUDIS</p>
+
+<p class=bpuSponsor>District 21 (Morris, Somerset and Union)</p>
+
+<p class=bpuSponsor>Assemblyman  ROBERT D. CLIFTON</p>
+
+<p class=bpuSponsor>District 12 (Burlington, Middlesex, Monmouth and Ocean)</p>
+
+<p class=bpuSponsor>&nbsp;</p>
+
+<p class=bpuSponsor>&nbsp;</p>
+
+<p class=bpuSponsor>&nbsp;</p>
+
+<p class=bpuSponsor>&nbsp;</p>
+
+<p class=bpuSponsor>SYNOPSIS</p>
+
+<p class=bpuNormText>     Designates, as State and public holiday, September 11
+as Patriot Day. </p>
+
+<p class=bpuNormText>&nbsp;</p>
+
+<p class=bpuSponsor>CURRENT VERSION OF TEXT </p>
+
+<p class=bpuNormText>     Introduced Pending Technical Review by Legislative
+Counsel.</p>
+
+<p class=bpuNormText>   </p>
+
+</div>
+
+<span style='font-size:10.0pt;font-family:"Times New Roman",serif'><br
+clear=all style='page-break-before:always'>
+</span>
+
+<div class=WordSection3>
+
+<p class=HangingAnAct style='line-height:150%'><span class=BillHead>An Act</span><span
+class=HangingAnActChar> </span>concerning legal holidays and amending P.L.2008,
+c.89 and R.S.36:1-1.</p>
+
+<p class=MsoNormal style='line-height:150%'>&nbsp;</p>
+
+<p class=MsoNormal style='line-height:150%'>     <span class=BillHeading2>Be It
+Enacted </span><span class=BillLanguage>by the Senate and General Assembly of
+the State of New Jersey:</span></p>
+
+<p class=MsoNormal style='line-height:150%'><span class=BillLanguage>&nbsp;</span></p>
+
+<p class=MsoNormal style='line-height:150%'><span class=BillLanguage><span
+style='font-style:normal'>     1.    Section 25 of P.L.2008, c.89
+(C.11A:6-24.1) is amended to read as follows:</span></span></p>
+
+<p class=MsoNormal style='line-height:150%'><span class=BillLanguage><span
+style='font-style:normal'>     25.  </span></span><span class=BillLanguage><span
+style='font-family:"Albertus Extra Bold",sans-serif;font-style:normal'>[</span></span>a.<b><span
+style='font-family:"Albertus Extra Bold",sans-serif'>]</span></b> Paid holidays
+granted to all State government employees each calendar year shall be limited
+to the following:</p>
+
+<p class=MsoNormal style='line-height:150%'>     (1)  January 1, known as New
+Year's Day;</p>
+
+<p class=MsoNormal style='line-height:150%'>     (2)  the third Monday in
+January, known as Martin Luther King's Birthday;</p>
+
+<p class=MsoNormal style='line-height:150%'>     (3)  the third Monday in
+February, known as Washington's Birthday, which shall be known and celebrated
+as Presidents Day in this State;</p>
+
+<p class=MsoNormal style='line-height:150%'>     (4)  the day designated and
+known as Good Friday;</p>
+
+<p class=MsoNormal style='line-height:150%'>     (5)  the last Monday in May,
+known as Memorial Day;</p>
+
+<p class=MsoNormal style='line-height:150%'>     (6)  the third Friday in June,
+Juneteenth Day;</p>
+
+<p class=MsoNormal style='line-height:150%'>     (7)  July 4, known as
+Independence Day;</p>
+
+<p class=MsoNormal style='line-height:150%'>     (8)  the first Monday in
+September, known as Labor Day;</p>
+
+<p class=MsoNormal style='line-height:150%'>     <u>(9)</u>  <u>September 11,
+known as Patriot Day</u>;</p>
+
+<p class=MsoNormal style='line-height:150%'>     <b><span style='font-family:
+"Albertus Extra Bold",sans-serif'>[</span></b>(9)<b><span style='font-family:
+"Albertus Extra Bold",sans-serif'>]</span></b> <u>(10)</u>  the second Monday
+in October, known as Columbus Day;</p>
+
+<p class=MsoNormal style='line-height:150%'>     <b><span style='font-family:
+"Albertus Extra Bold",sans-serif'>[</span></b>(10)<b><span style='font-family:
+"Albertus Extra Bold",sans-serif'>]</span></b> <u>(11)</u>  November 11, known
+as Armistice Day or Veterans' Day;</p>
+
+<p class=MsoNormal style='line-height:150%'>     <b><span style='font-family:
+"Albertus Extra Bold",sans-serif'>[</span></b>(11)<b><span style='font-family:
+"Albertus Extra Bold",sans-serif'>]</span></b> <u>(12)</u>  the fourth Thursday
+in November, known as Thanksgiving Day;</p>
+
+<p class=MsoNormal style='line-height:150%'>     <b><span style='font-family:
+"Albertus Extra Bold",sans-serif'>[</span></b>(12)<b><span style='font-family:
+"Albertus Extra Bold",sans-serif'>]</span></b> <u>(13)</u>  December 25, known
+as Christmas Day; and</p>
+
+<p class=MsoNormal style='line-height:150%'>     <b><span style='font-family:
+"Albertus Extra Bold",sans-serif'>[</span></b>(13)<b><span style='font-family:
+"Albertus Extra Bold",sans-serif'>]</span></b> <u>(14)</u>  any general
+election day in this State.</p>
+
+<p class=MsoNormal style='line-height:150%'>     b.    The provisions of this
+section shall not impair any collective bargaining agreement or contract in
+effect on the effective date of P.L.2008, c.89.  The provision of this section
+shall take effect in the calendar year following the expiration of the
+collective bargaining agreements or contracts covering a majority of the
+Executive Branch employees in effect on the effective date of P.L.2008, c.89.</p>
+
+<p class=MsoNormal style='line-height:150%'>(cf: P.L.2020, c.76, s.1)</p>
+
+<p class=MsoNormal style='line-height:150%'>&nbsp;</p>
+
+<p class=MsoNormal style='line-height:150%'>     2.    R.S.36:1-1 is amended to
+read as follows:</p>
+
+<p class=MsoNormal style='line-height:150%'>     36:1-1.  a.  The following
+days in each year shall, for all purposes whatsoever as regards the presenting
+for payment or acceptance, and of the protesting and giving notice of dishonor,
+of bills of exchange, bank checks and promissory notes be treated and
+considered as the first day of the week, commonly called Sunday, and as public
+holidays, except as provided under subsection d. of this section: January 1,
+known as New Year's Day; the third Monday in January, known as Martin Luther
+King's Birthday; February 12, known as Lincoln's Birthday; the third Monday in
+February, known as Washington's Birthday; the day designated and known as Good
+Friday; the last Monday in May, known as Memorial Day; the third Friday in
+June, Juneteenth Day; July 4, known as Independence Day; the first Monday in
+September, known as Labor Day; <u>September 11, known as Patriot Day;</u> the
+second Monday in October, known as Columbus Day; November 11, known as
+Armistice Day or Veterans' Day; the fourth Thursday in November, known as
+Thanksgiving Day; December 25, known as Christmas Day; any general election day
+in this State; every Saturday; and any day heretofore or hereafter appointed,
+ordered or recommended by the Governor of this State, or the President of the
+United States, as a day of fasting and prayer, or other religious observance,
+or as a bank holiday or holidays.  All such bills, checks and notes, otherwise
+presentable for acceptance or payment on any of the days herein enumerated,
+shall be deemed to be payable and be presentable for acceptance or payment on
+the secular or business day next succeeding any such holiday.</p>
+
+<p class=MsoNormal style='line-height:150%'>     b.    Whenever any of the days
+herein enumerated can and shall fall on a Sunday, the Monday next following
+shall, for any of the purposes herein enumerated be deemed a public holiday,
+except as provided under subsection d. of this section; and bills of exchange,
+checks and promissory notes which otherwise would be presentable for acceptance
+or payment on such Monday shall be deemed to be presentable for acceptance or
+payment on the secular or business day next succeeding such holiday.</p>
+
+<p class=MsoNormal style='line-height:150%'>     c.    In construing this
+section, every Saturday shall, until 12 o'clock noon, be deemed a secular or
+business day, except as is hereinbefore provided in regard to bills of
+exchange, bank checks and promissory notes, and the days herein enumerated
+except bank holidays and Saturdays shall be considered as the first day of the
+week, commonly called Sunday, and public holidays, for all purposes whatsoever
+as regards the transaction of business in the public offices of this State, or
+counties of this State, except as provided under subsection d. of this section;
+but on all other days or half days, except Sunday or as otherwise provided by
+law, such offices shall be kept open for the transaction of business.</p>
+
+<p class=MsoNormal style='line-height:150%'>     d.    Notwithstanding the
+provisions of subsections a. through c. of this section, when the provisions of
+this subsection take effect, the following day each calendar year shall not be
+considered a public holiday for the purposes of conducting State government
+business:</p>
+
+<p class=MsoNormal style='line-height:150%'>     February 12, known as
+Lincoln's Birthday. <br clear=all style='page-break-before:always'>
+</p>
+
+<p class=MsoNormal style='line-height:150%'>     All public offices of State
+government in this State shall be open on this day for the transaction of
+business.</p>
+
+<p class=MsoNormal style='line-height:150%'>(cf: P.L.2020, c.76, s.2)</p>
+
+<p class=MsoNormal style='line-height:150%'>&nbsp;</p>
+
+<p class=MsoNormal style='line-height:150%'>     3.    This act shall take
+effect immediately.</p>
+
+<p class=MsoNormal style='line-height:150%'>&nbsp;</p>
+
+<p class=MsoNormal style='line-height:150%'>&nbsp;</p>
+
+<p class=MsoNormal align=center style='text-align:center;line-height:150%'>STATEMENT</p>
+
+<p class=MsoNormal align=center style='text-align:center;line-height:150%'>&nbsp;</p>
+
+<p class=MsoNormal style='line-height:150%'>     This bill designates, as a
+State and public holiday, September 11 of each year as Patriot Day.</p>
+
+<p class=MsoNormal style='line-height:150%'>     The September 11 “9/11”
+attacks were four coordinated suicide terrorist attacks carried out by the
+militant Islamic extremist network al-Qaeda against the United States on
+Tuesday, September 11, 2001. The attacks killed nearly 3,000 people in New York
+City, Washington, D.C., and Shanksville, Pennsylvania. Among the number of
+victims, approximately 750 were New Jersey citizens, accounting for the most
+lives lost in any state after New York. In the wake of significant fatalities,
+an indeterminate number of injuries, and substantial long-term health
+consequences, 9/11 remains the deadliest terrorist attack on United States
+soil.</p>
+
+<p class=MsoNormal style='line-height:150%'>     In honor of the lives lost in
+the attacks, many memorials have been erected across the nation as sites for
+commemoration and remembrance, including the 9/11 Memorial in New York City
+that opened on September 11, 2011. New Jersey has over 150 memorial sites
+statewide honoring the memory of the New Jersey residents who tragically
+perished in the attacks. On December 18, 2001, The United States Congress
+memorialized this historic event by officially naming September 11 “Patriot
+Day” to commemorate the anniversary of the 9/11 and, in 2009, Congress named
+September 11 a National Day of Service and Remembrance. </p>
+
+<p class=MsoNormal style='line-height:150%'>     September 11 is a solemn day
+not only in our country’s history but also in the State of New Jersey. Every
+year on this day New Jersey citizens join together to honor, remember, and pay
+tribute to the residents who lives were lost in the attacks. It is thus fitting
+and proper that the State of New Jersey designate September 11, known as
+“Patriot Day,” as a State and public holiday, in honor of the New Jersey
+victims of 9/11.</p>
+
+</div>
+
+</body>
+
+</html>

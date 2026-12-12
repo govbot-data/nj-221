@@ -1,0 +1,685 @@
+<html>
+
+<head>
+<meta http-equiv=Content-Type content="text/html; charset=windows-1252">
+<meta name=Generator content="Microsoft Word 15 (filtered)">
+<title>SCR48</title>
+<style>
+<!--
+ /* Font Definitions */
+ @font-face
+	{font-family:"Cambria Math";
+	panose-1:2 4 5 3 5 4 6 3 2 4;}
+@font-face
+	{font-family:"Albertus Extra Bold";
+	panose-1:2 14 8 2 4 3 4 2 2 4;}
+@font-face
+	{font-family:Marlett;
+	panose-1:0 0 0 0 0 0 0 0 0 0;}
+@font-face
+	{font-family:Tahoma;
+	panose-1:2 11 6 4 3 5 4 4 2 4;}
+@font-face
+	{font-family:Times;
+	panose-1:2 2 6 3 6 4 5 2 3 4;}
+@font-face
+	{font-family:Albertus;
+	panose-1:0 0 0 0 0 0 0 0 0 0;}
+@font-face
+	{font-family:"Segoe UI";
+	panose-1:2 11 5 2 4 2 4 2 2 3;}
+ /* Style Definitions */
+ p.MsoNormal, li.MsoNormal, div.MsoNormal
+	{margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	line-height:120%;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	letter-spacing:.2pt;}
+p.MsoHeader, li.MsoHeader, div.MsoHeader
+	{margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;}
+p.MsoFooter, li.MsoFooter, div.MsoFooter
+	{margin:0in;
+	margin-bottom:.0001pt;
+	font-size:9.0pt;
+	font-family:"Times New Roman",serif;
+	font-weight:bold;}
+p.MsoDocumentMap, li.MsoDocumentMap, div.MsoDocumentMap
+	{margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	background:navy;
+	font-size:12.0pt;
+	font-family:"Tahoma",sans-serif;}
+p.MsoAcetate, li.MsoAcetate, div.MsoAcetate
+	{mso-style-link:"Balloon Text Char";
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	font-size:9.0pt;
+	font-family:"Segoe UI",sans-serif;
+	letter-spacing:.2pt;}
+p.FronterPage, li.FronterPage, div.FronterPage
+	{mso-style-name:FronterPage;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	font-size:10.0pt;
+	font-family:"Times New Roman",serif;}
+span.Para10pt
+	{mso-style-name:Para10pt;
+	font-family:"Times New Roman",serif;}
+p.PrefileFronterTitle, li.PrefileFronterTitle, div.PrefileFronterTitle
+	{mso-style-name:PrefileFronterTitle;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:center;
+	font-size:17.0pt;
+	font-family:"Times New Roman",serif;
+	letter-spacing:.2pt;}
+p.StylePrefileFronterTitleLeft, li.StylePrefileFronterTitleLeft, div.StylePrefileFronterTitleLeft
+	{mso-style-name:"Style PrefileFronterTitle + Left";
+	margin-top:0in;
+	margin-right:-.2in;
+	margin-bottom:0in;
+	margin-left:0in;
+	margin-bottom:.0001pt;
+	font-size:17.0pt;
+	font-family:"Times New Roman",serif;
+	letter-spacing:.2pt;}
+span.BillHead
+	{mso-style-name:BillHead;
+	font-family:"Times New Roman",serif;
+	font-variant:small-caps;
+	font-weight:bold;}
+span.BillHeading2
+	{mso-style-name:BillHeading2;
+	font-family:"Times New Roman",serif;
+	font-variant:small-caps;
+	font-weight:bold;}
+span.BillLanguage
+	{mso-style-name:BillLanguage;
+	font-family:"Times New Roman",serif;
+	font-style:italic;}
+p.HangingAnAct, li.HangingAnAct, div.HangingAnAct
+	{mso-style-name:HangingAnAct;
+	mso-style-link:"HangingAnAct Char";
+	margin-top:0in;
+	margin-right:0in;
+	margin-bottom:0in;
+	margin-left:.2in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	text-indent:-.2in;
+	line-height:120%;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	letter-spacing:.2pt;}
+span.HangingAnActChar
+	{mso-style-name:"HangingAnAct Char";
+	mso-style-link:HangingAnAct;
+	letter-spacing:.2pt;}
+span.11ptChar
+	{mso-style-name:11ptChar;
+	font-family:"Times New Roman",serif;}
+span.BillHeadUnBold
+	{mso-style-name:BillHeadUnBold;
+	font-family:"Times New Roman",serif;
+	font-variant:small-caps;}
+p.bpuBill, li.bpuBill, div.bpuBill
+	{mso-style-name:bpuBill;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:center;
+	line-height:120%;
+	font-size:26.0pt;
+	font-family:"Times New Roman",serif;
+	font-weight:bold;}
+p.bpuHeadSpon, li.bpuHeadSpon, div.bpuHeadSpon
+	{mso-style-name:bpuHeadSpon;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:center;
+	line-height:120%;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;}
+span.bpuHeadSponChar
+	{mso-style-name:bpuHeadSponChar;
+	font-family:"Times New Roman",serif;
+	font-weight:bold;}
+p.bpuIntro, li.bpuIntro, div.bpuIntro
+	{mso-style-name:bpuIntro;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:center;
+	line-height:120%;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;}
+p.bpuLegislature, li.bpuLegislature, div.bpuLegislature
+	{mso-style-name:bpuLegislature;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:center;
+	line-height:120%;
+	font-size:24.0pt;
+	font-family:"Times New Roman",serif;
+	font-weight:bold;}
+p.bpuNormText, li.bpuNormText, div.bpuNormText
+	{mso-style-name:bpuNormText;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	line-height:120%;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;}
+p.bpuReprint, li.bpuReprint, div.bpuReprint
+	{mso-style-name:bpuReprint;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:center;
+	line-height:120%;
+	font-size:22.0pt;
+	font-family:"Times New Roman",serif;
+	letter-spacing:.2pt;}
+p.bpuSponsor, li.bpuSponsor, div.bpuSponsor
+	{mso-style-name:bpuSponsor;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	line-height:120%;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	font-weight:bold;}
+p.bpuState, li.bpuState, div.bpuState
+	{mso-style-name:bpuState;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:center;
+	line-height:120%;
+	font-size:32.0pt;
+	font-family:"Arial",sans-serif;
+	font-weight:bold;}
+span.charMarlett
+	{mso-style-name:charMarlett;
+	font-family:Marlett;}
+p.ElevenPt, li.ElevenPt, div.ElevenPt
+	{mso-style-name:ElevenPt;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	font-size:11.0pt;
+	font-family:"Times New Roman",serif;}
+p.FronterPage12pt, li.FronterPage12pt, div.FronterPage12pt
+	{mso-style-name:FronterPage12pt;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;}
+p.FronterPageBillHeading, li.FronterPageBillHeading, div.FronterPageBillHeading
+	{mso-style-name:FronterPageBillHeading;
+	margin-top:0in;
+	margin-right:0in;
+	margin-bottom:0in;
+	margin-left:.2in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	text-indent:-.2in;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	font-variant:small-caps;}
+p.FronterPageNOCAPS, li.FronterPageNOCAPS, div.FronterPageNOCAPS
+	{mso-style-name:FronterPageNOCAPS;
+	margin-top:0in;
+	margin-right:0in;
+	margin-bottom:0in;
+	margin-left:.2in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	text-indent:-.2in;
+	font-size:12.0pt;
+	font-family:"Times",serif;}
+p.FronterPageTBox2, li.FronterPageTBox2, div.FronterPageTBox2
+	{mso-style-name:FronterPageTBox2;
+	margin:0in;
+	margin-bottom:.0001pt;
+	font-size:10.0pt;
+	font-family:"Times New Roman",serif;}
+p.FronterPageTextBox, li.FronterPageTextBox, div.FronterPageTextBox
+	{mso-style-name:FronterPageTextBox;
+	margin:0in;
+	margin-bottom:.0001pt;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	font-weight:bold;}
+p.FronterSameAs, li.FronterSameAs, div.FronterSameAs
+	{mso-style-name:FronterSameAs;
+	margin:0in;
+	margin-bottom:.0001pt;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;}
+p.Pg2Footer, li.Pg2Footer, div.Pg2Footer
+	{mso-style-name:Pg2Footer;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	font-size:8.0pt;
+	font-family:"Times New Roman",serif;
+	font-weight:bold;}
+span.Style10pt
+	{mso-style-name:"Style 10 pt";
+	font-family:"Times New Roman",serif;}
+p.StyleFronterPage11pt, li.StyleFronterPage11pt, div.StyleFronterPage11pt
+	{mso-style-name:"Style FronterPage + 11 pt";
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;}
+p.StyleFronterPageLoweredby3pt, li.StyleFronterPageLoweredby3pt, div.StyleFronterPageLoweredby3pt
+	{mso-style-name:"Style FronterPage + Lowered by  3 pt";
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	font-size:10.0pt;
+	font-family:"Times New Roman",serif;
+	position:relative;
+	top:3.0pt;}
+p.StyleFronterSameAsPatternSolid100White, li.StyleFronterSameAsPatternSolid100White, div.StyleFronterSameAsPatternSolid100White
+	{mso-style-name:"Style FronterSameAs + Pattern\: Solid \(100%\) \(White\)";
+	margin:0in;
+	margin-bottom:.0001pt;
+	background:white;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;}
+p.Style1, li.Style1, div.Style1
+	{mso-style-name:Style1;
+	margin-top:0in;
+	margin-right:0in;
+	margin-bottom:0in;
+	margin-left:.5in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	font-size:10.0pt;
+	font-family:"Times New Roman",serif;}
+span.Whereas
+	{mso-style-name:Whereas;
+	font-family:"Times New Roman",serif;
+	font-variant:small-caps;
+	font-weight:bold;}
+p.bpuWpGraphic, li.bpuWpGraphic, div.bpuWpGraphic
+	{mso-style-name:bpuWpGraphic;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:center;
+	line-height:120%;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	letter-spacing:.2pt;}
+span.LeftBrackt
+	{mso-style-name:LeftBrackt;
+	font-family:"Albertus Extra Bold",sans-serif;
+	font-weight:bold;}
+span.RightBrackt
+	{mso-style-name:RightBrackt;
+	font-family:"Albertus Extra Bold",sans-serif;
+	font-weight:bold;}
+span.Superscript
+	{mso-style-name:Superscript;
+	font-family:"Albertus",sans-serif;
+	font-weight:bold;
+	vertical-align:super;}
+p.sponUdate, li.sponUdate, div.sponUdate
+	{mso-style-name:sponUdate;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:center;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	font-weight:bold;}
+span.BoldItal
+	{mso-style-name:BoldItal;
+	font-weight:bold;
+	font-style:italic;}
+p.amendfooter, li.amendfooter, div.amendfooter
+	{mso-style-name:amendfooter;
+	margin:0in;
+	margin-bottom:.0001pt;
+	font-size:9.0pt;
+	font-family:"Times New Roman",serif;
+	font-weight:bold;}
+p.HangingSup, li.HangingSup, div.HangingSup
+	{mso-style-name:HangingSup;
+	margin-top:0in;
+	margin-right:0in;
+	margin-bottom:0in;
+	margin-left:.2in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	text-indent:-.2in;
+	line-height:120%;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	letter-spacing:.2pt;}
+p.HangingTableBottom, li.HangingTableBottom, div.HangingTableBottom
+	{mso-style-name:HangingTableBottom;
+	margin-top:0in;
+	margin-right:1.0in;
+	margin-bottom:0in;
+	margin-left:.8in;
+	margin-bottom:.0001pt;
+	text-indent:-.8in;
+	line-height:120%;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	letter-spacing:.2pt;}
+p.HangingTableTop, li.HangingTableTop, div.HangingTableTop
+	{mso-style-name:HangingTableTop;
+	margin-top:0in;
+	margin-right:.5in;
+	margin-bottom:0in;
+	margin-left:.8in;
+	margin-bottom:.0001pt;
+	text-indent:-.8in;
+	line-height:120%;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	letter-spacing:.2pt;}
+p.IndentHang, li.IndentHang, div.IndentHang
+	{mso-style-name:IndentHang;
+	margin-top:0in;
+	margin-right:0in;
+	margin-bottom:0in;
+	margin-left:.2in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	text-indent:-.2in;
+	line-height:120%;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;}
+span.BalloonTextChar
+	{mso-style-name:"Balloon Text Char";
+	mso-style-link:"Balloon Text";
+	font-family:"Segoe UI",sans-serif;
+	letter-spacing:.2pt;}
+.MsoChpDefault
+	{font-size:10.0pt;}
+ /* Page Definitions */
+ @page WordSection1
+	{size:8.5in 14.0in;
+	margin:1.5in 1.0in 1.0in 1.0in;}
+div.WordSection1
+	{page:WordSection1;}
+@page WordSection2
+	{size:8.5in 14.0in;
+	margin:1.5in 113.75pt 1.0in 113.75pt;}
+div.WordSection2
+	{page:WordSection2;}
+@page WordSection3
+	{size:8.5in 14.0in;
+	margin:1.0in 1.75in 1.2in 2.0in;}
+div.WordSection3
+	{page:WordSection3;}
+-->
+</style>
+
+</head>
+
+<body lang=EN-US>
+
+<div class=WordSection1>
+
+<p class=bpuBill><a name=bpuFrontPg></a>SENATE CONCURRENT RESOLUTION No. 48 </p>
+
+<p class=bpuWpGraphic></p>
+
+<p class=bpuState>STATE OF NEW JERSEY</p>
+
+<p class=bpuLegislature>221st LEGISLATURE</p>
+
+<p class=bpuWpGraphic>  </p>
+
+<p class=bpuIntro>PRE-FILED FOR INTRODUCTION IN THE 2024 SESSION</p>
+
+<p class=bpuIntro>&nbsp;</p>
+
+</div>
+
+<span style='font-size:12.0pt;line-height:120%;font-family:"Times New Roman",serif'><br
+clear=all style='page-break-before:auto'>
+</span>
+
+<div class=WordSection2>
+
+<p class=bpuIntro>&nbsp;</p>
+
+<p class=bpuSponsor>Sponsored by:</p>
+
+<p class=bpuSponsor>Senator  NELLIE POU</p>
+
+<p class=bpuSponsor>District 35 (Bergen and Passaic)</p>
+
+<p class=bpuSponsor>Senator  NILSA I. CRUZ-PEREZ</p>
+
+<p class=bpuSponsor>District 5 (Camden and Gloucester)</p>
+
+<p class=bpuSponsor>Senator  M. TERESA RUIZ</p>
+
+<p class=bpuSponsor>District 29 (Essex and Hudson)</p>
+
+<p class=bpuSponsor>&nbsp;</p>
+
+<p class=bpuSponsor>Co-Sponsored by:</p>
+
+<p class=bpuSponsor>Senator O'Scanlon</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=bpuSponsor>&nbsp;</p>
+
+<p class=bpuSponsor>&nbsp;</p>
+
+<p class=bpuSponsor>SYNOPSIS</p>
+
+<p class=bpuNormText>     Urges Congress and President to permanently exempt
+Puerto Rico from Jones Act. </p>
+
+<p class=bpuNormText>&nbsp;</p>
+
+<p class=bpuSponsor>CURRENT VERSION OF TEXT </p>
+
+<p class=bpuNormText>     Introduced Pending Technical Review by Legislative
+Counsel.</p>
+
+<p class=bpuNormText>   </p>
+
+</div>
+
+<span style='font-size:10.0pt;font-family:"Times New Roman",serif'><br
+clear=all style='page-break-before:always'>
+</span>
+
+<div class=WordSection3>
+
+<p class=HangingAnAct style='line-height:150%'><span class=BillHead>A
+Concurrent Resolution</span><span class=HangingAnActChar> urging the Congress
+and President of the United States to permanently exempt Puerto Rico from
+certain provisions of the Merchant Marine Act of 1920, also known as the Jones
+Act.</span></p>
+
+<p class=MsoNormal style='line-height:150%'>&nbsp;</p>
+
+<p class=IndentHang style='line-height:150%'><b><span style='font-variant:small-caps'>Whereas,</span></b>
+The Merchant Marine Act of 1920 is a federal statute that was enacted after
+World War I to maintain a vibrant merchant marine for the defense and economy
+of the United States (U.S.); and</p>
+
+<p class=IndentHang style='line-height:150%'><b><span style='font-variant:small-caps'>Whereas,</span></b>
+Certain provisions of the Merchant Marine Act of 1920, codified at 46 U.S.C. s.55102
+and commonly referred to as the Jones Act, require that all goods shipped by
+water between U.S. ports be carried in U.S. flagships that are constructed
+primarily in the U.S., owned by U.S. citizens, and crewed by U.S. citizens and
+permanent residents; and</p>
+
+<p class=IndentHang style='line-height:150%'><b><span style='font-variant:small-caps'>Whereas,</span></b>
+The shipping restrictions of the Jones Act have had a disparate impact on U.S.
+island states and territories because these island economies import goods
+primarily by sea; and</p>
+
+<p class=IndentHang style='line-height:150%'><b><span style='font-variant:small-caps'>Whereas,</span></b>
+Due to the provisions of the Jones Act, goods shipped from the U.S. mainland to
+its island states and territories must be shipped by U.S. companies, which are
+often more expensive than foreign shipping companies, and which results in
+higher prices for island residents; and</p>
+
+<p class=IndentHang style='line-height:150%'><b><span style='font-variant:small-caps'>Whereas,</span></b>
+Puerto Rico is an unincorporated territory of the U.S. and is subject to the
+provisions of the Jones Act; and</p>
+
+<p class=IndentHang style='line-height:150%'><b><span style='font-variant:small-caps'>Whereas,</span></b>
+On September 20, 2017, Hurricane Maria, a category four hurricane, made
+landfall in Puerto Rico and is the strongest storm to hit the island in nearly
+a century; and</p>
+
+<p class=IndentHang style='line-height:150%'><b><span style='font-variant:small-caps'>Whereas,</span></b>
+Prior to Hurricane Maria, Puerto Rico had been suffering from an acute financial
+crisis and had accumulated $74 billion in debt, the payments on which prevented
+the maintenance of the island’s public utility and transportation
+infrastructure; and</p>
+
+<p class=IndentHang style='line-height:150%'><b><span style='font-variant:small-caps'>Whereas,</span></b>
+Hurricane Maria, compounded by the effects of the financial crisis, has destroyed
+most buildings and infrastructure on the island, leaving nearly all 3.4 million
+residents without power and in need of food, clothing, medicine, and shelter;
+and</p>
+
+<p class=IndentHang style='line-height:150%'><b><span style='font-variant:small-caps'>Whereas,</span></b>
+The government of Puerto Rico is estimating that it may take up to six months
+to repair the electrical grid and to restore power on the island; and</p>
+
+<p class=IndentHang style='line-height:150%'><b><span style='font-variant:small-caps'>Whereas,</span></b>
+Almost half of the electricity on the island is provided by petroleum-burning
+power plants and approximately a third of the island’s electricity is provided
+by natural gas-fired power plants, the fuel for which must be imported to the
+island by ship; and</p>
+
+<p class=IndentHang style='line-height:150%'><b><span style='font-variant:small-caps'>Whereas,</span></b>
+It is imperative for the recovery of Puerto Rico that humanitarian aid,
+disaster relief supplies, and fuel for its electric power plants are imported
+to the island by ship in the most inexpensive and expeditious manner possible;
+and</p>
+
+<p class=IndentHang style='line-height:150%'><b><span style='font-variant:small-caps'>Whereas,</span></b>
+On September 28, 2017, the Acting Secretary of the Department of Homeland
+Security waived the provisions of the Jones Act, codified at 46 U.S.C. s.55102,
+for 10 days, which will allow for all ships, no matter their provenance, to
+dock at Puerto Rican ports without restriction, allowing residents to quickly
+access humanitarian aid, disaster recovery supplies, and fuel, and will likely
+reduce the cost of goods needed for the disaster recovery; and</p>
+
+<p class=IndentHang style='line-height:150%'><b><span style='font-variant:small-caps'>Whereas,</span></b>
+Although the waiver of the Jones Act may be extended beyond the initial 10
+days, it is likely the disaster recovery effort in Puerto Rico will take months
+or years; and</p>
+
+<p class=IndentHang style='line-height:150%'><b><span style='font-variant:small-caps'>Whereas,</span></b>
+After the disaster recovery effort is complete, the economy of Puerto Rico will
+still be affected by the ongoing financial crisis that existed prior to
+Hurricane Maria and would greatly benefit from the cheaper shipping options
+afforded to the island in the absence of the Jones Act; and</p>
+
+<p class=IndentHang style='line-height:150%'><b><span style='font-variant:small-caps'>Whereas,</span></b>
+Permanently exempting Puerto Rico from the Jones Act, codified at 46 U.S.C. s.55102,
+will provide residents with the certainty that goods needed for the recovery of
+the island will be accessible without restriction and will help to expedite the
+recovery process from this unprecedented disaster and from the economy’s
+ongoing financial crisis; now, therefore,</p>
+
+<p class=MsoNormal style='line-height:150%'>&nbsp;</p>
+
+<p class=MsoNormal style='line-height:150%'>     <span class=BillHeading2>Be It
+Resolved </span><span class=BillLanguage>by the Senate of the State of New
+Jersey (the General Assembly concurring):</span></p>
+
+<p class=MsoNormal style='line-height:150%'>&nbsp;</p>
+
+<p class=IndentHang style='margin-left:0in;text-indent:0in;line-height:150%'>     1.    The
+Legislature of this State urges the Congress and President of the United States
+to grant Puerto Rico a permanent exemption from certain provisions of the
+Merchant Marine Act of 1920, codified at 46 U.S.C. s.55102, to expedite the
+delivery of humanitarian aid, disaster recovery supplies, and fuel for electric
+power plants by ship to Puerto Rico and to assist the recovery of Puerto Rico’s
+economy from the ongoing financial crisis by allowing for cheaper shipping
+options to the island for consumer goods, with the exception of goods necessary
+for national defense.</p>
+
+<p class=MsoNormal style='line-height:150%'>&nbsp;</p>
+
+<p class=MsoNormal style='line-height:150%'>     2.    <span style='font-size:
+11.5pt;line-height:150%'>Copies of this resolution, as filed with the Secretary
+of State, shall be transmitted by the Clerk of the General Assembly or the
+Secretary of the Senate to the President and Vice President of the United
+States, the Majority and Minority Leaders of the United States Senate, the
+Speaker and Minority Leader of the United States House of Representatives, and
+each member of the United States Congress elected from New Jersey.</span></p>
+
+<p class=MsoNormal style='line-height:150%'><span style='font-size:11.5pt;
+line-height:150%'>&nbsp;</span></p>
+
+<p class=MsoNormal style='line-height:150%'>&nbsp;</p>
+
+<p class=MsoNormal align=center style='text-align:center;line-height:150%'><span
+style='font-size:11.5pt;line-height:150%'>STATEMENT</span></p>
+
+<p class=MsoNormal style='line-height:150%'><span style='font-size:11.5pt;
+line-height:150%'>&nbsp;</span></p>
+
+<p class=MsoNormal style='line-height:150%'><span style='font-size:11.5pt;
+line-height:150%'>     This concurrent resolution urges the Congress and
+President of the United States to permanently exempt Puerto Rico from certain
+provisions of the Merchant Marine Act of 1920, also known as the Jones Act.</span></p>
+
+<p class=MsoNormal style='line-height:150%'><span style='font-size:11.5pt;
+line-height:150%'>     Certain provisions of the Jones Act require that all
+goods shipped by water between U.S. ports be carried in U.S. flagships that are
+constructed primarily in the U.S., owned by U.S. citizens, and crewed by U.S.
+citizens and permanent residents. These shipping restrictions have a disparate
+impact on U.S. island states and territories because these island economies
+import goods primarily by sea. U.S. shipping companies are often more expensive
+than foreign shipping companies, which drives up the cost of goods shipped by
+these companies to U.S. island states and territories, and results in higher
+prices for residents.</span></p>
+
+<p class=MsoNormal style='line-height:150%'><span style='font-size:11.5pt;
+line-height:150%'>     Puerto Rico is an unincorporated territory of the U.S.
+and is subject to the provisions of the Jones Act. On September 20, 2017,
+Puerto Rico was hit by Hurricane Maria, a category four hurricane and the
+strongest storm to hit the island in nearly a century. Prior to Hurricane
+Maria, Puerto Rico had been suffering from an acute financial crisis and had
+accumulated $74 billion in debt. Hurricane Maria, compounded by the effects of
+the financial crisis, destroyed most buildings and infrastructure on the
+island, leaving nearly all 3.4 million residents without power and in need of
+food, clothing, medicine, and shelter in its immediate aftermath. Additionally,
+almost half of the electricity on the island is provided by petroleum and
+approximately a third of electricity is provided by natural gas, both of which
+must be imported to the island by ship.</span></p>
+
+<p class=MsoNormal style='line-height:150%'><span style='font-size:11.5pt;
+line-height:150%'>     A permanent exemption from the Jones Act, codified at 46
+U.S.C. s.55102, will provide residents of Puerto Rico with the certainty that
+goods needed for the ongoing recovery of the island will be accessible without
+restriction from Puerto Rican ports and will help to expedite the recovery
+process from this unprecedented disaster and from the ongoing financial crisis.</span></p>
+
+</div>
+
+</body>
+
+</html>

@@ -1,0 +1,862 @@
+<html>
+
+<head>
+<meta http-equiv=Content-Type content="text/html; charset=windows-1252">
+<meta name=Generator content="Microsoft Word 15 (filtered)">
+<title>A811</title>
+
+<style>
+<!--
+ /* Font Definitions */
+ @font-face
+	{font-family:"Cambria Math";
+	panose-1:2 4 5 3 5 4 6 3 2 4;}
+@font-face
+	{font-family:"Albertus Extra Bold";
+	panose-1:2 14 8 2 4 3 4 2 2 4;}
+@font-face
+	{font-family:Marlett;
+	panose-1:0 0 0 0 0 0 0 0 0 0;}
+@font-face
+	{font-family:Tahoma;
+	panose-1:2 11 6 4 3 5 4 4 2 4;}
+@font-face
+	{font-family:Times;
+	panose-1:2 2 6 3 6 4 5 2 3 4;}
+@font-face
+	{font-family:Albertus;
+	panose-1:0 0 0 0 0 0 0 0 0 0;}
+@font-face
+	{font-family:"Segoe UI";
+	panose-1:2 11 5 2 4 2 4 2 2 3;}
+ /* Style Definitions */
+ p.MsoNormal, li.MsoNormal, div.MsoNormal
+	{margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	line-height:120%;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	letter-spacing:.2pt;}
+p.MsoHeader, li.MsoHeader, div.MsoHeader
+	{margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;}
+p.MsoFooter, li.MsoFooter, div.MsoFooter
+	{margin:0in;
+	margin-bottom:.0001pt;
+	font-size:9.0pt;
+	font-family:"Times New Roman",serif;
+	font-weight:bold;}
+p.MsoDocumentMap, li.MsoDocumentMap, div.MsoDocumentMap
+	{margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	background:navy;
+	font-size:12.0pt;
+	font-family:"Tahoma",sans-serif;}
+p.MsoAcetate, li.MsoAcetate, div.MsoAcetate
+	{mso-style-link:"Balloon Text Char";
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	font-size:9.0pt;
+	font-family:"Segoe UI",sans-serif;
+	letter-spacing:.2pt;}
+p.FronterPage, li.FronterPage, div.FronterPage
+	{mso-style-name:FronterPage;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	font-size:10.0pt;
+	font-family:"Times New Roman",serif;}
+span.Para10pt
+	{mso-style-name:Para10pt;
+	font-family:"Times New Roman",serif;}
+p.PrefileFronterTitle, li.PrefileFronterTitle, div.PrefileFronterTitle
+	{mso-style-name:PrefileFronterTitle;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:center;
+	font-size:17.0pt;
+	font-family:"Times New Roman",serif;
+	letter-spacing:.2pt;}
+p.StylePrefileFronterTitleLeft, li.StylePrefileFronterTitleLeft, div.StylePrefileFronterTitleLeft
+	{mso-style-name:"Style PrefileFronterTitle + Left";
+	margin-top:0in;
+	margin-right:-.2in;
+	margin-bottom:0in;
+	margin-left:0in;
+	margin-bottom:.0001pt;
+	font-size:17.0pt;
+	font-family:"Times New Roman",serif;
+	letter-spacing:.2pt;}
+span.BillHead
+	{mso-style-name:BillHead;
+	font-family:"Times New Roman",serif;
+	font-variant:small-caps;
+	font-weight:bold;}
+span.BillHeading2
+	{mso-style-name:BillHeading2;
+	font-family:"Times New Roman",serif;
+	font-variant:small-caps;
+	font-weight:bold;}
+span.BillLanguage
+	{mso-style-name:BillLanguage;
+	font-family:"Times New Roman",serif;
+	font-style:italic;}
+p.HangingAnAct, li.HangingAnAct, div.HangingAnAct
+	{mso-style-name:HangingAnAct;
+	mso-style-link:"HangingAnAct Char";
+	margin-top:0in;
+	margin-right:0in;
+	margin-bottom:0in;
+	margin-left:.2in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	text-indent:-.2in;
+	line-height:120%;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	letter-spacing:.2pt;}
+span.HangingAnActChar
+	{mso-style-name:"HangingAnAct Char";
+	mso-style-link:HangingAnAct;
+	letter-spacing:.2pt;}
+span.11ptChar
+	{mso-style-name:11ptChar;
+	font-family:"Times New Roman",serif;}
+span.BillHeadUnBold
+	{mso-style-name:BillHeadUnBold;
+	font-family:"Times New Roman",serif;
+	font-variant:small-caps;}
+p.bpuBill, li.bpuBill, div.bpuBill
+	{mso-style-name:bpuBill;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:center;
+	line-height:120%;
+	font-size:26.0pt;
+	font-family:"Times New Roman",serif;
+	font-weight:bold;}
+p.bpuHeadSpon, li.bpuHeadSpon, div.bpuHeadSpon
+	{mso-style-name:bpuHeadSpon;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:center;
+	line-height:120%;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;}
+span.bpuHeadSponChar
+	{mso-style-name:bpuHeadSponChar;
+	font-family:"Times New Roman",serif;
+	font-weight:bold;}
+p.bpuIntro, li.bpuIntro, div.bpuIntro
+	{mso-style-name:bpuIntro;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:center;
+	line-height:120%;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;}
+p.bpuLegislature, li.bpuLegislature, div.bpuLegislature
+	{mso-style-name:bpuLegislature;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:center;
+	line-height:120%;
+	font-size:24.0pt;
+	font-family:"Times New Roman",serif;
+	font-weight:bold;}
+p.bpuNormText, li.bpuNormText, div.bpuNormText
+	{mso-style-name:bpuNormText;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	line-height:120%;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;}
+p.bpuReprint, li.bpuReprint, div.bpuReprint
+	{mso-style-name:bpuReprint;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:center;
+	line-height:120%;
+	font-size:22.0pt;
+	font-family:"Times New Roman",serif;
+	letter-spacing:.2pt;}
+p.bpuSponsor, li.bpuSponsor, div.bpuSponsor
+	{mso-style-name:bpuSponsor;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	line-height:120%;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	font-weight:bold;}
+p.bpuState, li.bpuState, div.bpuState
+	{mso-style-name:bpuState;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:center;
+	line-height:120%;
+	font-size:32.0pt;
+	font-family:"Arial",sans-serif;
+	font-weight:bold;}
+span.charMarlett
+	{mso-style-name:charMarlett;
+	font-family:Marlett;}
+p.ElevenPt, li.ElevenPt, div.ElevenPt
+	{mso-style-name:ElevenPt;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	font-size:11.0pt;
+	font-family:"Times New Roman",serif;}
+p.FronterPage12pt, li.FronterPage12pt, div.FronterPage12pt
+	{mso-style-name:FronterPage12pt;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;}
+p.FronterPageBillHeading, li.FronterPageBillHeading, div.FronterPageBillHeading
+	{mso-style-name:FronterPageBillHeading;
+	margin-top:0in;
+	margin-right:0in;
+	margin-bottom:0in;
+	margin-left:.2in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	text-indent:-.2in;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	font-variant:small-caps;}
+p.FronterPageNOCAPS, li.FronterPageNOCAPS, div.FronterPageNOCAPS
+	{mso-style-name:FronterPageNOCAPS;
+	margin-top:0in;
+	margin-right:0in;
+	margin-bottom:0in;
+	margin-left:.2in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	text-indent:-.2in;
+	font-size:12.0pt;
+	font-family:"Times",serif;}
+p.FronterPageTBox2, li.FronterPageTBox2, div.FronterPageTBox2
+	{mso-style-name:FronterPageTBox2;
+	margin:0in;
+	margin-bottom:.0001pt;
+	font-size:10.0pt;
+	font-family:"Times New Roman",serif;}
+p.FronterPageTextBox, li.FronterPageTextBox, div.FronterPageTextBox
+	{mso-style-name:FronterPageTextBox;
+	margin:0in;
+	margin-bottom:.0001pt;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	font-weight:bold;}
+p.FronterSameAs, li.FronterSameAs, div.FronterSameAs
+	{mso-style-name:FronterSameAs;
+	margin:0in;
+	margin-bottom:.0001pt;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;}
+p.Pg2Footer, li.Pg2Footer, div.Pg2Footer
+	{mso-style-name:Pg2Footer;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	font-size:8.0pt;
+	font-family:"Times New Roman",serif;
+	font-weight:bold;}
+span.Style10pt
+	{mso-style-name:"Style 10 pt";
+	font-family:"Times New Roman",serif;}
+p.StyleFronterPage11pt, li.StyleFronterPage11pt, div.StyleFronterPage11pt
+	{mso-style-name:"Style FronterPage + 11 pt";
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;}
+p.StyleFronterPageLoweredby3pt, li.StyleFronterPageLoweredby3pt, div.StyleFronterPageLoweredby3pt
+	{mso-style-name:"Style FronterPage + Lowered by  3 pt";
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	font-size:10.0pt;
+	font-family:"Times New Roman",serif;
+	position:relative;
+	top:3.0pt;}
+p.StyleFronterSameAsPatternSolid100White, li.StyleFronterSameAsPatternSolid100White, div.StyleFronterSameAsPatternSolid100White
+	{mso-style-name:"Style FronterSameAs + Pattern\: Solid \(100%\) \(White\)";
+	margin:0in;
+	margin-bottom:.0001pt;
+	background:white;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;}
+p.Style1, li.Style1, div.Style1
+	{mso-style-name:Style1;
+	margin-top:0in;
+	margin-right:0in;
+	margin-bottom:0in;
+	margin-left:.5in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	font-size:10.0pt;
+	font-family:"Times New Roman",serif;}
+span.Whereas
+	{mso-style-name:Whereas;
+	font-family:"Times New Roman",serif;
+	font-variant:small-caps;
+	font-weight:bold;}
+p.bpuWpGraphic, li.bpuWpGraphic, div.bpuWpGraphic
+	{mso-style-name:bpuWpGraphic;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:center;
+	line-height:120%;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	letter-spacing:.2pt;}
+span.LeftBrackt
+	{mso-style-name:LeftBrackt;
+	font-family:"Albertus Extra Bold",sans-serif;
+	font-weight:bold;}
+span.RightBrackt
+	{mso-style-name:RightBrackt;
+	font-family:"Albertus Extra Bold",sans-serif;
+	font-weight:bold;}
+span.Superscript
+	{mso-style-name:Superscript;
+	font-family:"Albertus",sans-serif;
+	font-weight:bold;
+	vertical-align:super;}
+p.sponUdate, li.sponUdate, div.sponUdate
+	{mso-style-name:sponUdate;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:center;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	font-weight:bold;}
+span.BoldItal
+	{mso-style-name:BoldItal;
+	font-weight:bold;
+	font-style:italic;}
+p.amendfooter, li.amendfooter, div.amendfooter
+	{mso-style-name:amendfooter;
+	margin:0in;
+	margin-bottom:.0001pt;
+	font-size:9.0pt;
+	font-family:"Times New Roman",serif;
+	font-weight:bold;}
+p.HangingSup, li.HangingSup, div.HangingSup
+	{mso-style-name:HangingSup;
+	margin-top:0in;
+	margin-right:0in;
+	margin-bottom:0in;
+	margin-left:.2in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	text-indent:-.2in;
+	line-height:120%;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	letter-spacing:.2pt;}
+p.HangingTableBottom, li.HangingTableBottom, div.HangingTableBottom
+	{mso-style-name:HangingTableBottom;
+	margin-top:0in;
+	margin-right:1.0in;
+	margin-bottom:0in;
+	margin-left:.8in;
+	margin-bottom:.0001pt;
+	text-indent:-.8in;
+	line-height:120%;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	letter-spacing:.2pt;}
+p.HangingTableTop, li.HangingTableTop, div.HangingTableTop
+	{mso-style-name:HangingTableTop;
+	margin-top:0in;
+	margin-right:.5in;
+	margin-bottom:0in;
+	margin-left:.8in;
+	margin-bottom:.0001pt;
+	text-indent:-.8in;
+	line-height:120%;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	letter-spacing:.2pt;}
+span.BalloonTextChar
+	{mso-style-name:"Balloon Text Char";
+	mso-style-link:"Balloon Text";
+	font-family:"Segoe UI",sans-serif;
+	letter-spacing:.2pt;}
+.MsoChpDefault
+	{font-size:10.0pt;}
+ /* Page Definitions */
+ @page WordSection1
+	{size:8.5in 14.0in;
+	margin:1.5in 1.0in 1.0in 1.0in;}
+div.WordSection1
+	{page:WordSection1;}
+@page WordSection2
+	{size:8.5in 14.0in;
+	margin:1.5in 113.75pt 1.0in 113.75pt;}
+div.WordSection2
+	{page:WordSection2;}
+@page WordSection3
+	{size:8.5in 14.0in;
+	margin:1.0in 1.75in 1.2in 2.0in;}
+div.WordSection3
+	{page:WordSection3;}
+-->
+</style>
+
+</head>
+
+<body lang=EN-US>
+
+<div class=WordSection1>
+
+<p class=bpuBill><a name=bpuFrontPg></a>ASSEMBLY, No. 811 </p>
+
+<p class=bpuWpGraphic></p>
+
+<p class=bpuState>STATE OF NEW JERSEY</p>
+
+<p class=bpuLegislature>221st LEGISLATURE</p>
+
+<p class=bpuWpGraphic>  </p>
+
+<p class=bpuIntro>PRE-FILED FOR INTRODUCTION IN THE 2024 SESSION</p>
+
+<p class=bpuIntro>&nbsp;</p>
+
+</div>
+
+<span style='font-size:12.0pt;line-height:120%;font-family:"Times New Roman",serif'><br
+clear=all style='page-break-before:auto'>
+</span>
+
+<div class=WordSection2>
+
+<p class=bpuIntro>&nbsp;</p>
+
+<p class=bpuSponsor>Sponsored by:</p>
+
+<p class=bpuSponsor>Assemblyman  GREGORY P. MCGUCKIN</p>
+
+<p class=bpuSponsor>District 10 (Monmouth and Ocean)</p>
+
+<p class=bpuSponsor>Assemblyman  PAUL KANITRA</p>
+
+<p class=bpuSponsor>District 10 (Monmouth and Ocean)</p>
+
+<p class=bpuSponsor>&nbsp;</p>
+
+<p class=bpuSponsor>&nbsp;</p>
+
+<p class=bpuSponsor>&nbsp;</p>
+
+<p class=bpuSponsor>&nbsp;</p>
+
+<p class=bpuSponsor>SYNOPSIS</p>
+
+<p class=bpuNormText>     Ensures operation of certain motor fuel storage,
+distribution and dispensing facilities during disasters and emergencies. </p>
+
+<p class=bpuNormText>&nbsp;</p>
+
+<p class=bpuSponsor>CURRENT VERSION OF TEXT </p>
+
+<p class=bpuNormText>     Introduced Pending Technical Review by Legislative
+Counsel.</p>
+
+<p class=bpuNormText>   </p>
+
+</div>
+
+<span style='font-size:10.0pt;font-family:"Times New Roman",serif'><br
+clear=all style='page-break-before:always'>
+</span>
+
+<div class=WordSection3>
+
+<p class=HangingAnAct style='line-height:150%'><span class=BillHead>An Act</span><span
+class=HangingAnActChar> </span>concerning the operations of certain motor fuel
+storage, distribution and dispensing facilities and supplementing Titles 34 and
+54 of the Revised Statutes and Title 54A of the New Jersey Statutes.</p>
+
+<p class=MsoNormal style='line-height:150%'>&nbsp;</p>
+
+<p class=MsoNormal style='line-height:150%'>     <span class=BillHeading2>Be It
+Enacted </span><span class=BillLanguage>by the Senate and General Assembly of
+the State of New Jersey:</span></p>
+
+<p class=MsoNormal style='line-height:150%'>&nbsp;</p>
+
+<p class=MsoNormal style='line-height:150%'>     1.    As used in P.L.    ,
+c.    (C.        )(pending before the Legislature as this bill):</p>
+
+<p class=MsoNormal style='line-height:150%'>     “County emergency management
+coordinator” means the county emergency management coordinator appointed
+pursuant to section 12 of P.L.1953, c.438 (C.App.A:9-42.1).</p>
+
+<p class=MsoNormal style='line-height:150%'>     &quot;Declared state of
+emergency&quot; means any state of emergency within this State declared by the
+Governor or by the President of the United States.</p>
+
+<p class=MsoNormal style='line-height:150%'>     &quot;Disaster&quot; means any
+natural, technological, or civil emergency that causes damage of sufficient
+severity and magnitude to result in a declaration of a state of emergency by
+the Governor or the President of the United States.</p>
+
+<p class=MsoNormal style='line-height:150%'>     &quot;Duly authorized weights
+and measures officer&quot; means and includes the Superintendent of the
+Division of Weights and Measures or the superintendent’s assistants or
+inspectors, a county or assistant county superintendent of weights and measures
+or inspectors, or a municipal or assistant municipal superintendent of weights
+and measures or inspectors.</p>
+
+<p class=MsoNormal style='line-height:150%'>     &quot;Gasoline station&quot;
+or &quot;station&quot; means a place of business located in the State and used
+for the retail sale and dispensing of motor fuel into the tanks of motor
+vehicles.</p>
+
+<p class=MsoNormal style='line-height:150%'>     “Local building inspector”
+means any municipal officer charged with or responsible for the enforcement of
+building codes.</p>
+
+<p class=MsoNormal style='line-height:150%'>     &quot;Motor fuel&quot; means
+any fuel which is used for the propulsion of motor vehicles.</p>
+
+<p class=MsoNormal style='line-height:150%'>     &quot;New Jersey Disaster
+Motor Fuel Supplier Program&quot; or “program” means the &quot;New Jersey
+Disaster Motor Fuel Supplier Program&quot; established in section 6 of P.L.   
+, c.    (C.        )(pending before the Legislature as this bill).</p>
+
+<p class=MsoNormal style='line-height:150%'>     &quot;Retail dealer&quot;
+means a person operating a gasoline station.     &quot;Sale&quot; means any
+transfer, gift, sale, offer for sale, or advertisement for sale in any manner
+or by any means whatsoever, including any transfer of motor fuel from a person
+to itself or an affiliate at another level of distribution, but does not
+include product exchanges at the wholesale level of distribution.</p>
+
+<p class=MsoNormal style='line-height:150%'>     “State Office of Emergency
+Management” means the State Office of Emergency Management in the Division of
+State Police in the Department of Law and Public Safety</p>
+
+<p class=MsoNormal style='line-height:150%'>     &quot;Terminal facility&quot;
+means any inland, waterfront, or offshore appurtenance on land used for the
+purpose of storing, handling, or transferring motor fuel, but does not include
+bulk storage facilities owned or operated by a wholesaler.</p>
+
+<p class=MsoNormal style='line-height:150%'>     &quot;Wholesaler&quot; means
+any person, other than a refiner or dealer, who purchases motor fuel at a terminal
+facility and supplies motor fuel to retail outlets.</p>
+
+<p class=MsoNormal style='line-height:150%'>&nbsp;</p>
+
+<p class=MsoNormal style='line-height:150%'>     2.    No later than December
+31, 2022, each terminal facility and wholesaler that engages in the sale of 
+motor fuel in this State shall be capable, in the event of a disaster, of
+operating its motor fuel distribution loading racks using an alternate
+generated power source for a minimum of 72 hours.  Pending a post-disaster
+examination of such distribution loading racks to determine any damage that
+would render it unsafe to use, each terminal facility and wholesaler shall have
+such alternate generated power source available for operation no later than 24
+hours after the disaster.  Initial inspection for proper installation and
+operation of the alternate generated power source shall be completed by a local
+building inspector, and verification of the inspection shall be submitted to
+the county emergency management coordinator.  A duly authorized weights and
+measures officer shall check to ensure that the alternate generated power
+source is available and in good operating order during regular inspections of
+the terminal facility’s and wholesaler’s operations.</p>
+
+<p class=MsoNormal style='line-height:150%'>&nbsp;</p>
+
+<p class=MsoNormal style='line-height:150%'>     3.    Each newly constructed
+or substantially renovated gasoline station for which a certificate of
+occupancy is issued on or after September 1, 2022 shall be pre-wired with an
+appropriate transfer switch, and capable of operating all fuel pumps,
+dispensing equipment, life-safety systems, and payment acceptance equipment
+using an alternate generated power source.  A local building inspector shall
+verify the installation and operational capability of the transfer switch and
+alternate generated power source in the normal inspection process before
+issuing a certificate of occupancy.  A copy of the certificate of occupancy
+shall be provided to the county emergency management coordinator upon issuance
+of the certificate.  A duly authorized weights and measures officer shall check
+to ensure that the transfer switch and alternate generated power source is
+available and in good operating order during regular inspections of the
+gasoline station.  As used in this section, &quot;substantially renovated&quot;
+means a renovation that results in an increase of greater than 50 percent in
+the assessed value of the gasoline station.</p>
+
+<p class=MsoNormal style='line-height:150%'>&nbsp;</p>
+
+<p class=MsoNormal style='line-height:150%'>     4.    No later than December
+31, 2022, all gasoline stations having eight or more fueling positions that are
+within five miles of an interstate highway or a State or federally-designated
+evacuation route shall be pre-wired with an appropriate transfer switch and
+capable of operating all fuel pumps, dispensing equipment, life-safety systems,
+and payment acceptance equipment using an alternate generated power source. 
+The initial inspection for the proper installation and operability of the
+transfer switch and alternate generated power source shall be completed by a
+local building inspector, and verification of the inspection shall be submitted
+to the county emergency management coordinator.  A duly authorized weights and
+measures official shall check to assure that the transfer switch and alternate
+generated power source is available and in good operating order during regular
+inspections of those gasoline stations.</p>
+
+<p class=MsoNormal style='line-height:150%'>&nbsp;</p>
+
+<p class=MsoNormal style='line-height:150%'>     5.    a.   Sections 3 and 4 of
+P.L.    , c.   (C.       )(pending before the Legislature as this bill) shall
+apply to any gasoline station regardless of whether the gasoline station is
+located on the grounds of, or is owned by, a retail business establishment that
+does not engage in the sale of motor fuel.</p>
+
+<p class=MsoNormal style='line-height:150%'>     b.    Sections 3 and 4 of
+P.L.    , c.   (C.       )(pending before the Legislature as this bill) shall
+not apply to:</p>
+
+<p class=MsoNormal style='line-height:150%'>     (1)   A person licensed as a motor
+vehicle dealer under R.S.39:10-19;</p>
+
+<p class=MsoNormal style='line-height:150%'>     (2)   A person who operates a
+fleet of motor vehicles; or</p>
+
+<p class=MsoNormal style='line-height:150%'>     (3)   A person who engages in
+the sale of motor fuel exclusively to operators of fleets of motor vehicles.</p>
+
+<p class=MsoNormal style='line-height:150%'>&nbsp;</p>
+
+<p class=MsoNormal style='line-height:150%'>     6.    There is established the
+&quot;New Jersey Disaster Motor Fuel Supplier Program&quot; within the
+Department of Law and Public Safety.  The program shall allow any retail dealer
+doing business in this State to participate in a network of emergency
+responders to provide motor fuel supplies and services at their gasoline stations
+to government, medical, critical infrastructure, and other emergency
+responders, as well as the general public, during a declared state of
+emergency.  Participation in the program shall require a pre-certification by
+the State Office of Emergency Management of preparedness of the retail dealer
+to provide emergency motor fuel supplies and services.  The Director of the
+State Office of Emergency Management shall establish the requirements for
+pre-certification no later than September 1, 2022.  The Director of the State
+Office of Emergency Management shall issue to retail dealers that are
+pre-certified a logo decal for public display to alert emergency response
+personnel and the public that the retail dealer is capable of assisting in a
+declared state of emergency.</p>
+
+<p class=MsoNormal style='line-height:150%'>&nbsp;</p>
+
+<p class=MsoNormal style='line-height:150%'>     7.    A retail dealer shall
+not be pre-certified, pursuant to section 6 of P.L.    , c.    (C.       
+)(pending before the Legislature as this bill), unless that retail dealer shall
+have the on-site capability to provide motor fuel dispensing services to emergency
+responders, demonstrates the ability to have those services available within 24
+hours after a declared state of emergency, and agrees to make those services
+available as needed.  A retail dealer may choose to sell motor fuel through
+pre-existing contracts with local, State, and federal emergency response
+agencies or may provide point-of-sale service to those agencies.  In addition,
+a retail dealer may choose to sell to the general public, or may be directed to
+provide that service by county or State emergency management personnel.  If
+requested by a participating retail dealer, State Police officers may be
+provided to a retail dealer for the purpose of maintaining civil order during
+operating hours.</p>
+
+<p class=MsoNormal style='line-height:150%'>&nbsp;</p>
+
+<p class=MsoNormal style='line-height:150%'>     8.    During a declared state
+of emergency, emergency response personnel who can produce appropriate
+identification, as determined by State or county emergency management
+officials, shall be given priority for motor fuel purchases at gasoline
+stations operated by retail dealers that are certified under the program.  A
+gasoline station so certified may be directed by county or State emergency
+management officials to remain open for a period during a declared curfew to
+provide service for emergency personnel.  Under that direction, a gasoline
+station shall not be in violation of the curfew and shall not be penalized for
+such operation, nor shall the emergency personnel be in violation of such
+curfew.</p>
+
+<p class=MsoNormal style='line-height:150%'>&nbsp;</p>
+
+<p class=MsoNormal style='line-height:150%'>     9.    A retail dealer that is
+pre-certified, pursuant to section 6 of P.L.    , c.    (C.        )(pending
+before the Legislature as this bill), may request the Director of the State
+Office of Emergency Management for priority re-supply fueling in order to
+continue service to emergency responders during a declared state of emergency. 
+The request shall not be binding, but shall be considered by emergency response
+personnel in determining appropriate response actions.</p>
+
+<p class=MsoNormal style='line-height:150%'>&nbsp;</p>
+
+<p class=MsoNormal style='line-height:150%'>     10.  a.   A retail dealer that
+participates in the program established pursuant to section 6 of P.L.   , c.   
+(C.       )(pending before the Legislature as this bill), shall be allowed a
+credit against the tax imposed pursuant to section 5 of P.L.1945, c.162
+(C.54:10A-5), in an amount equal to 25 percent of the cost of the purchase and
+installation during the privilege period of the transfer switch and alternate
+generated power source required to meet the certification requirements
+established by the State Office of Emergency Management.  The total tax credit
+to be allowed to a taxpayer for such costs shall not exceed $15,000.</p>
+
+<p class=MsoNormal style='line-height:150%'>     The amount of any credit
+otherwise allowable under this section that cannot be applied for the privilege
+period due to the limitations of subsection b. of this section, may be carried
+forward for use in the seven privilege periods following the privilege period
+for which the credit is allowed.</p>
+
+<p class=MsoNormal style='line-height:150%'>     b.    The order of priority of
+the application of the credit allowed under this section and any other credits
+allowed by law shall be as prescribed by the director.  Credits allowable
+pursuant to this section shall be applied in the order of the credits'
+privilege periods.  The amount of the credit applied under this section against
+the tax imposed pursuant to section 5 of P.L.1945, c.162 (C.54:10A-5) for a
+privilege period, together with any other credits allowed by law, shall not exceed
+50 percent of the tax liability otherwise due and shall not reduce the tax
+liability to an amount less than the statutory minimum provided in subsection
+(e) of section 5 of P.L.1945, c.162 (C.54:10A-5).</p>
+
+<p class=MsoNormal style='line-height:150%'>&nbsp;</p>
+
+<p class=MsoNormal style='line-height:150%'>     11.  a.   A retail dealer that
+participates in the program established pursuant to section 6 of P.L.   , c.   
+(C.       )(pending before the Legislature as this bill) shall be allowed a
+credit against the tax otherwise due for the taxable year under the &quot;New
+Jersey Gross Income Tax Act,&quot; N.J.S.54A:1-1 et seq., in an amount equal to
+25 percent of the cost of the purchase and installation during the taxable year
+of the transfer switch and alternate generated power source required to meet
+the certification requirements established by the State Office of Emergency
+Management.  The total tax credit to be allowed to a taxpayer for such costs
+shall not exceed $15,000.</p>
+
+<p class=MsoNormal style='line-height:150%'>     b.    The amount of the credit
+applied under this section for a taxable year, when taken together with any other
+credits allowed against the tax imposed pursuant to N.J.S.54A:1-1 et seq.,
+shall not exceed 50 percent of that amount of the taxpayer's liability for tax
+for the taxable year that bears the same proportional relationship to the total
+amount of that liability as the amount of the taxpayer's gross income, derived
+from New Jersey sources and attributable to the business or professional
+activity of the taxpayer's entire gross income for that year.  A credit allowed
+pursuant to this section shall be taken only after the taxpayer has taken all
+credits allowed under section 2 of P.L.2000, c.80 (C.54A:4-7).  The amount of
+the credit otherwise allowable under this section which cannot be applied for
+the taxable year due to the limitations of this subsection may be carried for
+use in the seven taxable years following the taxable year for which the credit
+was allowed.</p>
+
+<p class=MsoNormal style='line-height:150%'>     c.     A partnership shall not
+be allowed a credit under this section directly, but the amount of credit of a
+taxpayer in respect of a distributive share of partnership income under the
+&quot;New Jersey Gross Income Tax Act,&quot; N.J.S.54A:1-1 et seq., shall be
+determined by allocating to the taxpayer that proportion of the credit acquired
+by the partnership that is equal to the taxpayer's share, whether or not distributed,
+of the total distributive income or gain of the partnership for its taxable
+year ending within or with the taxpayer's taxable year.</p>
+
+<p class=MsoNormal style='line-height:150%'>&nbsp;</p>
+
+<p class=MsoNormal style='line-height:150%'>     12.  The Department of Law and
+Public Safety shall study the progress in post-disaster motor fuel supply
+distribution and provide </p>
+
+<p class=MsoNormal style='line-height:150%'>a report to the Governor and the
+Legislature, pursuant to section 2 of P.L.1991, c.164 (C.52:14-19.1), by March
+1, 2023.  The report shall include information on the compliance with P.L.    ,
+c.&nbsp;&nbsp;&nbsp;(C.&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;)
+(pending before the Legislature as this bill), and the identification of all
+retailers that are participating in the program.</p>
+
+<p class=MsoNormal style='line-height:150%'>&nbsp;</p>
+
+<p class=MsoNormal style='line-height:150%'>     13.  The Department of Law and
+Public Safety, in consultation with the Department of the Treasury, shall adopt
+rules and regulations, pursuant to the &quot;Administrative Procedure
+Act,&quot; P.L.1968, c.410 (C.52:14B-1 et seq.), necessary to implement the
+provisions of P.L.    , c.    (C.        ) (pending before the Legislature as
+this bill).</p>
+
+<p class=MsoNormal style='line-height:150%'>&nbsp;</p>
+
+<p class=MsoNormal style='line-height:150%'>     14.  This act shall take
+effect on the 60th day after the date of enactment, but the Director of the
+State Office of Emergency Management may take such anticipatory administrative
+action in advance thereof as shall be necessary for the implementation of this
+act.</p>
+
+<p class=MsoNormal style='line-height:150%'>&nbsp;</p>
+
+<p class=MsoNormal style='line-height:150%'>&nbsp;</p>
+
+<p class=MsoNormal align=center style='text-align:center;line-height:150%'>STATEMENT</p>
+
+<p class=MsoNormal style='line-height:150%'>&nbsp;</p>
+
+<p class=MsoNormal style='line-height:150%'>     This bill provides for a
+number of measures designed to assure the operation of certain motor fuel
+storage, distribution and dispensing facilities during disasters and
+emergencies.</p>
+
+<p class=MsoNormal style='line-height:150%'>     Specifically, the bill
+requires that no later than December 31, 2022, each motor fuel terminal
+facility and wholesaler that sells motor fuel in this State shall be capable,
+in the event of a disaster, of operating its motor fuel distribution loading
+racks using an alternate generated power source for a minimum of 72 hours.  The
+bill further requires that each newly constructed or substantially renovated
+gasoline station for which a certificate of occupancy is issued on or after
+September 1, 2022, and all gasoline stations having eight or more fueling
+positions that are within five miles of an interstate highway or a State or
+federally-designated evacuation route by no later than December 31, 2022, are
+to be pre-wired with an appropriate transfer switch, and be capable of
+operating all fuel pumps, dispensing equipment, life-safety systems, and
+payment acceptance equipment using an alternate generated power source.</p>
+
+<p class=MsoNormal style='line-height:150%'>     The bill establishes the
+&quot;New Jersey Disaster Motor Fuel Supplier Program&quot; (program) within
+the Department of Law and Public Safety.  The program is to allow any motor
+fuel retail dealer doing business in this State to participate in a network of
+emergency responders to provide motor fuel supplies and services at their
+gasoline stations to government, medical, critical infrastructure, and other
+emergency responders, as well as the general public, during a declared state of
+emergency.  Participation in the program would require a pre-certification of
+preparedness of the retail dealer by the State Office of Emergency Management
+(OEM) to provide emergency motor fuel supplies and services.  The Director of
+the State OEM is to establish requirements for pre-certification by no later
+than September 1, 2022.  A retail dealer is not to be pre-certified unless that
+retail dealer has the on-site capability to provide motor fuel dispensing
+services to emergency responders, demonstrates the ability to have the service
+available within 24 hours after a declared state of emergency, and agrees to
+make the service available as needed.</p>
+
+<p class=MsoNormal style='line-height:150%'>     The bill provides that, during
+a declared state of emergency, emergency response personnel who can produce appropriate
+identification, as determined by State or county emergency management
+officials, are to be given priority for motor fuel purchases at gasoline
+stations operated by retail dealers that are certified under the program. 
+Certified gasoline stations may be directed by county or state emergency
+management officials to remain open for a period during a declared curfew to
+provide service for emergency personnel.  Under that direction, certified
+gasoline stations are not to be deemed in violation of the curfew and are not
+to be penalized for such operation, nor shall the emergency personnel be in
+violation of such curfew.  Retail dealers that are pre-certified may request
+the Director of the State OEM for priority re-supply fueling in order to
+continue service to emergency responders.</p>
+
+<p class=MsoNormal style='line-height:150%'>     The bill provides to a retail
+dealer participating in the program a tax credit in an amount equal to 25
+percent of the cost of the purchase and installation during the taxable year of
+the transfer switch and alternate generated power source required to meet the
+certification requirements established by the State OEM.  The total tax credit
+to be given to a retail dealer is not to exceed $15,000.</p>
+
+</div>
+
+</body>
+
+</html>

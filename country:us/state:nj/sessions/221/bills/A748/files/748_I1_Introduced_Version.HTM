@@ -1,0 +1,838 @@
+<html>
+
+<head>
+<meta http-equiv=Content-Type content="text/html; charset=windows-1252">
+<meta name=Generator content="Microsoft Word 15 (filtered)">
+<title>A748</title>
+
+<style>
+<!--
+ /* Font Definitions */
+ @font-face
+	{font-family:"Cambria Math";
+	panose-1:2 4 5 3 5 4 6 3 2 4;}
+@font-face
+	{font-family:"Albertus Extra Bold";
+	panose-1:2 14 8 2 4 3 4 2 2 4;}
+@font-face
+	{font-family:Marlett;
+	panose-1:0 0 0 0 0 0 0 0 0 0;}
+@font-face
+	{font-family:Tahoma;
+	panose-1:2 11 6 4 3 5 4 4 2 4;}
+@font-face
+	{font-family:Times;
+	panose-1:2 2 6 3 6 4 5 2 3 4;}
+@font-face
+	{font-family:Albertus;
+	panose-1:0 0 0 0 0 0 0 0 0 0;}
+@font-face
+	{font-family:"Segoe UI";
+	panose-1:2 11 5 2 4 2 4 2 2 3;}
+ /* Style Definitions */
+ p.MsoNormal, li.MsoNormal, div.MsoNormal
+	{margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	line-height:120%;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	letter-spacing:.2pt;}
+p.MsoHeader, li.MsoHeader, div.MsoHeader
+	{margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;}
+p.MsoFooter, li.MsoFooter, div.MsoFooter
+	{margin:0in;
+	margin-bottom:.0001pt;
+	font-size:9.0pt;
+	font-family:"Times New Roman",serif;
+	font-weight:bold;}
+p.MsoDocumentMap, li.MsoDocumentMap, div.MsoDocumentMap
+	{margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	background:navy;
+	font-size:12.0pt;
+	font-family:"Tahoma",sans-serif;}
+p.MsoAcetate, li.MsoAcetate, div.MsoAcetate
+	{mso-style-link:"Balloon Text Char";
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	font-size:9.0pt;
+	font-family:"Segoe UI",sans-serif;
+	letter-spacing:.2pt;}
+p.FronterPage, li.FronterPage, div.FronterPage
+	{mso-style-name:FronterPage;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	font-size:10.0pt;
+	font-family:"Times New Roman",serif;}
+span.Para10pt
+	{mso-style-name:Para10pt;
+	font-family:"Times New Roman",serif;}
+p.PrefileFronterTitle, li.PrefileFronterTitle, div.PrefileFronterTitle
+	{mso-style-name:PrefileFronterTitle;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:center;
+	font-size:17.0pt;
+	font-family:"Times New Roman",serif;
+	letter-spacing:.2pt;}
+p.StylePrefileFronterTitleLeft, li.StylePrefileFronterTitleLeft, div.StylePrefileFronterTitleLeft
+	{mso-style-name:"Style PrefileFronterTitle + Left";
+	margin-top:0in;
+	margin-right:-.2in;
+	margin-bottom:0in;
+	margin-left:0in;
+	margin-bottom:.0001pt;
+	font-size:17.0pt;
+	font-family:"Times New Roman",serif;
+	letter-spacing:.2pt;}
+span.BillHead
+	{mso-style-name:BillHead;
+	font-family:"Times New Roman",serif;
+	font-variant:small-caps;
+	font-weight:bold;}
+span.BillHeading2
+	{mso-style-name:BillHeading2;
+	font-family:"Times New Roman",serif;
+	font-variant:small-caps;
+	font-weight:bold;}
+span.BillLanguage
+	{mso-style-name:BillLanguage;
+	font-family:"Times New Roman",serif;
+	font-style:italic;}
+p.HangingAnAct, li.HangingAnAct, div.HangingAnAct
+	{mso-style-name:HangingAnAct;
+	mso-style-link:"HangingAnAct Char";
+	margin-top:0in;
+	margin-right:0in;
+	margin-bottom:0in;
+	margin-left:.2in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	text-indent:-.2in;
+	line-height:120%;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	letter-spacing:.2pt;}
+span.HangingAnActChar
+	{mso-style-name:"HangingAnAct Char";
+	mso-style-link:HangingAnAct;
+	letter-spacing:.2pt;}
+span.11ptChar
+	{mso-style-name:11ptChar;
+	font-family:"Times New Roman",serif;}
+span.BillHeadUnBold
+	{mso-style-name:BillHeadUnBold;
+	font-family:"Times New Roman",serif;
+	font-variant:small-caps;}
+p.bpuBill, li.bpuBill, div.bpuBill
+	{mso-style-name:bpuBill;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:center;
+	line-height:120%;
+	font-size:26.0pt;
+	font-family:"Times New Roman",serif;
+	font-weight:bold;}
+p.bpuHeadSpon, li.bpuHeadSpon, div.bpuHeadSpon
+	{mso-style-name:bpuHeadSpon;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:center;
+	line-height:120%;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;}
+span.bpuHeadSponChar
+	{mso-style-name:bpuHeadSponChar;
+	font-family:"Times New Roman",serif;
+	font-weight:bold;}
+p.bpuIntro, li.bpuIntro, div.bpuIntro
+	{mso-style-name:bpuIntro;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:center;
+	line-height:120%;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;}
+p.bpuLegislature, li.bpuLegislature, div.bpuLegislature
+	{mso-style-name:bpuLegislature;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:center;
+	line-height:120%;
+	font-size:24.0pt;
+	font-family:"Times New Roman",serif;
+	font-weight:bold;}
+p.bpuNormText, li.bpuNormText, div.bpuNormText
+	{mso-style-name:bpuNormText;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	line-height:120%;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;}
+p.bpuReprint, li.bpuReprint, div.bpuReprint
+	{mso-style-name:bpuReprint;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:center;
+	line-height:120%;
+	font-size:22.0pt;
+	font-family:"Times New Roman",serif;
+	letter-spacing:.2pt;}
+p.bpuSponsor, li.bpuSponsor, div.bpuSponsor
+	{mso-style-name:bpuSponsor;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	line-height:120%;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	font-weight:bold;}
+p.bpuState, li.bpuState, div.bpuState
+	{mso-style-name:bpuState;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:center;
+	line-height:120%;
+	font-size:32.0pt;
+	font-family:"Arial",sans-serif;
+	font-weight:bold;}
+span.charMarlett
+	{mso-style-name:charMarlett;
+	font-family:Marlett;}
+p.ElevenPt, li.ElevenPt, div.ElevenPt
+	{mso-style-name:ElevenPt;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	font-size:11.0pt;
+	font-family:"Times New Roman",serif;}
+p.FronterPage12pt, li.FronterPage12pt, div.FronterPage12pt
+	{mso-style-name:FronterPage12pt;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;}
+p.FronterPageBillHeading, li.FronterPageBillHeading, div.FronterPageBillHeading
+	{mso-style-name:FronterPageBillHeading;
+	margin-top:0in;
+	margin-right:0in;
+	margin-bottom:0in;
+	margin-left:.2in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	text-indent:-.2in;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	font-variant:small-caps;}
+p.FronterPageNOCAPS, li.FronterPageNOCAPS, div.FronterPageNOCAPS
+	{mso-style-name:FronterPageNOCAPS;
+	margin-top:0in;
+	margin-right:0in;
+	margin-bottom:0in;
+	margin-left:.2in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	text-indent:-.2in;
+	font-size:12.0pt;
+	font-family:"Times",serif;}
+p.FronterPageTBox2, li.FronterPageTBox2, div.FronterPageTBox2
+	{mso-style-name:FronterPageTBox2;
+	margin:0in;
+	margin-bottom:.0001pt;
+	font-size:10.0pt;
+	font-family:"Times New Roman",serif;}
+p.FronterPageTextBox, li.FronterPageTextBox, div.FronterPageTextBox
+	{mso-style-name:FronterPageTextBox;
+	margin:0in;
+	margin-bottom:.0001pt;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	font-weight:bold;}
+p.FronterSameAs, li.FronterSameAs, div.FronterSameAs
+	{mso-style-name:FronterSameAs;
+	margin:0in;
+	margin-bottom:.0001pt;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;}
+p.Pg2Footer, li.Pg2Footer, div.Pg2Footer
+	{mso-style-name:Pg2Footer;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	font-size:8.0pt;
+	font-family:"Times New Roman",serif;
+	font-weight:bold;}
+span.Style10pt
+	{mso-style-name:"Style 10 pt";
+	font-family:"Times New Roman",serif;}
+p.StyleFronterPage11pt, li.StyleFronterPage11pt, div.StyleFronterPage11pt
+	{mso-style-name:"Style FronterPage + 11 pt";
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;}
+p.StyleFronterPageLoweredby3pt, li.StyleFronterPageLoweredby3pt, div.StyleFronterPageLoweredby3pt
+	{mso-style-name:"Style FronterPage + Lowered by  3 pt";
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	font-size:10.0pt;
+	font-family:"Times New Roman",serif;
+	position:relative;
+	top:3.0pt;}
+p.StyleFronterSameAsPatternSolid100White, li.StyleFronterSameAsPatternSolid100White, div.StyleFronterSameAsPatternSolid100White
+	{mso-style-name:"Style FronterSameAs + Pattern\: Solid \(100%\) \(White\)";
+	margin:0in;
+	margin-bottom:.0001pt;
+	background:white;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;}
+p.Style1, li.Style1, div.Style1
+	{mso-style-name:Style1;
+	margin-top:0in;
+	margin-right:0in;
+	margin-bottom:0in;
+	margin-left:.5in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	font-size:10.0pt;
+	font-family:"Times New Roman",serif;}
+span.Whereas
+	{mso-style-name:Whereas;
+	font-family:"Times New Roman",serif;
+	font-variant:small-caps;
+	font-weight:bold;}
+p.bpuWpGraphic, li.bpuWpGraphic, div.bpuWpGraphic
+	{mso-style-name:bpuWpGraphic;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:center;
+	line-height:120%;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	letter-spacing:.2pt;}
+span.LeftBrackt
+	{mso-style-name:LeftBrackt;
+	font-family:"Albertus Extra Bold",sans-serif;
+	font-weight:bold;}
+span.RightBrackt
+	{mso-style-name:RightBrackt;
+	font-family:"Albertus Extra Bold",sans-serif;
+	font-weight:bold;}
+span.Superscript
+	{mso-style-name:Superscript;
+	font-family:"Albertus",sans-serif;
+	font-weight:bold;
+	vertical-align:super;}
+p.sponUdate, li.sponUdate, div.sponUdate
+	{mso-style-name:sponUdate;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:center;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	font-weight:bold;}
+span.BoldItal
+	{mso-style-name:BoldItal;
+	font-weight:bold;
+	font-style:italic;}
+p.amendfooter, li.amendfooter, div.amendfooter
+	{mso-style-name:amendfooter;
+	margin:0in;
+	margin-bottom:.0001pt;
+	font-size:9.0pt;
+	font-family:"Times New Roman",serif;
+	font-weight:bold;}
+p.HangingSup, li.HangingSup, div.HangingSup
+	{mso-style-name:HangingSup;
+	margin-top:0in;
+	margin-right:0in;
+	margin-bottom:0in;
+	margin-left:.2in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	text-indent:-.2in;
+	line-height:120%;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	letter-spacing:.2pt;}
+p.HangingTableBottom, li.HangingTableBottom, div.HangingTableBottom
+	{mso-style-name:HangingTableBottom;
+	margin-top:0in;
+	margin-right:1.0in;
+	margin-bottom:0in;
+	margin-left:.8in;
+	margin-bottom:.0001pt;
+	text-indent:-.8in;
+	line-height:120%;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	letter-spacing:.2pt;}
+p.HangingTableTop, li.HangingTableTop, div.HangingTableTop
+	{mso-style-name:HangingTableTop;
+	margin-top:0in;
+	margin-right:.5in;
+	margin-bottom:0in;
+	margin-left:.8in;
+	margin-bottom:.0001pt;
+	text-indent:-.8in;
+	line-height:120%;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	letter-spacing:.2pt;}
+span.BalloonTextChar
+	{mso-style-name:"Balloon Text Char";
+	mso-style-link:"Balloon Text";
+	font-family:"Segoe UI",sans-serif;
+	letter-spacing:.2pt;}
+.MsoChpDefault
+	{font-size:10.0pt;}
+ /* Page Definitions */
+ @page WordSection1
+	{size:8.5in 14.0in;
+	margin:1.5in 1.0in 1.0in 1.0in;}
+div.WordSection1
+	{page:WordSection1;}
+@page WordSection2
+	{size:8.5in 14.0in;
+	margin:1.5in 113.75pt 1.0in 113.75pt;}
+div.WordSection2
+	{page:WordSection2;}
+@page WordSection3
+	{size:8.5in 14.0in;
+	margin:1.0in 1.75in 1.2in 2.0in;}
+div.WordSection3
+	{page:WordSection3;}
+-->
+</style>
+
+</head>
+
+<body lang=EN-US>
+
+<div class=WordSection1>
+
+<p class=bpuBill><a name=bpuFrontPg></a>ASSEMBLY, No. 748 </p>
+
+<p class=bpuWpGraphic></p>
+
+<p class=bpuState>STATE OF NEW JERSEY</p>
+
+<p class=bpuLegislature>221st LEGISLATURE</p>
+
+<p class=bpuWpGraphic>  </p>
+
+<p class=bpuIntro>PRE-FILED FOR INTRODUCTION IN THE 2024 SESSION</p>
+
+<p class=bpuIntro>&nbsp;</p>
+
+</div>
+
+<span style='font-size:12.0pt;line-height:120%;font-family:"Times New Roman",serif'><br
+clear=all style='page-break-before:auto'>
+</span>
+
+<div class=WordSection2>
+
+<p class=bpuIntro>&nbsp;</p>
+
+<p class=bpuSponsor>Sponsored by:</p>
+
+<p class=bpuSponsor>Assemblyman  GREGORY P. MCGUCKIN</p>
+
+<p class=bpuSponsor>District 10 (Monmouth and Ocean)</p>
+
+<p class=bpuSponsor>Assemblyman  PAUL KANITRA</p>
+
+<p class=bpuSponsor>District 10 (Monmouth and Ocean)</p>
+
+<p class=bpuSponsor>&nbsp;</p>
+
+<p class=bpuSponsor>&nbsp;</p>
+
+<p class=bpuSponsor>&nbsp;</p>
+
+<p class=bpuSponsor>&nbsp;</p>
+
+<p class=bpuSponsor>SYNOPSIS</p>
+
+<p class=bpuNormText>     Requires police notification when driver license is
+suspended. </p>
+
+<p class=bpuNormText>&nbsp;</p>
+
+<p class=bpuSponsor>CURRENT VERSION OF TEXT </p>
+
+<p class=bpuNormText>     Introduced Pending Technical Review by Legislative
+Counsel.</p>
+
+<p class=bpuNormText>   </p>
+
+</div>
+
+<span style='font-size:10.0pt;font-family:"Times New Roman",serif'><br
+clear=all style='page-break-before:always'>
+</span>
+
+<div class=WordSection3>
+
+<p class=HangingAnAct style='line-height:150%'><span class=BillHead>An Act</span>
+concerning driver's license suspensions or revocations and amending
+R.S.39:5-30.  </p>
+
+<p class=MsoNormal style='line-height:150%'>&nbsp;</p>
+
+<p class=MsoNormal style='line-height:150%'>     <b><span style='font-variant:
+small-caps'>Be It Enacted</span></b> <i>by the Senate and General Assembly of
+the State of New Jersey:</i></p>
+
+<p class=MsoNormal style='line-height:150%'>&nbsp;</p>
+
+<p class=MsoNormal style='line-height:150%'>     1.    R.S.39:5-30 is amended
+to read as follows:  </p>
+
+<p class=MsoNormal style='line-height:150%'>     39:5-30. a. Every registration
+certificate, every license certificate, every privilege to drive motor
+vehicles, including commercial motor vehicles as defined in P.L.1990, c.103
+(C.39:3-10.9 et al.), every endorsement, class of license, and commercial
+driver 's license, may be suspended or revoked, and any person may be
+prohibited from obtaining a driver's license or a registration certificate, or
+disqualified from obtaining any class of or endorsement on a commercial
+driver's license, and the reciprocity privilege of any nonresident may be
+suspended or revoked by the <b><span style='font-family:"Albertus Extra Bold",sans-serif'>[</span></b>director<b><span
+style='font-family:"Albertus Extra Bold",sans-serif'>]</span></b> <u>chief
+administrator</u> for a violation of any of the provisions of this Title or on
+any other reasonable grounds, after due notice in writing of <b><span
+style='font-family:"Albertus Extra Bold",sans-serif'>[</span></b>such<b><span
+style='font-family:"Albertus Extra Bold",sans-serif'>]</span></b> <u>the</u>
+proposed suspension, revocation, disqualification or prohibition and the ground
+thereof.</p>
+
+<p class=MsoNormal style='line-height:150%'>     <b><span style='font-family:
+"Albertus Extra Bold",sans-serif'>[</span></b>He<b><span style='font-family:
+"Albertus Extra Bold",sans-serif'>]</span></b> <u>The chief administrator</u>
+may also summon witnesses to appear before him at his office or at any other
+place he designates, to give testimony in a hearing which he holds looking
+toward a revocation of a license or registration certificate issued by or under
+his authority.  The summons shall be served at least five days before the
+return date, either by registered mail or personal service. A person who fails
+to obey the summons shall be subject to a penalty not exceeding <b><span
+style='font-family:"Albertus Extra Bold",sans-serif'>[</span></b>$100.00<b><span
+style='font-family:"Albertus Extra Bold",sans-serif'>]</span></b> <u>$100</u>,
+to be recovered with costs in an action at law, prosecuted by the Attorney
+General, and in addition the vehicle registration or driver's license, or both,
+as the case may be, shall forthwith be revoked.  The fee for witnesses required
+to attend before the <b><span style='font-family:"Albertus Extra Bold",sans-serif'>[</span></b>director<b><span
+style='font-family:"Albertus Extra Bold",sans-serif'>]</span></b> <u>chief
+administrator</u> shall be <b><span style='font-family:"Albertus Extra Bold",sans-serif'>[</span></b>$1.00<b><span
+style='font-family:"Albertus Extra Bold",sans-serif'>]</span></b> <u>$1</u> for
+each day's attendance and $0.03 for every mile of travel by the nearest
+generally traveled route in going to and from the place where the attendance of
+the witness is required.  These fees shall be paid when the witness is excused
+from further attendance, and the disbursements made from payment of the fees
+shall be audited and paid in the manner provided for expenses of the <b><span
+style='font-family:"Albertus Extra Bold",sans-serif'>[</span></b>department<b><span
+style='font-family:"Albertus Extra Bold",sans-serif'>]</span></b> <u>commission</u>.
+The actual conduct of <b><span style='font-family:"Albertus Extra Bold",sans-serif'>[</span></b>said<b><span
+style='font-family:"Albertus Extra Bold",sans-serif'>]</span></b> <u>the</u>
+hearing may be delegated by the <b><span style='font-family:"Albertus Extra Bold",sans-serif'>[</span></b>director<b><span
+style='font-family:"Albertus Extra Bold",sans-serif'>]</span></b> <u>chief
+administrator</u> to <b><span style='font-family:"Albertus Extra Bold",sans-serif'>[</span></b>such
+departmental<b><span style='font-family:"Albertus Extra Bold",sans-serif'>]</span></b>
+<u>commission</u> employees as he may designate, in which case the <b><span
+style='font-family:"Albertus Extra Bold",sans-serif'>[</span></b>said<b><span
+style='font-family:"Albertus Extra Bold",sans-serif'>]</span></b> employees
+shall recommend to the <b><span style='font-family:"Albertus Extra Bold",sans-serif'>[</span></b>director<b><span
+style='font-family:"Albertus Extra Bold",sans-serif'>]</span></b> <u>chief
+administrator</u> in writing whether the <b><span style='font-family:"Albertus Extra Bold",sans-serif'>[</span></b>said<b><span
+style='font-family:"Albertus Extra Bold",sans-serif'>]</span></b> licenses or
+certificates shall or shall not be suspended or revoked.</p>
+
+<p class=MsoNormal style='line-height:150%'>     b.    Whenever a matter is
+presented to the <b><span style='font-family:"Albertus Extra Bold",sans-serif'>[</span></b>director<b><span
+style='font-family:"Albertus Extra Bold",sans-serif'>]</span></b> <u>chief
+administrator</u> involving an alleged violation of</p>
+
+<p class=MsoNormal style='line-height:150%'>     (1)   R.S.39:4-98, where an
+excess of 20 miles per hour over the authorized speed limit is alleged, and
+which has resulted in the death of another;</p>
+
+<p class=MsoNormal style='line-height:150%'>     (2)   R.S.39:4-50, and which
+has resulted in the death of another; </p>
+
+<p class=MsoNormal style='line-height:150%'>     (3)   R.S.39:4-96, and which
+has resulted in the death of another; or</p>
+
+<p class=MsoNormal style='line-height:150%'>     (4)   R.S.39:4-129, wherein
+the death of another has occurred, and the <b><span style='font-family:"Albertus Extra Bold",sans-serif'>[</span></b>director<b><span
+style='font-family:"Albertus Extra Bold",sans-serif'>]</span></b> <u>chief
+administrator</u> has not determined to immediately issue a preliminary
+suspension pursuant to subsection e. of this section, the <b><span
+style='font-family:"Albertus Extra Bold",sans-serif'>[</span></b>director<b><span
+style='font-family:"Albertus Extra Bold",sans-serif'>]</span></b> <u>chief
+administrator</u> shall issue a notice of proposed final suspension or
+revocation of any license certificate or any nonresident reciprocity privilege
+to operate any motor vehicle or motorized bicycle held by the individual
+charged or temporary order prohibiting the individual from obtaining any
+license to operate any motor vehicle or motorized bicycle in this State.</p>
+
+<p class=MsoNormal style='line-height:150%'>     In the notice, the <b><span
+style='font-family:"Albertus Extra Bold",sans-serif'>[</span></b>director<b><span
+style='font-family:"Albertus Extra Bold",sans-serif'>]</span></b> <u>chief
+administrator</u> shall provide the individual charged with an opportunity for
+a plenary hearing to contest the proposed final suspension, revocation or other
+final agency action.  Unless the <b><span style='font-family:"Albertus Extra Bold",sans-serif'>[</span></b>division<b><span
+style='font-family:"Albertus Extra Bold",sans-serif'>]</span></b> <u>commission</u>
+receives, no later than the 10th day from the date the notice was mailed, a
+written request for hearing, the proposed final agency action shall take effect
+on the date specified in the notice.</p>
+
+<p class=MsoNormal style='line-height:150%'>     Upon receipt of a timely
+request for a plenary hearing, a preliminary hearing shall be held by an
+administrative law judge within 15 days of the receipt of the request.  The
+preliminary hearing shall be for the purpose of determining whether, pending a
+plenary hearing on the proposed final agency action, a preliminary suspension
+shall be immediately issued by the judge. Adjournment of <b><span
+style='font-family:"Albertus Extra Bold",sans-serif'>[</span></b>such<b><span
+style='font-family:"Albertus Extra Bold",sans-serif'>]</span></b> <u>the</u>
+hearing upon motion by the individual charged shall be given only for good
+cause shown.</p>
+
+<p class=MsoNormal style='line-height:150%'>     At the preliminary hearing,
+the parties shall proceed on the papers submitted to the judge, including the
+summons, the police reports and the charged individual's prior driving record
+submitted by the <b><span style='font-family:"Albertus Extra Bold",sans-serif'>[</span></b>division<b><span
+style='font-family:"Albertus Extra Bold",sans-serif'>]</span></b> <u>commission</u>,
+and any brief affidavits permitted by the judge from persons who shall be
+witnesses at the plenary hearing, and the parties may present oral argument. 
+Based on the papers, on any oral argument, on the individual's prior driving
+record, and on the circumstances of the alleged violation presented in the
+papers, the judge shall determine whether the individual was properly charged
+with a violation of the law and a death occurred; and, if so, whether in the
+interest of public safety, a preliminary suspension shall be immediately
+ordered pending the plenary hearing on the proposed suspension or revocation. 
+The administrative law judge shall transmit his findings to the <b><span
+style='font-family:"Albertus Extra Bold",sans-serif'>[</span></b>director<b><span
+style='font-family:"Albertus Extra Bold",sans-serif'>]</span></b> <u>chief
+administrator</u>.</p>
+
+<p class=MsoNormal style='line-height:150%'>     A plenary hearing shall be
+held no later than the 45th day following the preliminary hearing.  Adjournment
+of the hearing shall be given only for good cause shown.  If the hearing is
+otherwise postponed or delayed solely at the instance of the individual
+charged, the administrative law judge shall immediately issue a preliminary
+suspension of any license certificate or any nonresident reciprocity privilege
+held by the individual charged, or if any <b><span style='font-family:"Albertus Extra Bold",sans-serif'>[</span></b>such<b><span
+style='font-family:"Albertus Extra Bold",sans-serif'>]</span></b> preliminary
+suspension or order is in effect, <b><span style='font-family:"Albertus Extra Bold",sans-serif'>[</span></b>he<b><span
+style='font-family:"Albertus Extra Bold",sans-serif'>]</span></b> <u>the
+administrative law judge</u> shall continue <b><span style='font-family:"Albertus Extra Bold",sans-serif'>[</span></b>such<b><span
+style='font-family:"Albertus Extra Bold",sans-serif'>]</span></b> <u>the</u>
+suspension or order.  <b><span style='font-family:"Albertus Extra Bold",sans-serif'>[</span></b>Such<b><span
+style='font-family:"Albertus Extra Bold",sans-serif'>]</span></b> <u>The</u>
+preliminary suspension or temporary order shall remain in effect pending a
+final agency decision on the matter.  If the hearing is otherwise postponed or
+delayed at the instance of anyone other than the individual charged, the judge
+shall immediately issue an order restoring the individual's license certificate
+or any nonresident reciprocity privilege pending final agency decision in the
+matter. The period of any preliminary suspension imposed under this section
+shall be deducted from any suspension imposed by the final agency decision in
+the matter.</p>
+
+<p class=MsoNormal style='line-height:150%'>     c.     Whenever any other
+matter is presented to the <b><span style='font-family:"Albertus Extra Bold",sans-serif'>[</span></b>director<b><span
+style='font-family:"Albertus Extra Bold",sans-serif'>]</span></b> <u>chief
+administrator</u> involving an alleged violation of this <b><span
+style='font-family:"Albertus Extra Bold",sans-serif'>[</span></b>title<b><span
+style='font-family:"Albertus Extra Bold",sans-serif'>]</span></b> <u>Title</u>,
+wherein the death of another occurred and for which he<i> </i>determines
+immediate action is warranted, he may proceed in the manner prescribed in
+subsection b. above.</p>
+
+<p class=MsoNormal style='line-height:150%'>     d.    Whenever a fatal
+accident occurs in this State, an investigation of the incident, whether
+performed by the State Police or by local police, shall be completed and forwarded
+to the <b><span style='font-family:"Albertus Extra Bold",sans-serif'>[</span></b>director<b><span
+style='font-family:"Albertus Extra Bold",sans-serif'>]</span></b> <u>chief
+administrator</u> within 72 hours of the time of the accident.</p>
+
+<p class=MsoNormal style='line-height:150%'>     e.     Whenever a matter is
+presented to the <b><span style='font-family:"Albertus Extra Bold",sans-serif'>[</span></b>director<b><span
+style='font-family:"Albertus Extra Bold",sans-serif'>]</span></b> <u>chief
+administrator</u> involving an alleged violation of</p>
+
+<p class=MsoNormal style='line-height:150%'>     (1)   R.S.39:4-98, where an
+excess of 20 miles per hour over the authorized speed limit is alleged, and
+which has resulted in the death or serious bodily injury of another;</p>
+
+<p class=MsoNormal style='line-height:150%'>     (2)   R.S.39:4-50, which has
+resulted in the death or serious bodily injury of another;</p>
+
+<p class=MsoNormal style='line-height:150%'>     (3)   R.S.39:4-96 or
+R.S.39:4-97, which has resulted in the death or serious bodily injury of
+another; or</p>
+
+<p class=MsoNormal style='line-height:150%'>     (4)   R.S.39:4-129, wherein
+the death or serious bodily injury of another has occurred, the <b><span
+style='font-family:"Albertus Extra Bold",sans-serif'>[</span></b>director<b><span
+style='font-family:"Albertus Extra Bold",sans-serif'>]</span></b> <u>chief
+administrator</u> for good cause may, without hearing, immediately issue a
+preliminary suspension of any license certificate or any nonresident
+reciprocity privilege to operate any motor vehicle or motorized bicycle held by
+an individual charged or temporary order prohibiting the individual from
+obtaining any license to operate any motor vehicle or motorized bicycle in this
+State.  For purposes of this subsection, &quot;serious bodily injury&quot;
+means bodily injury which creates a substantial risk of death or which causes
+serious, permanent disfigurement, or protracted loss or impairment of the
+function of any bodily member or organ.  Along with the notice of preliminary
+suspension, the <b><span style='font-family:"Albertus Extra Bold",sans-serif'>[</span></b>director<b><span
+style='font-family:"Albertus Extra Bold",sans-serif'>]</span></b> <u>chief
+administrator</u> shall issue a notice of proposed final suspension, revocation
+or other final agency action, and shall afford the individual the right to a
+preliminary hearing to contest the preliminary suspension and a plenary hearing
+to contest the proposed final agency action.</p>
+
+<p class=MsoNormal style='line-height:150%'>     The preliminary suspension
+shall remain in effect pending a final agency decision on the proposed final
+agency action, unless a request for a preliminary hearing is received by the <b><span
+style='font-family:"Albertus Extra Bold",sans-serif'>[</span></b>division<b><span
+style='font-family:"Albertus Extra Bold",sans-serif'>]</span></b> <u>commission</u>
+no later than the 10th day from the date on which the notice was mailed.  The
+proposed final agency action shall take effect on the date specified in the
+notice unless a request for a plenary hearing is received by the <b><span
+style='font-family:"Albertus Extra Bold",sans-serif'>[</span></b>division<b><span
+style='font-family:"Albertus Extra Bold",sans-serif'>]</span></b> <u>commission</u>
+no later than the 10th day from the date on which the notice was mailed.  </p>
+
+<p class=MsoNormal style='line-height:150%'>     Upon timely request by the
+individual, a preliminary hearing shall be held by an administrative law judge,
+no later than the 15th day from the date on which the <b><span
+style='font-family:"Albertus Extra Bold",sans-serif'>[</span></b>division<b><span
+style='font-family:"Albertus Extra Bold",sans-serif'>]</span></b> <u>commission</u>
+receives the request.  The preliminary hearing shall be for the purpose of
+determining whether, pending a final agency decision on the matter, the
+preliminary suspension issued by the <b><span style='font-family:"Albertus Extra Bold",sans-serif'>[</span></b>director<b><span
+style='font-family:"Albertus Extra Bold",sans-serif'>]</span></b> <u>chief
+administrator</u> shall remain in effect.  Adjournment of the hearing shall be
+given only for good cause shown. If the preliminary hearing is otherwise
+postponed or delayed solely at the instance of someone other than the
+individual charged, the judge shall immediately order that the individual's
+license certificate or any nonresident reciprocity privilege be restored
+pending the rescheduled preliminary hearing.</p>
+
+<p class=MsoNormal style='line-height:150%'>     At the preliminary hearing,
+the parties shall proceed on the papers submitted to the judge, including the summons,
+the police reports and the charged individual's prior driving record submitted
+by the <b><span style='font-family:"Albertus Extra Bold",sans-serif'>[</span></b>division<b><span
+style='font-family:"Albertus Extra Bold",sans-serif'>]</span></b> <u>commission</u>,
+and any brief affidavits permitted by the judge from persons who shall be
+witnesses at the final hearing, and the parties may present oral arguments. 
+Based on the papers, on any oral argument, on the individual's prior driving
+record, and on the circumstances of the alleged violation presented in the
+papers, the judge shall immediately determine whether the individual was
+properly charged with a violation of the law and a death occurred; and, if so,
+whether in the interest of public safety, the preliminary suspension shall be
+continued pending the final agency decision on the matter.  The administrative
+law judge shall transmit his findings to the <b><span style='font-family:"Albertus Extra Bold",sans-serif'>[</span></b>director<b><span
+style='font-family:"Albertus Extra Bold",sans-serif'>]</span></b> <u>chief
+administrator</u>.</p>
+
+<p class=MsoNormal style='line-height:150%'>     Any plenary hearing to contest
+the proposed final agency action shall conform to the requirements for a
+plenary hearing contained in subsection b. of this section.</p>
+
+<p class=MsoNormal style='line-height:150%'>     f.     In addition to any
+other final agency action, the <b><span style='font-family:"Albertus Extra Bold",sans-serif'>[</span></b>director<b><span
+style='font-family:"Albertus Extra Bold",sans-serif'>]</span></b> <u>chief
+administrator</u> shall require any person whose privileges to operate a motor
+vehicle or motorized bicycle are suspended or who has been prohibited from
+obtaining a license, pursuant to this section, to be reexamined to determine
+the person's ability to operate a motor vehicle or motorized bicycle, prior to
+regaining or obtaining any driving privileges in this State.</p>
+
+<p class=MsoNormal style='line-height:150%'>     <b><span style='font-family:
+"Albertus Extra Bold",sans-serif'>[</span></b>Any determination resulting from
+any preliminary or plenary hearing held pursuant to subsection b., c., or e. of
+this section shall not be admissible at any criminal or quasi-criminal
+proceedings on the alleged violation or violations.<b><span style='font-family:
+"Albertus Extra Bold",sans-serif'>]</span></b></p>
+
+<p class=MsoNormal style='line-height:150%'>     g.    In addition to any other
+requirements imposed by statute or regulation, as a condition for the
+restoration of a revoked or suspended license issued under the provisions of
+the &quot;New Jersey Commercial Driver License Act,&quot; P.L.1990, c.103 <b><span
+style='font-family:"Albertus Extra Bold",sans-serif'>[</span></b>(C.39:3-10.9
+et seq.)<b><span style='font-family:"Albertus Extra Bold",sans-serif'>]</span></b>
+<u>(C.39:3-10.9 et al.)</u>, the person whose commercial driving privileges are
+revoked or suspended shall successfully complete a commercial driver
+improvement program.  The <b><span style='font-family:"Albertus Extra Bold",sans-serif'>[</span></b>director<b><span
+style='font-family:"Albertus Extra Bold",sans-serif'>]</span></b> <u>chief
+administrator</u>, in accordance with the provisions of the
+&quot;Administrative Procedure Act,&quot; P.L.1968, c.410 (C.52:14B-1 et seq.),
+shall promulgate rules and regulations prescribing the scope and content of the
+program, the qualifications of third parties that may offer a commercial driver
+improvement program, a fee schedule for persons attending a commercial driver
+improvement program<u>,</u> and <b><span style='font-family:"Albertus Extra Bold",sans-serif'>[</span></b>such<b><span
+style='font-family:"Albertus Extra Bold",sans-serif'>]</span></b> other matters
+as the <b><span style='font-family:"Albertus Extra Bold",sans-serif'>[</span></b>director<b><span
+style='font-family:"Albertus Extra Bold",sans-serif'>]</span></b> <u>chief
+administrator</u> may deem appropriate and necessary.  The successful
+completion of a commercial driver improvement program pursuant to this
+subsection shall not entitle a person to any reduction in the points assessed
+and recorded under P.L.1982, c.43 (C.39:5-30.5 et seq.).  In addition, the <b><span
+style='font-family:"Albertus Extra Bold",sans-serif'>[</span></b>director<b><span
+style='font-family:"Albertus Extra Bold",sans-serif'>]</span></b> <u>chief
+administrator</u> may also require a person holding a commercial driver's
+license pursuant to P.L.1990, c.103 <b><span style='font-family:"Albertus Extra Bold",sans-serif'>[</span></b>(C.39:3-10.9
+et seq.)<b><span style='font-family:"Albertus Extra Bold",sans-serif'>]</span></b>
+<u>(C.39:3-10.9 et al.)</u> who receives 12 or more points during a 24-month
+period to complete a commercial driver improvement program successfully or face
+full suspension of the commercial driver's license driving privilege.</p>
+
+<p class=MsoNormal style='line-height:150%'>     <u>h.    When a person's
+privileges to operate a motor vehicle or motorized bicycle are suspended or
+revoked, the chief administrator shall notify, in writing, the law enforcement
+agency of the jurisdiction wherein the person resides.</u></p>
+
+<p class=MsoNormal style='line-height:150%'>     <u>Any determination resulting
+from any preliminary or plenary hearing held pursuant to subsection b., c., or
+e. of this section shall not be admissible at any criminal or quasi-criminal
+proceedings on the alleged violation or violations.</u></p>
+
+<p class=MsoNormal style='line-height:150%'>(cf: P.L.2003, c.131, s.3)  </p>
+
+<p class=MsoNormal style='line-height:150%'>&nbsp;</p>
+
+<p class=MsoNormal style='line-height:150%'>2.  This act shall take effect
+immediately. <br clear=all style='page-break-before:always'>
+</p>
+
+<p class=MsoNormal align=center style='text-align:center;line-height:150%'>STATEMENT</p>
+
+<p class=MsoNormal style='line-height:150%'>&nbsp;</p>
+
+<p class=MsoNormal style='line-height:150%'>     R.S.39:5-30 authorizes the
+Chief Administrator of the New Jersey Motor Vehicle Commission to suspend or
+revoke a person's driver's license for a violation of Title 39, the motor
+vehicle code, or on other reasonable grounds.  Upon the suspension or
+revocation of a person's driver's license, this bill requires the chief
+administrator to notify, in writing, the law enforcement agency with
+jurisdiction over where the person resides.  The bill also makes technical
+changes to the statute.</p>
+
+</div>
+
+</body>
+
+</html>

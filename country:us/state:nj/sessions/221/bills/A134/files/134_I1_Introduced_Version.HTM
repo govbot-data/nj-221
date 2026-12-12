@@ -1,0 +1,750 @@
+<html>
+
+<head>
+<meta http-equiv=Content-Type content="text/html; charset=windows-1252">
+<meta name=Generator content="Microsoft Word 15 (filtered)">
+<title>A134</title>
+<style>
+<!--
+ /* Font Definitions */
+ @font-face
+	{font-family:"Cambria Math";
+	panose-1:2 4 5 3 5 4 6 3 2 4;}
+@font-face
+	{font-family:"Albertus Extra Bold";
+	panose-1:2 14 8 2 4 3 4 2 2 4;}
+@font-face
+	{font-family:Marlett;
+	panose-1:0 0 0 0 0 0 0 0 0 0;}
+@font-face
+	{font-family:Tahoma;
+	panose-1:2 11 6 4 3 5 4 4 2 4;}
+@font-face
+	{font-family:Times;
+	panose-1:2 2 6 3 6 4 5 2 3 4;}
+@font-face
+	{font-family:Albertus;
+	panose-1:0 0 0 0 0 0 0 0 0 0;}
+ /* Style Definitions */
+ p.MsoNormal, li.MsoNormal, div.MsoNormal
+	{margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	line-height:120%;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	letter-spacing:.2pt;}
+p.MsoHeader, li.MsoHeader, div.MsoHeader
+	{margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;}
+p.MsoFooter, li.MsoFooter, div.MsoFooter
+	{margin:0in;
+	margin-bottom:.0001pt;
+	font-size:9.0pt;
+	font-family:"Times New Roman",serif;
+	font-weight:bold;}
+p.MsoDocumentMap, li.MsoDocumentMap, div.MsoDocumentMap
+	{margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	background:navy;
+	font-size:12.0pt;
+	font-family:"Tahoma",sans-serif;}
+p.FronterPage, li.FronterPage, div.FronterPage
+	{mso-style-name:FronterPage;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	font-size:10.0pt;
+	font-family:"Times New Roman",serif;}
+span.Para10pt
+	{mso-style-name:Para10pt;
+	font-family:"Times New Roman",serif;}
+p.PrefileFronterTitle, li.PrefileFronterTitle, div.PrefileFronterTitle
+	{mso-style-name:PrefileFronterTitle;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:center;
+	font-size:17.0pt;
+	font-family:"Times New Roman",serif;
+	letter-spacing:.2pt;}
+p.StylePrefileFronterTitleLeft, li.StylePrefileFronterTitleLeft, div.StylePrefileFronterTitleLeft
+	{mso-style-name:"Style PrefileFronterTitle + Left";
+	margin-top:0in;
+	margin-right:-.2in;
+	margin-bottom:0in;
+	margin-left:0in;
+	margin-bottom:.0001pt;
+	font-size:17.0pt;
+	font-family:"Times New Roman",serif;
+	letter-spacing:.2pt;}
+span.BillHead
+	{mso-style-name:BillHead;
+	font-family:"Times New Roman",serif;
+	font-variant:small-caps;
+	font-weight:bold;}
+span.BillHeading2
+	{mso-style-name:BillHeading2;
+	font-family:"Times New Roman",serif;
+	font-variant:small-caps;
+	font-weight:bold;}
+span.BillLanguage
+	{mso-style-name:BillLanguage;
+	font-family:"Times New Roman",serif;
+	font-style:italic;}
+p.HangingAnAct, li.HangingAnAct, div.HangingAnAct
+	{mso-style-name:HangingAnAct;
+	mso-style-link:"HangingAnAct Char";
+	margin-top:0in;
+	margin-right:0in;
+	margin-bottom:0in;
+	margin-left:.2in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	text-indent:-.2in;
+	line-height:120%;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	letter-spacing:.2pt;}
+span.HangingAnActChar
+	{mso-style-name:"HangingAnAct Char";
+	mso-style-link:HangingAnAct;
+	letter-spacing:.2pt;}
+span.11ptChar
+	{mso-style-name:11ptChar;
+	font-family:"Times New Roman",serif;}
+span.BillHeadUnBold
+	{mso-style-name:BillHeadUnBold;
+	font-family:"Times New Roman",serif;
+	font-variant:small-caps;}
+p.bpuBill, li.bpuBill, div.bpuBill
+	{mso-style-name:bpuBill;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:center;
+	line-height:120%;
+	font-size:26.0pt;
+	font-family:"Times New Roman",serif;
+	font-weight:bold;}
+p.bpuHeadSpon, li.bpuHeadSpon, div.bpuHeadSpon
+	{mso-style-name:bpuHeadSpon;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:center;
+	line-height:120%;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;}
+span.bpuHeadSponChar
+	{mso-style-name:bpuHeadSponChar;
+	font-family:"Times New Roman",serif;
+	font-weight:bold;}
+p.bpuIntro, li.bpuIntro, div.bpuIntro
+	{mso-style-name:bpuIntro;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:center;
+	line-height:120%;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;}
+p.bpuLegislature, li.bpuLegislature, div.bpuLegislature
+	{mso-style-name:bpuLegislature;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:center;
+	line-height:120%;
+	font-size:24.0pt;
+	font-family:"Times New Roman",serif;
+	font-weight:bold;}
+p.bpuNormText, li.bpuNormText, div.bpuNormText
+	{mso-style-name:bpuNormText;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	line-height:120%;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;}
+p.bpuReprint, li.bpuReprint, div.bpuReprint
+	{mso-style-name:bpuReprint;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:center;
+	line-height:120%;
+	font-size:22.0pt;
+	font-family:"Times New Roman",serif;
+	letter-spacing:.2pt;}
+p.bpuSponsor, li.bpuSponsor, div.bpuSponsor
+	{mso-style-name:bpuSponsor;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	line-height:120%;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	font-weight:bold;}
+p.bpuState, li.bpuState, div.bpuState
+	{mso-style-name:bpuState;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:center;
+	line-height:120%;
+	font-size:32.0pt;
+	font-family:"Arial",sans-serif;
+	font-weight:bold;}
+span.charMarlett
+	{mso-style-name:charMarlett;
+	font-family:Marlett;}
+p.ElevenPt, li.ElevenPt, div.ElevenPt
+	{mso-style-name:ElevenPt;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	font-size:11.0pt;
+	font-family:"Times New Roman",serif;}
+p.FronterPage12pt, li.FronterPage12pt, div.FronterPage12pt
+	{mso-style-name:FronterPage12pt;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;}
+p.FronterPageBillHeading, li.FronterPageBillHeading, div.FronterPageBillHeading
+	{mso-style-name:FronterPageBillHeading;
+	margin-top:0in;
+	margin-right:0in;
+	margin-bottom:0in;
+	margin-left:.2in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	text-indent:-.2in;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	font-variant:small-caps;}
+p.FronterPageNOCAPS, li.FronterPageNOCAPS, div.FronterPageNOCAPS
+	{mso-style-name:FronterPageNOCAPS;
+	margin-top:0in;
+	margin-right:0in;
+	margin-bottom:0in;
+	margin-left:.2in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	text-indent:-.2in;
+	font-size:12.0pt;
+	font-family:"Times",serif;}
+p.FronterPageTBox2, li.FronterPageTBox2, div.FronterPageTBox2
+	{mso-style-name:FronterPageTBox2;
+	margin:0in;
+	margin-bottom:.0001pt;
+	font-size:10.0pt;
+	font-family:"Times New Roman",serif;}
+p.FronterPageTextBox, li.FronterPageTextBox, div.FronterPageTextBox
+	{mso-style-name:FronterPageTextBox;
+	margin:0in;
+	margin-bottom:.0001pt;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	font-weight:bold;}
+p.FronterSameAs, li.FronterSameAs, div.FronterSameAs
+	{mso-style-name:FronterSameAs;
+	margin:0in;
+	margin-bottom:.0001pt;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;}
+p.Pg2Footer, li.Pg2Footer, div.Pg2Footer
+	{mso-style-name:Pg2Footer;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	font-size:8.0pt;
+	font-family:"Times New Roman",serif;
+	font-weight:bold;}
+span.Style10pt
+	{mso-style-name:"Style 10 pt";
+	font-family:"Times New Roman",serif;}
+p.StyleFronterPage11pt, li.StyleFronterPage11pt, div.StyleFronterPage11pt
+	{mso-style-name:"Style FronterPage + 11 pt";
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;}
+p.StyleFronterPageLoweredby3pt, li.StyleFronterPageLoweredby3pt, div.StyleFronterPageLoweredby3pt
+	{mso-style-name:"Style FronterPage + Lowered by  3 pt";
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	font-size:10.0pt;
+	font-family:"Times New Roman",serif;
+	position:relative;
+	top:3.0pt;}
+p.StyleFronterSameAsPatternSolid100White, li.StyleFronterSameAsPatternSolid100White, div.StyleFronterSameAsPatternSolid100White
+	{mso-style-name:"Style FronterSameAs + Pattern\: Solid \(100%\) \(White\)";
+	margin:0in;
+	margin-bottom:.0001pt;
+	background:white;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;}
+p.Style1, li.Style1, div.Style1
+	{mso-style-name:Style1;
+	margin-top:0in;
+	margin-right:0in;
+	margin-bottom:0in;
+	margin-left:.5in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	font-size:10.0pt;
+	font-family:"Times New Roman",serif;}
+span.Whereas
+	{mso-style-name:Whereas;
+	font-family:"Times New Roman",serif;
+	font-variant:small-caps;
+	font-weight:bold;}
+p.bpuWpGraphic, li.bpuWpGraphic, div.bpuWpGraphic
+	{mso-style-name:bpuWpGraphic;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:center;
+	line-height:120%;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	letter-spacing:.2pt;}
+span.LeftBrackt
+	{mso-style-name:LeftBrackt;
+	font-family:"Albertus Extra Bold",sans-serif;
+	font-weight:bold;}
+span.RightBrackt
+	{mso-style-name:RightBrackt;
+	font-family:"Albertus Extra Bold",sans-serif;
+	font-weight:bold;}
+span.Superscript
+	{mso-style-name:Superscript;
+	font-family:"Albertus",sans-serif;
+	font-weight:bold;
+	vertical-align:super;}
+p.sponUdate, li.sponUdate, div.sponUdate
+	{mso-style-name:sponUdate;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:center;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	font-weight:bold;}
+span.BoldItal
+	{mso-style-name:BoldItal;
+	font-weight:bold;
+	font-style:italic;}
+p.amendfooter, li.amendfooter, div.amendfooter
+	{mso-style-name:amendfooter;
+	margin:0in;
+	margin-bottom:.0001pt;
+	font-size:9.0pt;
+	font-family:"Times New Roman",serif;
+	font-weight:bold;}
+p.HangingSup, li.HangingSup, div.HangingSup
+	{mso-style-name:HangingSup;
+	margin-top:0in;
+	margin-right:0in;
+	margin-bottom:0in;
+	margin-left:.2in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	text-indent:-.2in;
+	line-height:120%;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	letter-spacing:.2pt;}
+p.HangingTableBottom, li.HangingTableBottom, div.HangingTableBottom
+	{mso-style-name:HangingTableBottom;
+	margin-top:0in;
+	margin-right:1.0in;
+	margin-bottom:0in;
+	margin-left:.8in;
+	margin-bottom:.0001pt;
+	text-indent:-.8in;
+	line-height:120%;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	letter-spacing:.2pt;}
+p.HangingTableTop, li.HangingTableTop, div.HangingTableTop
+	{mso-style-name:HangingTableTop;
+	margin-top:0in;
+	margin-right:.5in;
+	margin-bottom:0in;
+	margin-left:.8in;
+	margin-bottom:.0001pt;
+	text-indent:-.8in;
+	line-height:120%;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	letter-spacing:.2pt;}
+.MsoChpDefault
+	{font-size:10.0pt;}
+ /* Page Definitions */
+ @page WordSection1
+	{size:8.5in 14.0in;
+	margin:1.5in 1.0in 1.0in 1.0in;}
+div.WordSection1
+	{page:WordSection1;}
+@page WordSection2
+	{size:8.5in 14.0in;
+	margin:1.5in 113.75pt 1.0in 113.75pt;}
+div.WordSection2
+	{page:WordSection2;}
+@page WordSection3
+	{size:8.5in 14.0in;
+	margin:1.0in 1.75in 1.2in 2.0in;}
+div.WordSection3
+	{page:WordSection3;}
+-->
+</style>
+
+</head>
+
+<body lang=EN-US>
+
+<div class=WordSection1>
+
+<p class=bpuBill><a name=bpuFrontPg></a>ASSEMBLY, No. 134 </p>
+
+<p class=bpuWpGraphic></p>
+
+<p class=bpuState>STATE OF NEW JERSEY</p>
+
+<p class=bpuLegislature>221st LEGISLATURE</p>
+
+<p class=bpuWpGraphic>  </p>
+
+<p class=bpuIntro>PRE-FILED FOR INTRODUCTION IN THE 2024 SESSION</p>
+
+<p class=bpuIntro>&nbsp;</p>
+
+</div>
+
+<span style='font-size:12.0pt;line-height:120%;font-family:"Times New Roman",serif'><br
+clear=all style='page-break-before:auto'>
+</span>
+
+<div class=WordSection2>
+
+<p class=bpuIntro>&nbsp;</p>
+
+<p class=bpuSponsor>Sponsored by:</p>
+
+<p class=bpuSponsor>Assemblyman  DONALD A. GUARDIAN</p>
+
+<p class=bpuSponsor>District 2 (Atlantic)</p>
+
+<p class=bpuSponsor>&nbsp;</p>
+
+<p class=bpuSponsor>&nbsp;</p>
+
+<p class=bpuSponsor>&nbsp;</p>
+
+<p class=bpuSponsor>&nbsp;</p>
+
+<p class=bpuSponsor>SYNOPSIS</p>
+
+<p class=bpuNormText>     Establishes Nuclear Energy Apprenticeship, Training,
+and Employment Resources Pilot Program in DOLWD; appropriates $1 million. </p>
+
+<p class=bpuNormText>&nbsp;</p>
+
+<p class=bpuSponsor>CURRENT VERSION OF TEXT </p>
+
+<p class=bpuNormText>     Introduced Pending Technical Review by Legislative
+Counsel.</p>
+
+<p class=bpuNormText>   </p>
+
+</div>
+
+<span style='font-size:10.0pt;font-family:"Times New Roman",serif'><br
+clear=all style='page-break-before:always'>
+</span>
+
+<div class=WordSection3>
+
+<p class=HangingAnAct style='line-height:150%'><span class=BillHead>An Act</span><span
+class=HangingAnActChar> </span>establishing a Nuclear Energy Apprenticeship,
+Training, and <span style='letter-spacing:0pt'>Employment</span> Resources
+Pilot Program<span style='letter-spacing:0pt'>, </span>supplementing<span
+style='letter-spacing:0pt'> Title 34 of the Revised Statutes</span>, and making
+an appropriation.</p>
+
+<p class=MsoNormal style='line-height:150%'>&nbsp;</p>
+
+<p class=MsoNormal style='line-height:150%'>     <span class=BillHeading2>Be It
+Enacted </span><span class=BillLanguage>by the Senate and General Assembly of
+the State of New Jersey:</span></p>
+
+<p class=MsoNormal style='line-height:150%'>&nbsp;</p>
+
+<p class=MsoNormal style='line-height:150%'>      1.   a.  As used in this
+section:</p>
+
+<p class=MsoNormal style='line-height:150%'>     “Department” means the
+Department of Labor and Workforce Development.</p>
+
+<p class=MsoNormal style='line-height:150%'>     “Eligible applicant” means a
+business, labor organization, college or university, workforce training
+provider, non-profit organization, public utility, local government entity or
+authority, trade organization, or other entity that offers or plans to offer a nuclear
+energy-related apprenticeship program accredited and approved by the United
+States Department of Labor, and that has partnered with an industry to offer or
+fund that apprenticeship program.</p>
+
+<p class=MsoNormal style='line-height:150%'>     “Program participant” or
+“participant” means a person who participates in an apprenticeship program
+operating pursuant to the Nuclear Energy Pilot Program.</p>
+
+<p class=MsoNormal style='line-height:150%'>     “Nuclear Energy Pilot Program”
+or “program” means the Nuclear Energy Apprenticeship, Training, and Employment
+Resources Pilot Program established pursuant to this act.</p>
+
+<p class=MsoNormal style='line-height:150%'>     b.    There is established in
+the Department of Labor and Workforce Development a five-year Nuclear Energy
+Apprenticeship, Training, and Employment Resources (“Nuclear Energy”) Pilot
+Program, which shall provide grants to support funding for adult apprenticeship
+programs in nuclear energy infrastructure, nuclear energy utilities, and other nuclear
+energy-related sectors, including, but not limited to, those sectors employing radioactive
+waste workers, and those sectors focusing on underserved and underrepresented
+communities.  A grant may extend beyond one year in duration.  To be eligible
+for a grant, the relevant apprenticeship program shall be accredited and
+approved by the United States Department of Labor, or shall be in the process
+of obtaining that accreditation.  The Nuclear Energy Pilot Program shall be
+administered by the Office of Apprenticeship in the department. The program
+shall coordinate with the Center for Workforce Innovation in Construction
+established by the New Jersey Community College Consortium for Workforce and
+Economic Development as part of the New Jersey Pathways to Career Opportunities
+Initiative. </p>
+
+<p class=MsoNormal style='line-height:150%'>     c.     To apply for a grant,
+an eligible applicant shall submit a Nuclear Energy Pilot Program application
+to the Office of Apprenticeship, which shall include documentation demonstrating
+that the apprenticeship program the applicant is sponsoring either is or will
+be accredited and approved by the United States Department of Labor.  Any
+organizational sponsor of an apprenticeship program, including, but not limited
+to, a business, labor organization, college or university, workforce training
+provider, non-profit organization, public utility, local government entity or
+authority, or trade organization, shall be eligible to receive a Nuclear Energy
+Pilot Program grant.</p>
+
+<p class=MsoNormal style='line-height:150%'>     d.  No later than six months
+after the effective date of this act, the department shall begin accepting
+grant applications from eligible applicants for the Nuclear Energy Pilot
+Program, and initial grant awards shall be approved and awarded no later than one
+year after the effective date of this act, using funds allocated to the
+program.  The department shall rank eligible applicants based upon its
+consideration of:</p>
+
+<p class=MsoNormal style='line-height:150%'>     (1)   each applicant’s
+potential to:</p>
+
+<p class=MsoNormal style='line-height:150%'>     (a)  reach a broad audience
+through its recruitment and outreach efforts;</p>
+
+<p class=MsoNormal style='line-height:150%'>     (b)  significantly increase
+enrollment in, and completion of, the apprenticeship program by program
+participants, including by members of underserved and underrepresented
+communities; and</p>
+
+<p class=MsoNormal style='line-height:150%'>     (c)  fill existing needs for
+skilled workers in the market; and</p>
+
+<p class=MsoNormal style='line-height:150%'>     (2)    the applicant’s
+partnership with an industry for which apprenticeship programs targeted at
+training and providing skilled workers who have the ability to perform jobs in
+that industry have demonstrated positive outcomes.</p>
+
+<p class=MsoNormal style='line-height:150%'>     e.     (1)  An eligible
+applicant shall be required to demonstrate that the applicant intends and is
+prepared to contribute the applicant’s own financial resources to the
+apprenticeship program and has secured an industry partner or a monetary or
+in-kind contribution, including conditional job placement guarantees, from an
+industry partner.  Moreover, each eligible applicant shall provide
+documentation of:</p>
+
+<p class=MsoNormal style='line-height:150%'>     (a)  the apprenticeship
+program’s curriculum, location, and skills to be taught;</p>
+
+<p class=MsoNormal style='line-height:150%'>     (b)  the recruitment efforts that
+will be used to promote and facilitate enrollment in the apprenticeship
+program, and projected enrollment rates, both with and without receipt of grant
+funds;</p>
+
+<p class=MsoNormal style='line-height:150%'>     (c)  a description of how the
+grant funds will be utilized;</p>
+
+<p class=MsoNormal style='line-height:150%'>     (d)  information on specific
+industry needs or gaps in the workforce that will be addressed by the
+apprenticeship program;</p>
+
+<p class=MsoNormal style='line-height:150%'>     (e)  costs to operate the
+apprenticeship program; and</p>
+
+<p class=MsoNormal style='line-height:150%'>     (f)  any other information the
+department requires.</p>
+
+<p class=MsoNormal style='line-height:150%'>     (2)  An eligible applicant who
+receives a grant pursuant to this section shall:<u>  </u></p>
+
+<p class=MsoNormal style='line-height:150%'>     (a)  partner with schools,
+utilities, nuclear energy purveyors, and other nuclear energy employers to
+effectively market available apprenticeship opportunities; </p>
+
+<p class=MsoNormal style='line-height:150%'>     (b) strengthen local hiring
+preferences in support of more minority and women business enterprises; and </p>
+
+<p class=MsoNormal style='line-height:150%'>     (c) hold an annual nuclear
+energy summit where prospective workers, employers, and community partners can
+connect.</p>
+
+<p class=MsoNormal style='line-height:150%'>     f.     An eligible applicant
+who is selected by the department to receive a grant for the purpose of funding
+an apprenticeship program in accordance with this act, shall, on an annual
+basis for so long as the grant is provided, submit a written report, to the
+commissioner, identifying the number of participants enrolled in the program,
+the number of participants who have completed the program, the number of
+participants who have obtained employment as a result of the program, and any
+other information the commissioner may require.</p>
+
+<p class=MsoNormal style='line-height:150%'>     g.    One year after the
+effective date of this act, and each year thereafter for the duration of the Nuclear
+Energy Pilot Program, the Commissioner of Labor and Workforce Development shall
+submit to the Governor, and to the Legislature, pursuant to section 2 of
+P.L.1991, c.164 (C.52:14-19.1), a report that evaluates the results of the
+program and its effectiveness both in preparing individuals to meet existing
+and burgeoning workforce needs and in addressing skills gaps in the workforce. 
+Each report shall:</p>
+
+<p class=MsoNormal style='line-height:150%'>     (1)  include a recommendation
+regarding whether to renew the Nuclear Energy Pilot Program, and, if renewal is
+recommended, an indication as to whether the program should be expanded or
+otherwise enhanced;</p>
+
+<p class=MsoNormal style='line-height:150%'>     (2)  identify the number of
+grants awarded in the prior year, including the amount, recipient, and duration
+of each grant;</p>
+
+<p class=MsoNormal style='line-height:150%'>     (3)  identify the number of
+individuals who enrolled in and completed an apprenticeship program offered by
+each grant recipient;</p>
+
+<p class=MsoNormal style='line-height:150%'>     (4)  identify the number of
+individuals who obtained employment in a position that uses the skills for
+which they were trained by the grant recipient, or in a position for which the
+completion of the apprenticeship program was a condition of employment; and</p>
+
+<p class=MsoNormal style='line-height:150%'>     (5)  include all relevant
+information provided by grant recipients regarding the measurable outcomes of program
+participants.</p>
+
+<p class=MsoNormal style='line-height:150%'>     h.  Grant funds awarded
+pursuant to this act shall not be used , by a grant recipient, for any
+activities that:</p>
+
+<p class=MsoNormal style='line-height:150%'>     (1)   replace, supplant,
+compete with, or duplicate, in any way, any existing and approved
+apprenticeship program;</p>
+
+<p class=MsoNormal style='line-height:150%'>     (2)   induce, encourage, or
+assist:  (a) any displacement of currently<b><sup><span style='font-family:
+"Albertus Extra Bold",sans-serif'> </span></sup></b>employed workers by program
+participants, including partial displacement such as when currently employed
+workers are subject to a reduction in the number of their working hours; (b)
+any replacement of laid-off workers by program participants; or (c) the
+relocation of workplace operations in a manner that results in a loss of
+employment at a previously existing workplace; or</p>
+
+<p class=MsoNormal style='line-height:150%'>     (3)   impair existing
+contracts for services or collective bargaining agreements, except that
+activities that would be inconsistent with the terms of a collective bargaining
+agreement may be undertaken with the written concurrence of the collective
+bargaining unit and the employer or employers who are parties to the agreement.</p>
+
+<p class=MsoNormal style='line-height:150%'>&nbsp;</p>
+
+<p class=MsoNormal style='line-height:150%'>     2.    There is established in
+the Department of the Treasury a special non-lapsing fund to be known as the Nuclear
+Energy Fund.  The fund shall consist of all monies appropriated by the Legislature
+for inclusion in the fund, investment earnings of the fund, and moneys
+contributed to the fund by private sources, to be used for the purposes of this
+act. The moneys in the fund shall be invested and reinvested by the Department
+of the Treasury.  The Department of Labor and Workforce Development shall
+solicit grants and donations to the fund from interested public or private
+sources.</p>
+
+<p class=MsoNormal style='line-height:150%'>&nbsp;</p>
+
+<p class=MsoNormal style='line-height:150%'>     3.    There is appropriated
+from the General Fund to the Nuclear Energy Fund established pursuant to
+section 2 of this act the sum of $1,000,000 to effectuate the purposes of this
+act.</p>
+
+<p class=MsoNormal style='line-height:150%'>&nbsp;</p>
+
+<p class=MsoNormal style='line-height:150%'>     4.    This act shall take
+effect immediately.</p>
+
+<p class=MsoNormal style='line-height:150%'>&nbsp;</p>
+
+<p class=MsoNormal style='line-height:150%'>&nbsp;</p>
+
+<p class=MsoNormal align=center style='text-align:center;line-height:150%'>STATEMENT</p>
+
+<p class=MsoNormal style='line-height:150%'>&nbsp;</p>
+
+<p class=MsoNormal style='line-height:150%'>     <span style='line-height:150%;
+letter-spacing:0pt'>This bill would create a five-year Nuclear Energy
+Apprenticeship, Training, and Employment Resources (“Nuclear Energy”) Pilot
+Program in the Department of Labor and Workforce Development (DOLWD) to provide
+grants to support funding for newly-established adult apprenticeship programs
+in the nuclear energy infrastructure, nuclear energy utilities, and other nuclear
+energy-related sectors, including radioactive waste workers and those sectors focusing
+on underserved and underrepresented communities.  Any organizational sponsor of
+an apprenticeship program, including a business, labor organization, college or
+university, workforce training provider, non-profit organization, public
+utility, local government entity or authority, or trade organization, would be
+eligible to receive a grant, provided that they have secured an industry
+partner or a monetary or in-kind funding contribution.</span></p>
+
+<p class=MsoNormal style='line-height:150%'><span style='line-height:150%;
+letter-spacing:0pt'>      Under the bill, the program is required to coordinate
+with the Center for Workforce Innovation in Construction established by the New
+Jersey Community College Consortium for Workforce and Economic Development as part
+of the New Jersey Pathways to Career Opportunities Initiative.</span></p>
+
+<p class=MsoNormal style='line-height:150%'><span style='line-height:150%;
+letter-spacing:0pt'>      The DOLWD will be required to begin accepting grant
+applications not more than six months after the effective date of this bill,
+and initial grant awards are to be issued no later than one year after the
+bill’s effective date.  The DOLWD would be required to rank eligible applicants
+for grants based upon each applicant’s potential to:  (1) reach a broad
+audience through its recruitment and outreach efforts; (2) significantly
+increase enrollment in, and the completion of, the apprenticeship program,
+including among members of underserved and underrepresented communities; and
+(3) fill existing needs for skilled workers in the market.</span></p>
+
+<p class=MsoNormal style='line-height:150%'><span style='line-height:150%;
+letter-spacing:0pt'>      One year after the bill’s effective date, and each
+year thereafter for the duration of the pilot grant program, the Commissioner
+of Labor and Workforce Development would be required to submit to the Governor
+and the Legislature a report that evaluates the results of the Nuclear Energy
+Pilot Program and its effectiveness.</span></p>
+
+<p class=MsoNormal style='line-height:150%'><span style='line-height:150%;
+letter-spacing:0pt'>     The bill would create a special, non-lapsing fund in
+the Department of the Treasury, which would be known as the “Nuclear Energy
+Fund,” and which would be used to collect and invest moneys for the purposes of
+the bill.  The bill would also direct the Department of the Treasury to solicit
+grants and donations to the fund from interested public or private sources. The
+bill appropriates $1 million from the General Fund to the Nuclear Energy Fund
+to effectuate the purposes of this bill.</span></p>
+
+</div>
+
+</body>
+
+</html>

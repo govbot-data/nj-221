@@ -1,0 +1,784 @@
+<html>
+
+<head>
+<meta http-equiv=Content-Type content="text/html; charset=windows-1252">
+<meta name=Generator content="Microsoft Word 15 (filtered)">
+<title>SCR89</title>
+
+<style>
+<!--
+ /* Font Definitions */
+ @font-face
+	{font-family:"Cambria Math";
+	panose-1:2 4 5 3 5 4 6 3 2 4;}
+@font-face
+	{font-family:"Albertus Extra Bold";
+	panose-1:2 14 8 2 4 3 4 2 2 4;}
+@font-face
+	{font-family:Marlett;
+	panose-1:0 0 0 0 0 0 0 0 0 0;}
+@font-face
+	{font-family:Tahoma;
+	panose-1:2 11 6 4 3 5 4 4 2 4;}
+@font-face
+	{font-family:"Segoe UI";
+	panose-1:2 11 5 2 4 2 4 2 2 3;}
+ /* Style Definitions */
+ p.MsoNormal, li.MsoNormal, div.MsoNormal
+	{margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	line-height:120%;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	letter-spacing:.2pt;}
+p.MsoHeader, li.MsoHeader, div.MsoHeader
+	{margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;}
+p.MsoFooter, li.MsoFooter, div.MsoFooter
+	{margin:0in;
+	margin-bottom:.0001pt;
+	font-size:9.0pt;
+	font-family:"Times New Roman",serif;
+	font-weight:bold;}
+p.MsoDocumentMap, li.MsoDocumentMap, div.MsoDocumentMap
+	{margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	background:navy;
+	font-size:12.0pt;
+	font-family:"Tahoma",sans-serif;}
+p.MsoAcetate, li.MsoAcetate, div.MsoAcetate
+	{mso-style-link:"Balloon Text Char";
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	font-size:9.0pt;
+	font-family:"Segoe UI",sans-serif;
+	letter-spacing:.2pt;}
+span.11ptChar
+	{mso-style-name:11ptChar;
+	font-family:"Times New Roman",serif;}
+span.BillHead
+	{mso-style-name:BillHead;
+	font-family:"Times New Roman",serif;
+	font-variant:small-caps;
+	font-weight:bold;}
+span.BillHeading2
+	{mso-style-name:BillHeading2;
+	font-family:"Times New Roman",serif;
+	font-variant:small-caps;
+	font-weight:bold;}
+span.BillHeadUnBold
+	{mso-style-name:BillHeadUnBold;
+	font-family:"Times New Roman",serif;
+	font-variant:small-caps;}
+span.BillLanguage
+	{mso-style-name:BillLanguage;
+	font-family:"Times New Roman",serif;
+	font-style:italic;}
+p.bpuBill, li.bpuBill, div.bpuBill
+	{mso-style-name:bpuBill;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:center;
+	line-height:120%;
+	font-size:26.0pt;
+	font-family:"Times New Roman",serif;
+	font-weight:bold;}
+p.bpuHeadSpon, li.bpuHeadSpon, div.bpuHeadSpon
+	{mso-style-name:bpuHeadSpon;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:center;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;}
+span.bpuHeadSponChar
+	{mso-style-name:bpuHeadSponChar;
+	font-family:"Times New Roman",serif;
+	font-weight:bold;}
+p.bpuIntro, li.bpuIntro, div.bpuIntro
+	{mso-style-name:bpuIntro;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:center;
+	line-height:120%;
+	font-size:11.0pt;
+	font-family:"Times New Roman",serif;}
+p.bpuLegislature, li.bpuLegislature, div.bpuLegislature
+	{mso-style-name:bpuLegislature;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:center;
+	line-height:120%;
+	font-size:24.0pt;
+	font-family:"Times New Roman",serif;
+	font-weight:bold;}
+p.bpuNormText, li.bpuNormText, div.bpuNormText
+	{mso-style-name:bpuNormText;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	line-height:120%;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;}
+p.bpuReprint, li.bpuReprint, div.bpuReprint
+	{mso-style-name:bpuReprint;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:center;
+	line-height:120%;
+	font-size:22.0pt;
+	font-family:"Times New Roman",serif;
+	letter-spacing:.2pt;}
+p.bpuSponsor, li.bpuSponsor, div.bpuSponsor
+	{mso-style-name:bpuSponsor;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	line-height:120%;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	font-weight:bold;}
+p.bpuState, li.bpuState, div.bpuState
+	{mso-style-name:bpuState;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:center;
+	line-height:120%;
+	font-size:32.0pt;
+	font-family:"Arial",sans-serif;
+	font-weight:bold;}
+span.charMarlett
+	{mso-style-name:charMarlett;
+	font-family:Marlett;}
+p.ElevenPt, li.ElevenPt, div.ElevenPt
+	{mso-style-name:ElevenPt;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	font-size:11.0pt;
+	font-family:"Times New Roman",serif;}
+p.FronterPage, li.FronterPage, div.FronterPage
+	{mso-style-name:FronterPage;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	font-size:10.0pt;
+	font-family:"Times New Roman",serif;}
+p.FronterPage12pt, li.FronterPage12pt, div.FronterPage12pt
+	{mso-style-name:FronterPage12pt;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;}
+p.FronterPageBillHeading, li.FronterPageBillHeading, div.FronterPageBillHeading
+	{mso-style-name:FronterPageBillHeading;
+	margin-top:0in;
+	margin-right:0in;
+	margin-bottom:0in;
+	margin-left:.2in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	text-indent:-.2in;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	font-variant:small-caps;}
+p.FronterPageTBox2, li.FronterPageTBox2, div.FronterPageTBox2
+	{mso-style-name:FronterPageTBox2;
+	margin:0in;
+	margin-bottom:.0001pt;
+	font-size:10.0pt;
+	font-family:"Times New Roman",serif;}
+p.FronterPageTextBox, li.FronterPageTextBox, div.FronterPageTextBox
+	{mso-style-name:FronterPageTextBox;
+	margin:0in;
+	margin-bottom:.0001pt;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	font-weight:bold;}
+p.FronterSameAs, li.FronterSameAs, div.FronterSameAs
+	{mso-style-name:FronterSameAs;
+	margin:0in;
+	margin-bottom:.0001pt;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;}
+p.HangingAnAct, li.HangingAnAct, div.HangingAnAct
+	{mso-style-name:HangingAnAct;
+	mso-style-link:"HangingAnAct Char";
+	margin-top:0in;
+	margin-right:0in;
+	margin-bottom:0in;
+	margin-left:.2in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	text-indent:-.2in;
+	line-height:120%;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	letter-spacing:.2pt;}
+span.HangingAnActChar
+	{mso-style-name:"HangingAnAct Char";
+	mso-style-link:HangingAnAct;
+	letter-spacing:.2pt;}
+span.Para10pt
+	{mso-style-name:Para10pt;
+	font-family:"Times New Roman",serif;}
+p.Pg2Footer, li.Pg2Footer, div.Pg2Footer
+	{mso-style-name:Pg2Footer;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	font-size:8.0pt;
+	font-family:"Times New Roman",serif;
+	font-weight:bold;}
+p.StyleFronterPage11pt, li.StyleFronterPage11pt, div.StyleFronterPage11pt
+	{mso-style-name:"Style FronterPage + 11 pt";
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;}
+p.StyleFronterPageLoweredby3pt, li.StyleFronterPageLoweredby3pt, div.StyleFronterPageLoweredby3pt
+	{mso-style-name:"Style FronterPage + Lowered by  3 pt";
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	font-size:10.0pt;
+	font-family:"Times New Roman",serif;
+	position:relative;
+	top:3.0pt;}
+p.StyleFronterSameAsPatternSolid100White, li.StyleFronterSameAsPatternSolid100White, div.StyleFronterSameAsPatternSolid100White
+	{mso-style-name:"Style FronterSameAs + Pattern\: Solid \(100%\) \(White\)";
+	margin:0in;
+	margin-bottom:.0001pt;
+	background:white;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;}
+p.Style1, li.Style1, div.Style1
+	{mso-style-name:Style1;
+	margin-top:0in;
+	margin-right:0in;
+	margin-bottom:0in;
+	margin-left:.5in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	font-size:10.0pt;
+	font-family:"Times New Roman",serif;}
+span.Whereas
+	{mso-style-name:Whereas;
+	font-family:"Times New Roman",serif;
+	font-variant:small-caps;
+	font-weight:bold;}
+span.Style10pt
+	{mso-style-name:"Style 10 pt";
+	font-family:"Times New Roman",serif;}
+p.FronterPageNOCAPS, li.FronterPageNOCAPS, div.FronterPageNOCAPS
+	{mso-style-name:FronterPageNOCAPS;
+	margin-top:0in;
+	margin-right:0in;
+	margin-bottom:0in;
+	margin-left:.2in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;}
+p.bpuWpGraphic, li.bpuWpGraphic, div.bpuWpGraphic
+	{mso-style-name:bpuWpGraphic;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:center;
+	line-height:120%;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	letter-spacing:.2pt;}
+p.sponUdate, li.sponUdate, div.sponUdate
+	{mso-style-name:sponUdate;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:center;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	font-weight:bold;}
+span.fronterpagebillhead
+	{mso-style-name:fronterpagebillhead;
+	font-family:"Times New Roman",serif;
+	font-variant:small-caps;}
+p.FPHangingAnAct, li.FPHangingAnAct, div.FPHangingAnAct
+	{mso-style-name:FPHangingAnAct;
+	mso-style-link:"FPHangingAnAct Char";
+	margin-top:0in;
+	margin-right:0in;
+	margin-bottom:0in;
+	margin-left:.4in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	text-indent:-.2in;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	letter-spacing:.2pt;}
+span.FPHangingAnActChar
+	{mso-style-name:"FPHangingAnAct Char";
+	mso-style-link:FPHangingAnAct;
+	letter-spacing:.2pt;}
+span.LeftBrackt
+	{mso-style-name:LeftBrackt;
+	font-family:"Albertus Extra Bold",sans-serif;
+	font-weight:bold;}
+span.RightBrackt
+	{mso-style-name:RightBrackt;
+	font-family:"Albertus Extra Bold",sans-serif;
+	font-weight:bold;}
+span.BoldItal
+	{mso-style-name:BoldItal;
+	font-weight:bold;
+	font-style:italic;}
+p.HangingSup, li.HangingSup, div.HangingSup
+	{mso-style-name:HangingSup;
+	margin-top:0in;
+	margin-right:0in;
+	margin-bottom:0in;
+	margin-left:.2in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	text-indent:-.2in;
+	line-height:120%;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	letter-spacing:.2pt;}
+p.HangingTableBottom, li.HangingTableBottom, div.HangingTableBottom
+	{mso-style-name:HangingTableBottom;
+	margin-top:0in;
+	margin-right:1.0in;
+	margin-bottom:0in;
+	margin-left:.8in;
+	margin-bottom:.0001pt;
+	text-indent:-.8in;
+	line-height:120%;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	letter-spacing:.2pt;}
+p.HangingTableTop, li.HangingTableTop, div.HangingTableTop
+	{mso-style-name:HangingTableTop;
+	margin-top:0in;
+	margin-right:.5in;
+	margin-bottom:0in;
+	margin-left:.8in;
+	margin-bottom:.0001pt;
+	text-indent:-.8in;
+	line-height:120%;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	letter-spacing:.2pt;}
+span.BalloonTextChar
+	{mso-style-name:"Balloon Text Char";
+	mso-style-link:"Balloon Text";
+	font-family:"Segoe UI",sans-serif;
+	letter-spacing:.2pt;}
+.MsoChpDefault
+	{font-size:10.0pt;}
+ /* Page Definitions */
+ @page WordSection1
+	{size:8.5in 14.0in;
+	margin:1.5in 1.0in 1.0in 1.0in;}
+div.WordSection1
+	{page:WordSection1;}
+@page WordSection2
+	{size:8.5in 14.0in;
+	margin:1.0in 113.75pt 1.0in 113.75pt;}
+div.WordSection2
+	{page:WordSection2;}
+@page WordSection3
+	{size:8.5in 14.0in;
+	margin:1.0in 1.75in 1.3in 2.0in;}
+div.WordSection3
+	{page:WordSection3;}
+-->
+</style>
+
+</head>
+
+<body lang=EN-US>
+
+<div class=WordSection1>
+
+<p class=bpuBill><a name=bpuFrontPg></a><span style='line-height:120%;
+letter-spacing:.2pt'>SENATE CONCURRENT RESOLUTION No. 89</span></p>
+
+<p class=bpuWpGraphic><b><span style='font-size:32.0pt;line-height:120%;
+font-family:"Arial",sans-serif;letter-spacing:0pt'>STATE OF NEW JERSEY</span></b></p>
+
+<p class=bpuLegislature>221st LEGISLATURE</p>
+
+<p class=bpuWpGraphic>  </p>
+
+<p class=bpuIntro>INTRODUCED FEBRUARY 15, 2024</p>
+
+<p class=bpuIntro>&nbsp;</p>
+
+</div>
+
+<span style='font-size:11.0pt;line-height:120%;font-family:"Times New Roman",serif'><br
+clear=all style='page-break-before:auto'>
+</span>
+
+<div class=WordSection2>
+
+<p class=bpuIntro>&nbsp;</p>
+
+<p class=bpuSponsor>Sponsored by:</p>
+
+<p class=bpuSponsor>Senator  SHIRLEY K. TURNER</p>
+
+<p class=bpuSponsor>District 15 (Hunterdon and Mercer)</p>
+
+<p class=bpuSponsor>&nbsp;</p>
+
+<p class=bpuSponsor>&nbsp;</p>
+
+<p class=bpuSponsor>&nbsp;</p>
+
+<p class=bpuSponsor>&nbsp;</p>
+
+<p class=bpuSponsor>SYNOPSIS</p>
+
+<p class=bpuNormText>     Amends Constitution to require legislative consent
+for any State approval of a trade agreement. </p>
+
+<p class=bpuNormText>&nbsp;</p>
+
+<p class=bpuSponsor>CURRENT VERSION OF TEXT </p>
+
+<p class=bpuNormText>     As introduced.</p>
+
+<p class=bpuNormText>   </p>
+
+</div>
+
+<span style='font-size:12.0pt;line-height:120%;font-family:"Times New Roman",serif;
+letter-spacing:.2pt'><br clear=all style='page-break-before:always'>
+</span>
+
+<div class=WordSection3>
+
+<p class=HangingAnAct style='line-height:150%'><span class=BillHead>A Concurrent
+Resolution</span><span class=HangingAnActChar> </span>proposing to amend
+Article IV, Section VII of the Constitution of the State of New Jersey by
+adding a new paragraph thereto.</p>
+
+<p class=MsoNormal style='line-height:150%'>&nbsp;</p>
+
+<p class=MsoNormal style='line-height:150%'>     <span class=BillHeading2>Be It
+Resolved </span><span class=BillLanguage>by the Senate of the State of New
+  Jersey (the General Assembly concurring):</span></p>
+
+<p class=MsoNormal style='line-height:150%'>&nbsp;</p>
+
+<p class=MsoNormal style='line-height:150%'>     1.    The following proposed
+amendment to the Constitution of the State of New Jersey is agreed to:</p>
+
+<p class=MsoNormal style='line-height:150%'>&nbsp;</p>
+
+<p class=MsoNormal align=center style='text-align:center;line-height:150%'>PROPOSED
+AMENDMENT</p>
+
+<p class=MsoNormal style='line-height:150%'>&nbsp;</p>
+
+<p class=MsoNormal style='line-height:150%'>     Amend Article IV, Section VII
+of the State Constitution by the addition of the following paragraph: </p>
+
+<p class=MsoNormal style='line-height:150%'>     14.  The State shall not agree
+to be bound by any provision of an international trade agreement without the
+consent of the State Legislature.  Four members of the State Legislature shall
+be appointed at the beginning of each legislative session to serve as <span
+style='color:black'>S</span>tate Legislative Points of Contact<span
+style='color:black'> and the Legislature’s representatives on the Citizen’s
+Commission on Trade and Democracy, as established in this paragraph, </span>during
+the term of the legislative session as follows: one member of the Senate
+appointed by the President and one by the Minority Leader of the Senate; and
+one member of the General Assembly appointed by the Speaker and one by the
+Minority Leader of the General Assembly.  <span style='color:black'>The S</span>tate
+Legislative Points of Contact<span style='color:black'> shall s</span>erve as
+the State’s official liaisons with the federal government and as the
+Legislature’s liaisons with the Governor on trade-related matters and as the
+designated recipients of all communication from <span style='color:black'>any
+representative of the federal government providing information regarding trade
+agreements or negotiations, including any</span> federal request for consent or
+consultation regarding investment, procurement, services or other provisions of
+trade agreements which may impinge on State law or regulatory authority.  <span
+style='color:black'>If any representative of the federal government
+communicates with the Governor or other State entity regarding any trade
+agreement or negotiation, but not with the State Legislative Points of Contact,
+then the Governor or other entity shall promptly forward those communications
+to the State Legislative Points of Contact.  </span><em><span style='line-height:
+150%;font-style:normal'>The State shall not consent or in any way agree to any
+terms of any trade agreement, unless:</span></em></p>
+
+<p class=MsoNormal style='line-height:150%'><em><span style='line-height:150%;
+font-style:normal'>     a.     The provisions of the trade agreement and all
+related analysis</span></em><em><span style='line-height:150%'> </span></em><em><span
+style='line-height:150%;font-style:normal'>and documentation have been provided</span></em><em><span
+style='line-height:150%'> </span></em><span style='color:black'>to the State
+Legislative Points of Contact and the State Legislative Points of Contact have
+requested and received from all appropriate State agencies analyses </span>of
+the impact of the trade agreement<span style='color:black'>, and made those
+analyses available to the Legislature and the public;</span></p>
+
+<p class=MsoNormal style='line-height:150%'><em><span style='line-height:150%'>     </span></em><em><span
+style='line-height:150%;font-style:normal'>b</span></em><em><span
+style='line-height:150%'>.    </span></em><em><span style='line-height:150%;
+font-style:normal'>The Citizen’s Commission on Trade and Democracy has held</span></em><em><span
+style='line-height:150%'> </span></em><em><span style='line-height:150%;
+font-style:normal'>public hearings throughout the State regarding the</span></em><em><span
+style='line-height:150%'> </span></em>potential social, environmental, economic
+and legal effects of the trade agreement, <em><span style='line-height:150%;
+font-style:normal'>and made public the proceedings of the hearings; and</span></em></p>
+
+<p class=MsoNormal style='line-height:150%'><em><span style='line-height:150%'>     </span></em><em><span
+style='line-height:150%;font-style:normal'>c.     After considering those
+analyses and proceedings, the Legislature votes to enact legislation
+authorizing the State to concur with specific listed provisions of the
+agreement.</span></em></p>
+
+<p class=MsoNormal style='line-height:150%'>     There is established the Citizen’s
+Commission on Trade and Democracy, comprised of: the four members of the
+Legislature serving as <span style='color:black'>S</span>tate Legislative
+Points of Contact<span style='color:black'>; the Attorney General and the heads
+of four departments which are designated by law as the departments responsible
+for issues affected by trade policies, including issues of commerce,
+agriculture, environment, labor and employment;</span> and 10 public members appointed
+by the Governor, with the advice and consent of the Senate, including
+representatives of private-sector and public-sector labor organizations affected
+by international trade, outsourcing and off-shoring; representatives of
+businesses engaged in, or affected by, international trade; farmers affected by
+international trade; and individuals with recognized expertise on the effects
+of international trade on human rights, workplace rights, and environmental and
+consumer protection.  The commission shall assist the <span style='color:black'>S</span>tate
+Legislative Points of Contact in their duties, monitor trade negotiations and
+disputes, assess the social, economic, environmental and legal impacts of
+pending trade agreements, hold hearings, and produce and make public reports of
+its findings and any recommendations it may have on pending trade agreements
+and possible legislation.</p>
+
+<p class=MsoNormal style='line-height:150%'>&nbsp;</p>
+
+<p class=MsoNormal style='line-height:150%'>     2.    When this proposed
+amendment to the Constitution is finally agreed to pursuant to Article IX,
+paragraph 1 of the Constitution, it shall be submitted to the people at the
+next general election occurring more than three months after the final
+agreement and shall be published at least once in at least one newspaper of
+each county designated by the President of the Senate, the Speaker of the
+General Assembly and the Secretary of State, not less than three months prior
+to the general election.</p>
+
+<p class=MsoNormal style='line-height:150%'>&nbsp;</p>
+
+<p class=MsoNormal style='line-height:150%'>     3.    This proposed amendment
+to the Constitution shall be submitted to the people at that election in the
+following manner and form:</p>
+
+<p class=MsoNormal style='line-height:150%'>     There shall be printed on each
+official ballot to be used at the general election, the following:</p>
+
+<p class=MsoNormal style='line-height:150%'>     a.     In every municipality
+in which voting machines are not used, a legend which shall immediately precede
+the question as follows:</p>
+
+<p class=MsoNormal style='line-height:150%'>     If you favor the proposition
+printed below make a cross (X), plus (+), or check (<span class=charMarlett>a</span><span
+class=11ptChar>) in the square opposite the word &quot;Yes.&quot; If you are
+opposed thereto make a cross (X), plus (+) or check (</span><span
+class=charMarlett>a</span><span class=11ptChar>) in the square opposite the word
+&quot;No.&quot;</span></p>
+
+<p class=MsoNormal style='line-height:150%'><span class=11ptChar>     b.    In
+every municipality the following question:</span></p>
+
+<table class=MsoTableGrid border=1 cellspacing=0 cellpadding=0
+ style='margin-left:5.75pt;border-collapse:collapse;border:none'>
+ <tr style='page-break-inside:avoid;height:.4in'>
+  <td width=43 valign=top style='width:.45in;border:solid windowtext 1.0pt;
+  border-bottom:none;padding:0in 5.75pt 0in 5.75pt;height:.4in'>
+  <p class=MsoNormal style='line-height:150%'>&nbsp;</p>
+  </td>
+  <td width=72 valign=top style='width:.75in;border-top:solid windowtext 1.0pt;
+  border-left:none;border-bottom:none;border-right:solid windowtext 1.0pt;
+  padding:0in 5.75pt 0in 5.75pt;height:.4in'>
+  <p class=MsoNormal style='line-height:150%'>&nbsp;</p>
+  </td>
+  <td width=315 valign=top style='width:236.15pt;border-top:solid windowtext 1.0pt;
+  border-left:none;border-bottom:none;border-right:solid windowtext 1.0pt;
+  padding:2.9pt 5.75pt 0in 5.75pt;height:.4in'>
+  <p class=MsoNormal align=center style='text-align:center;line-height:150%'>CONSTITUTIONAL
+  AMENDMENT TO REQUIRE PUBLIC REVIEW AND LEGISLATIVE CONSENT BEFORE THE STATE
+  CAN AGREE TO BE BOUND BY A TRADE AGREEMENT </p>
+  </td>
+ </tr>
+ <tr style='height:23.05pt'>
+  <td width=43 valign=top style='width:.45in;border:solid windowtext 1.0pt;
+  border-top:none;padding:0in 5.75pt 0in 5.75pt;height:23.05pt'>
+  <p class=MsoNormal style='line-height:150%'>&nbsp;</p>
+  </td>
+  <td width=72 style='width:.75in;border-top:none;border-left:none;border-bottom:
+  solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;padding:0in 5.75pt 0in 5.75pt;
+  height:23.05pt'>
+  <p class=MsoNormal align=center style='text-align:center;line-height:150%'><span
+  style='font-size:11.0pt;line-height:150%'>YES</span></p>
+  <p class=MsoNormal align=center style='text-align:center;line-height:150%'><span
+  style='font-size:11.0pt;line-height:150%'>&nbsp;</span></p>
+  <p class=MsoNormal align=center style='text-align:center;line-height:150%'><span
+  style='font-size:11.0pt;line-height:150%'>&nbsp;</span></p>
+  <p class=MsoNormal align=center style='text-align:center;line-height:150%'><span
+  style='font-size:11.0pt;line-height:150%'>&nbsp;</span></p>
+  <p class=MsoNormal align=center style='text-align:center;line-height:150%'><span
+  style='font-size:11.0pt;line-height:150%'>&nbsp;</span></p>
+  </td>
+  <td width=315 valign=top style='width:236.15pt;border-top:none;border-left:
+  none;border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
+  padding:0in 5.75pt 0in 5.75pt;height:23.05pt'>
+  <p class=MsoNormal style='line-height:150%'>     Do you approve amending the
+  Constitution to require public input and consent of the Legislature for the
+  State to agree to be bound by any trade agreement?</p>
+  </td>
+ </tr>
+ <tr style='height:23.05pt'>
+  <td width=43 valign=top style='width:.45in;border-top:none;border-left:solid windowtext 1.0pt;
+  border-bottom:none;border-right:solid windowtext 1.0pt;padding:0in 5.75pt 0in 5.75pt;
+  height:23.05pt'>
+  <p class=MsoNormal style='line-height:150%'>&nbsp;</p>
+  </td>
+  <td width=72 valign=top style='width:.75in;border:none;border-right:solid windowtext 1.0pt;
+  padding:0in 5.75pt 0in 5.75pt;height:23.05pt'>
+  <p class=MsoNormal style='line-height:150%'>&nbsp;</p>
+  </td>
+  <td width=315 style='width:236.15pt;border:none;border-right:solid windowtext 1.0pt;
+  padding:0in 5.75pt 0in 5.75pt;height:23.05pt'>
+  <p class=MsoNormal align=center style='text-align:center;line-height:150%'>INTERPRETIVE
+  STATEMENT</p>
+  </td>
+ </tr>
+ <tr style='height:23.05pt'>
+  <td width=43 valign=top style='width:.45in;border-top:none;border-left:solid windowtext 1.0pt;
+  border-bottom:none;border-right:solid windowtext 1.0pt;padding:0in 5.75pt 0in 5.75pt;
+  height:23.05pt'>
+  <p class=MsoNormal style='line-height:150%'>&nbsp;</p>
+  </td>
+  <td width=72 valign=bottom style='width:.75in;border:none;border-right:solid windowtext 1.0pt;
+  padding:0in 5.75pt 0in 5.75pt;height:23.05pt'>
+  <p class=MsoNormal align=center style='text-align:center;line-height:150%'><span
+  style='font-size:11.0pt;line-height:150%'>NO</span></p>
+  <p class=MsoNormal align=center style='text-align:center;line-height:150%'><span
+  style='font-size:11.0pt;line-height:150%'>&nbsp;</span></p>
+  <p class=MsoNormal align=center style='text-align:center;line-height:150%'><span
+  style='font-size:11.0pt;line-height:150%'>&nbsp;</span></p>
+  <p class=MsoNormal align=center style='text-align:center;line-height:150%'><span
+  style='font-size:11.0pt;line-height:150%'>&nbsp;</span></p>
+  <p class=MsoNormal align=center style='text-align:center;line-height:150%'><span
+  style='font-size:11.0pt;line-height:150%'>&nbsp;</span></p>
+  <p class=MsoNormal align=center style='text-align:center;line-height:150%'><span
+  style='font-size:11.0pt;line-height:150%'>&nbsp;</span></p>
+  <p class=MsoNormal align=center style='text-align:center;line-height:150%'><span
+  style='font-size:11.0pt;line-height:150%'>&nbsp;</span></p>
+  <p class=MsoNormal align=center style='text-align:center;line-height:150%'><span
+  style='font-size:11.0pt;line-height:150%'>&nbsp;</span></p>
+  <p class=MsoNormal align=center style='text-align:center;line-height:150%'><span
+  style='font-size:11.0pt;line-height:150%'>&nbsp;</span></p>
+  <p class=MsoNormal align=center style='text-align:center;line-height:150%'><span
+  style='font-size:11.0pt;line-height:150%'>&nbsp;</span></p>
+  <p class=MsoNormal align=center style='text-align:center;line-height:150%'><span
+  style='font-size:11.0pt;line-height:150%'>&nbsp;</span></p>
+  <p class=MsoNormal align=center style='text-align:center;line-height:150%'><span
+  style='font-size:11.0pt;line-height:150%'>&nbsp;</span></p>
+  <p class=MsoNormal align=center style='text-align:center;line-height:150%'><span
+  style='font-size:11.0pt;line-height:150%'>&nbsp;</span></p>
+  <p class=MsoNormal align=center style='text-align:center;line-height:150%'><span
+  style='font-size:11.0pt;line-height:150%'>&nbsp;</span></p>
+  </td>
+  <td width=315 valign=top style='width:236.15pt;border:none;border-right:solid windowtext 1.0pt;
+  padding:0in 5.75pt 0in 5.75pt;height:23.05pt'>
+  <p class=MsoNormal style='line-height:150%'>     This amendment requires
+  public input and the consent of the Legislature prior to the State agreeing
+  to be bound by any international trade agreement.</p>
+  <p class=MsoNormal style='line-height:150%'>     The amendment creates a
+  commission made up of legislators, State officials and members of the public
+  who would review the trade agreement.  The commission would hold public
+  hearings throughout the State. After the commission has finished its
+  hearings, the Legislature may vote to agree with the trade agreement.</p>
+  <p class=MsoNormal style='line-height:150%'>     The purpose of this
+  amendment is to ensure that the State can only agree to be bound by
+  international trade agreements with the consent of the Legislature, after opportunity
+  for public comment.  It allows a complete review of trade agreements that may
+  limit the ability of the State to enact laws which prevent the transfer of
+  service jobs overseas or require the State to buy goods made in the United States.</p>
+  </td>
+ </tr>
+ <tr style='height:23.05pt'>
+  <td width=43 valign=top style='width:.45in;border:solid windowtext 1.0pt;
+  border-top:none;padding:0in 5.75pt 0in 5.75pt;height:23.05pt'>
+  <p class=MsoNormal style='line-height:150%'>&nbsp;</p>
+  </td>
+  <td width=72 valign=bottom style='width:.75in;border-top:none;border-left:
+  none;border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
+  padding:0in 5.75pt 0in 5.75pt;height:23.05pt'>
+  <p class=MsoNormal align=center style='text-align:center;line-height:150%'><span
+  style='font-size:11.0pt;line-height:150%'>&nbsp;</span></p>
+  </td>
+  <td width=315 valign=top style='width:236.15pt;border-top:none;border-left:
+  none;border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
+  padding:0in 5.75pt 0in 5.75pt;height:23.05pt'>
+  <p class=MsoNormal style='line-height:150%'>&nbsp;</p>
+  </td>
+ </tr>
+</table>
+
+<p class=MsoNormal style='line-height:150%'><span class=11ptChar>&nbsp;</span></p>
+
+<p class=MsoNormal style='line-height:150%'>&nbsp;</p>
+
+<p class=MsoNormal align=center style='text-align:center;line-height:150%'>STATEMENT</p>
+
+<p class=MsoNormal style='line-height:150%'>&nbsp;</p>
+
+<p class=MsoNormal style='line-height:150%'>     The purpose of this proposed
+constitutional amendment is to clearly establish the role of the State Legislature
+in setting trade policy for the State and ensure that the citizens of the State
+and the Legislature have access to information on the impact of international
+trade policy on the State economy.  The amendment:</p>
+
+<p class=MsoNormal style='line-height:150%'>     1.    Requires consent of the
+State Legislature for any approval by the State to be bound by any trade
+agreement;</p>
+
+<p class=MsoNormal style='line-height:150%'>     2.    Requires the designation
+of four members of the Legislature to be State Legislative Points of Contact to
+serve as official liaisons with the Governor’s office and the federal government
+on trade policy; and</p>
+
+<p class=MsoNormal style='line-height:150%'>     3.    Establishes a Citizen’s
+Commission on Trade and Democracy to monitor trade negotiations and disputes; assess
+the social, environmental, legal and economic effects of trade agreements and proposed
+trade agreements; and hold hearings and make recommendations regarding trade
+policy and related legislation.</p>
+
+<p class=MsoNormal style='line-height:150%'>     While New Jersey participates
+in the global economy and seeks to maximize the benefits and minimize the
+adverse impacts of international trade, some recent trade agreements have
+impacts significantly beyond the bounds of traditional trade matters, such as tariffs
+and quotas, and may undermine the State’s constitutionally guaranteed authority
+to protect the public health, safety and welfare.  Some trade agreements,
+lacking adequate human rights, labor, and environmental standards, have put New
+  Jersey workers and businesses at a disadvantage when competing with firms
+operating in jurisdictions with lower standards.  Some agreements have eroded
+the traditional autonomy of states in procurement matters by requiring state
+and local governments to accord foreign suppliers of goods and services
+treatment no less favorable than that afforded to in-state suppliers.</p>
+
+</div>
+
+</body>
+
+</html>

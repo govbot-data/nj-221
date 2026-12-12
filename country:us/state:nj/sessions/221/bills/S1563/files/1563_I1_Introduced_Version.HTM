@@ -1,0 +1,836 @@
+<html>
+
+<head>
+<meta http-equiv=Content-Type content="text/html; charset=windows-1252">
+<meta name=Generator content="Microsoft Word 15 (filtered)">
+<title>S1563</title>
+<style>
+<!--
+ /* Font Definitions */
+ @font-face
+	{font-family:"Cambria Math";
+	panose-1:2 4 5 3 5 4 6 3 2 4;}
+@font-face
+	{font-family:"Albertus Extra Bold";
+	panose-1:2 14 8 2 4 3 4 2 2 4;}
+@font-face
+	{font-family:Marlett;
+	panose-1:0 0 0 0 0 0 0 0 0 0;}
+@font-face
+	{font-family:Tahoma;
+	panose-1:2 11 6 4 3 5 4 4 2 4;}
+@font-face
+	{font-family:Times;
+	panose-1:2 2 6 3 6 4 5 2 3 4;}
+@font-face
+	{font-family:Albertus;
+	panose-1:0 0 0 0 0 0 0 0 0 0;}
+@font-face
+	{font-family:"Segoe UI";
+	panose-1:2 11 5 2 4 2 4 2 2 3;}
+ /* Style Definitions */
+ p.MsoNormal, li.MsoNormal, div.MsoNormal
+	{margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	line-height:120%;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	letter-spacing:.2pt;}
+p.MsoHeader, li.MsoHeader, div.MsoHeader
+	{margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;}
+p.MsoFooter, li.MsoFooter, div.MsoFooter
+	{margin:0in;
+	margin-bottom:.0001pt;
+	font-size:9.0pt;
+	font-family:"Times New Roman",serif;
+	font-weight:bold;}
+p.MsoDocumentMap, li.MsoDocumentMap, div.MsoDocumentMap
+	{margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	background:navy;
+	font-size:12.0pt;
+	font-family:"Tahoma",sans-serif;}
+p.MsoAcetate, li.MsoAcetate, div.MsoAcetate
+	{mso-style-link:"Balloon Text Char";
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	font-size:9.0pt;
+	font-family:"Segoe UI",sans-serif;
+	letter-spacing:.2pt;}
+p.FronterPage, li.FronterPage, div.FronterPage
+	{mso-style-name:FronterPage;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	font-size:10.0pt;
+	font-family:"Times New Roman",serif;}
+span.Para10pt
+	{mso-style-name:Para10pt;
+	font-family:"Times New Roman",serif;}
+p.PrefileFronterTitle, li.PrefileFronterTitle, div.PrefileFronterTitle
+	{mso-style-name:PrefileFronterTitle;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:center;
+	font-size:17.0pt;
+	font-family:"Times New Roman",serif;
+	letter-spacing:.2pt;}
+p.StylePrefileFronterTitleLeft, li.StylePrefileFronterTitleLeft, div.StylePrefileFronterTitleLeft
+	{mso-style-name:"Style PrefileFronterTitle + Left";
+	margin-top:0in;
+	margin-right:-.2in;
+	margin-bottom:0in;
+	margin-left:0in;
+	margin-bottom:.0001pt;
+	font-size:17.0pt;
+	font-family:"Times New Roman",serif;
+	letter-spacing:.2pt;}
+span.BillHead
+	{mso-style-name:BillHead;
+	font-family:"Times New Roman",serif;
+	font-variant:small-caps;
+	font-weight:bold;}
+span.BillHeading2
+	{mso-style-name:BillHeading2;
+	font-family:"Times New Roman",serif;
+	font-variant:small-caps;
+	font-weight:bold;}
+span.BillLanguage
+	{mso-style-name:BillLanguage;
+	font-family:"Times New Roman",serif;
+	font-style:italic;}
+p.HangingAnAct, li.HangingAnAct, div.HangingAnAct
+	{mso-style-name:HangingAnAct;
+	mso-style-link:"HangingAnAct Char";
+	margin-top:0in;
+	margin-right:0in;
+	margin-bottom:0in;
+	margin-left:.2in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	text-indent:-.2in;
+	line-height:120%;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	letter-spacing:.2pt;}
+span.HangingAnActChar
+	{mso-style-name:"HangingAnAct Char";
+	mso-style-link:HangingAnAct;
+	letter-spacing:.2pt;}
+span.11ptChar
+	{mso-style-name:11ptChar;
+	font-family:"Times New Roman",serif;}
+span.BillHeadUnBold
+	{mso-style-name:BillHeadUnBold;
+	font-family:"Times New Roman",serif;
+	font-variant:small-caps;}
+p.bpuBill, li.bpuBill, div.bpuBill
+	{mso-style-name:bpuBill;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:center;
+	line-height:120%;
+	font-size:26.0pt;
+	font-family:"Times New Roman",serif;
+	font-weight:bold;}
+p.bpuHeadSpon, li.bpuHeadSpon, div.bpuHeadSpon
+	{mso-style-name:bpuHeadSpon;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:center;
+	line-height:120%;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;}
+span.bpuHeadSponChar
+	{mso-style-name:bpuHeadSponChar;
+	font-family:"Times New Roman",serif;
+	font-weight:bold;}
+p.bpuIntro, li.bpuIntro, div.bpuIntro
+	{mso-style-name:bpuIntro;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:center;
+	line-height:120%;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;}
+p.bpuLegislature, li.bpuLegislature, div.bpuLegislature
+	{mso-style-name:bpuLegislature;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:center;
+	line-height:120%;
+	font-size:24.0pt;
+	font-family:"Times New Roman",serif;
+	font-weight:bold;}
+p.bpuNormText, li.bpuNormText, div.bpuNormText
+	{mso-style-name:bpuNormText;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	line-height:120%;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;}
+p.bpuReprint, li.bpuReprint, div.bpuReprint
+	{mso-style-name:bpuReprint;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:center;
+	line-height:120%;
+	font-size:22.0pt;
+	font-family:"Times New Roman",serif;
+	letter-spacing:.2pt;}
+p.bpuSponsor, li.bpuSponsor, div.bpuSponsor
+	{mso-style-name:bpuSponsor;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	line-height:120%;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	font-weight:bold;}
+p.bpuState, li.bpuState, div.bpuState
+	{mso-style-name:bpuState;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:center;
+	line-height:120%;
+	font-size:32.0pt;
+	font-family:"Arial",sans-serif;
+	font-weight:bold;}
+span.charMarlett
+	{mso-style-name:charMarlett;
+	font-family:Marlett;}
+p.ElevenPt, li.ElevenPt, div.ElevenPt
+	{mso-style-name:ElevenPt;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	font-size:11.0pt;
+	font-family:"Times New Roman",serif;}
+p.FronterPage12pt, li.FronterPage12pt, div.FronterPage12pt
+	{mso-style-name:FronterPage12pt;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;}
+p.FronterPageBillHeading, li.FronterPageBillHeading, div.FronterPageBillHeading
+	{mso-style-name:FronterPageBillHeading;
+	margin-top:0in;
+	margin-right:0in;
+	margin-bottom:0in;
+	margin-left:.2in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	text-indent:-.2in;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	font-variant:small-caps;}
+p.FronterPageNOCAPS, li.FronterPageNOCAPS, div.FronterPageNOCAPS
+	{mso-style-name:FronterPageNOCAPS;
+	margin-top:0in;
+	margin-right:0in;
+	margin-bottom:0in;
+	margin-left:.2in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	text-indent:-.2in;
+	font-size:12.0pt;
+	font-family:"Times",serif;}
+p.FronterPageTBox2, li.FronterPageTBox2, div.FronterPageTBox2
+	{mso-style-name:FronterPageTBox2;
+	margin:0in;
+	margin-bottom:.0001pt;
+	font-size:10.0pt;
+	font-family:"Times New Roman",serif;}
+p.FronterPageTextBox, li.FronterPageTextBox, div.FronterPageTextBox
+	{mso-style-name:FronterPageTextBox;
+	margin:0in;
+	margin-bottom:.0001pt;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	font-weight:bold;}
+p.FronterSameAs, li.FronterSameAs, div.FronterSameAs
+	{mso-style-name:FronterSameAs;
+	margin:0in;
+	margin-bottom:.0001pt;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;}
+p.Pg2Footer, li.Pg2Footer, div.Pg2Footer
+	{mso-style-name:Pg2Footer;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	font-size:8.0pt;
+	font-family:"Times New Roman",serif;
+	font-weight:bold;}
+span.Style10pt
+	{mso-style-name:"Style 10 pt";
+	font-family:"Times New Roman",serif;}
+p.StyleFronterPage11pt, li.StyleFronterPage11pt, div.StyleFronterPage11pt
+	{mso-style-name:"Style FronterPage + 11 pt";
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;}
+p.StyleFronterPageLoweredby3pt, li.StyleFronterPageLoweredby3pt, div.StyleFronterPageLoweredby3pt
+	{mso-style-name:"Style FronterPage + Lowered by  3 pt";
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	font-size:10.0pt;
+	font-family:"Times New Roman",serif;
+	position:relative;
+	top:3.0pt;}
+p.StyleFronterSameAsPatternSolid100White, li.StyleFronterSameAsPatternSolid100White, div.StyleFronterSameAsPatternSolid100White
+	{mso-style-name:"Style FronterSameAs + Pattern\: Solid \(100%\) \(White\)";
+	margin:0in;
+	margin-bottom:.0001pt;
+	background:white;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;}
+p.Style1, li.Style1, div.Style1
+	{mso-style-name:Style1;
+	margin-top:0in;
+	margin-right:0in;
+	margin-bottom:0in;
+	margin-left:.5in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	font-size:10.0pt;
+	font-family:"Times New Roman",serif;}
+span.Whereas
+	{mso-style-name:Whereas;
+	font-family:"Times New Roman",serif;
+	font-variant:small-caps;
+	font-weight:bold;}
+p.bpuWpGraphic, li.bpuWpGraphic, div.bpuWpGraphic
+	{mso-style-name:bpuWpGraphic;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:center;
+	line-height:120%;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	letter-spacing:.2pt;}
+span.LeftBrackt
+	{mso-style-name:LeftBrackt;
+	font-family:"Albertus Extra Bold",sans-serif;
+	font-weight:bold;}
+span.RightBrackt
+	{mso-style-name:RightBrackt;
+	font-family:"Albertus Extra Bold",sans-serif;
+	font-weight:bold;}
+span.Superscript
+	{mso-style-name:Superscript;
+	font-family:"Albertus",sans-serif;
+	font-weight:bold;
+	vertical-align:super;}
+p.sponUdate, li.sponUdate, div.sponUdate
+	{mso-style-name:sponUdate;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:center;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	font-weight:bold;}
+span.BoldItal
+	{mso-style-name:BoldItal;
+	font-weight:bold;
+	font-style:italic;}
+p.amendfooter, li.amendfooter, div.amendfooter
+	{mso-style-name:amendfooter;
+	margin:0in;
+	margin-bottom:.0001pt;
+	font-size:9.0pt;
+	font-family:"Times New Roman",serif;
+	font-weight:bold;}
+p.HangingSup, li.HangingSup, div.HangingSup
+	{mso-style-name:HangingSup;
+	margin-top:0in;
+	margin-right:0in;
+	margin-bottom:0in;
+	margin-left:.2in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	text-indent:-.2in;
+	line-height:120%;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	letter-spacing:.2pt;}
+p.HangingTableBottom, li.HangingTableBottom, div.HangingTableBottom
+	{mso-style-name:HangingTableBottom;
+	margin-top:0in;
+	margin-right:1.0in;
+	margin-bottom:0in;
+	margin-left:.8in;
+	margin-bottom:.0001pt;
+	text-indent:-.8in;
+	line-height:120%;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	letter-spacing:.2pt;}
+p.HangingTableTop, li.HangingTableTop, div.HangingTableTop
+	{mso-style-name:HangingTableTop;
+	margin-top:0in;
+	margin-right:.5in;
+	margin-bottom:0in;
+	margin-left:.8in;
+	margin-bottom:.0001pt;
+	text-indent:-.8in;
+	line-height:120%;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	letter-spacing:.2pt;}
+span.BalloonTextChar
+	{mso-style-name:"Balloon Text Char";
+	mso-style-link:"Balloon Text";
+	font-family:"Segoe UI",sans-serif;
+	letter-spacing:.2pt;}
+.MsoChpDefault
+	{font-size:10.0pt;}
+ /* Page Definitions */
+ @page WordSection1
+	{size:8.5in 14.0in;
+	margin:1.5in 1.0in 1.0in 1.0in;}
+div.WordSection1
+	{page:WordSection1;}
+@page WordSection2
+	{size:8.5in 14.0in;
+	margin:1.5in 113.75pt 1.0in 113.75pt;}
+div.WordSection2
+	{page:WordSection2;}
+@page WordSection3
+	{size:8.5in 14.0in;
+	margin:1.0in 1.75in 1.2in 2.0in;}
+div.WordSection3
+	{page:WordSection3;}
+-->
+</style>
+
+</head>
+
+<body lang=EN-US>
+
+<div class=WordSection1>
+
+<p class=bpuBill><a name=bpuFrontPg></a>SENATE, No. 1563 </p>
+
+<p class=bpuWpGraphic></p>
+
+<p class=bpuState>STATE OF NEW JERSEY</p>
+
+<p class=bpuLegislature>221st LEGISLATURE</p>
+
+<p class=bpuWpGraphic>  </p>
+
+<p class=bpuIntro>PRE-FILED FOR INTRODUCTION IN THE 2024 SESSION</p>
+
+<p class=bpuIntro>&nbsp;</p>
+
+</div>
+
+<span style='font-size:12.0pt;line-height:120%;font-family:"Times New Roman",serif'><br
+clear=all style='page-break-before:auto'>
+</span>
+
+<div class=WordSection2>
+
+<p class=bpuIntro>&nbsp;</p>
+
+<p class=bpuSponsor>Sponsored by:</p>
+
+<p class=bpuSponsor>Senator  SHIRLEY K. TURNER</p>
+
+<p class=bpuSponsor>District 15 (Hunterdon and Mercer)</p>
+
+<p class=bpuSponsor>&nbsp;</p>
+
+<p class=bpuSponsor>&nbsp;</p>
+
+<p class=bpuSponsor>&nbsp;</p>
+
+<p class=bpuSponsor>&nbsp;</p>
+
+<p class=bpuSponsor>SYNOPSIS</p>
+
+<p class=bpuNormText>     Revises “New Jersey Smoke-Free Air Act” to prohibit
+smoking at certain outdoor public places. </p>
+
+<p class=bpuNormText> </p>
+
+<p class=bpuSponsor>CURRENT VERSION OF TEXT </p>
+
+<p class=bpuNormText>     Introduced Pending Technical Review by Legislative Counsel.</p>
+
+<p class=bpuNormText>   </p>
+
+</div>
+
+<span style='font-size:10.0pt;font-family:"Times New Roman",serif'><br
+clear=all style='page-break-before:always'>
+</span>
+
+<div class=WordSection3>
+
+<p class=HangingAnAct style='line-height:150%'><span class=BillHead>An Act</span><span
+class=HangingAnActChar> concerning smoking at public places and amending
+P.L.2005, c.383 and </span>P.L.2018, c.64<span class=HangingAnActChar>.</span></p>
+
+<p class=MsoNormal style='line-height:150%'>&nbsp;</p>
+
+<p class=MsoNormal style='line-height:150%'>     <span class=BillHeading2>Be It
+Enacted </span><span class=BillLanguage>by the Senate and General Assembly of
+the State of New Jersey:</span></p>
+
+<p class=MsoNormal style='line-height:150%'>&nbsp;</p>
+
+<p class=MsoNormal style='line-height:150%'>     1.    Section 2 of P.L.2005,
+c.383 (C.26:3D-56) is amended to read as follows:    </p>
+
+<p class=MsoNormal style='line-height:150%'>     2.    The Legislature finds
+and declares that: </p>
+
+<p class=MsoNormal style='line-height:150%'>     a.     Tobacco is the leading
+cause of preventable disease and death in the State and the nation;</p>
+
+<p class=MsoNormal style='line-height:150%'>     b.    Tobacco smoke
+constitutes a substantial health hazard to the nonsmoking majority of the
+public; </p>
+
+<p class=MsoNormal style='line-height:150%'>     c.     Electronic smoking
+devices have not been approved as to safety and efficacy by the federal Food
+and Drug Administration, and their use may pose a health risk to persons
+exposed to their smoke or vapor because of a known irritant contained therein
+and other substances that may, upon evaluation by that agency, be identified as
+potentially toxic to those inhaling the smoke or vapor;</p>
+
+<p class=MsoNormal style='line-height:150%'>     d.    The separation of
+smoking and nonsmoking areas in indoor public places and workplaces does not
+eliminate the hazard to nonsmokers if these areas share a common ventilation
+system; </p>
+
+<p class=MsoNormal style='line-height:150%'>     e.     The prohibition of
+smoking at <u>outdoor</u> public <u>places, including</u> parks and beaches<u>,</u>
+would better preserve and maintain the natural assets of this State by reducing
+litter and increasing fire safety in those areas, while lessening exposure to
+secondhand tobacco smoke and providing for a more pleasant <b><span
+style='font-family:"Albertus Extra Bold",sans-serif'>[</span></b>park or beach<b><span
+style='font-family:"Albertus Extra Bold",sans-serif'>]</span></b> <u>outdoor</u>
+experience for the public; and </p>
+
+<p class=MsoNormal style='line-height:150%'>     f.     Therefore, subject to
+certain specified exceptions, it is clearly in the public interest to prohibit
+the smoking of tobacco products and the use of electronic smoking devices in
+all enclosed indoor places of public access and workplaces and at all <u>outdoor</u>
+public <b><span style='font-family:"Albertus Extra Bold",sans-serif'>[</span></b>parks
+and beaches<b><span style='font-family:"Albertus Extra Bold",sans-serif'>]</span></b>
+<u>places</u>.</p>
+
+<p class=MsoNormal style='line-height:150%'>(cf: P.L.2018, c.64, s.1)</p>
+
+<p class=MsoNormal style='line-height:150%'>&nbsp;</p>
+
+<p class=MsoNormal style='line-height:150%'>     2.    Section 3 of P.L.2005,
+c.383 (C.26:3D-57) is amended to read as follows:</p>
+
+<p class=MsoNormal style='line-height:150%'>     3.    As used in this act:</p>
+
+<p class=MsoNormal style='line-height:150%'>     &quot;Bar&quot; means a
+business establishment or any portion of a nonprofit entity, which is devoted
+to the selling and serving of alcoholic beverages for consumption by the
+public, guests, patrons or members on the premises and in which the serving of
+food, if served at all, is only incidental to the sale or consumption of such beverages.</p>
+
+<p class=MsoNormal style='line-height:150%'>     &quot;Cigar bar&quot; means
+any bar, or area within a bar, designated </p>
+
+<p class=MsoNormal style='line-height:150%'>specifically for the smoking of
+tobacco products, purchased on the premises or elsewhere; except that a cigar
+bar that is in an area within a bar shall be an area enclosed by solid walls or
+windows, a ceiling and a solid door and equipped with a ventilation system
+which is separately exhausted from the nonsmoking areas of the bar so that air
+from the smoking area is not recirculated to the nonsmoking areas and smoke is
+not backstreamed into the nonsmoking areas.</p>
+
+<p class=MsoNormal style='line-height:150%'>     &quot;Cigar lounge&quot; means
+any establishment, or area within an establishment, designated specifically for
+the smoking of tobacco products, purchased on the premises or elsewhere; except
+that a cigar lounge that is in an area within an establishment shall be an area
+enclosed by solid walls or windows, a ceiling and a solid door and equipped
+with a ventilation system which is separately exhausted from the nonsmoking
+areas of the establishment so that air from the smoking area is not
+recirculated to the nonsmoking areas and smoke is not backstreamed into the
+nonsmoking areas.</p>
+
+<p class=MsoNormal style='line-height:150%'>     &quot;Electronic smoking
+device&quot; means an electronic device that can be used to deliver nicotine or
+other substances to the person inhaling from the device, including, but not
+limited to, an electronic cigarette, cigar, cigarillo, or pipe.</p>
+
+<p class=MsoNormal style='line-height:150%'>     &quot;Indoor public
+place&quot; means a structurally enclosed place of business, commerce or other
+service-related activity, whether publicly or privately owned or operated on a
+for-profit or nonprofit basis, which is generally accessible to the public, including,
+but not limited to:  a commercial or other office building; office or building
+owned, leased or rented by the State or by a county or municipal government;
+public and nonpublic elementary or secondary school building; board of
+education building; theater or concert hall; public library; museum or art
+gallery; bar; restaurant or other establishment where the principal business is
+the sale of food for consumption on the premises, including the bar area of the
+establishment; garage or parking facility; any public conveyance operated on
+land or water, or in the air, and passenger waiting rooms and platform areas in
+any stations or terminals thereof; health care facility licensed pursuant to
+P.L.1971, c.136 (C.26:2H-1 et seq.); patient waiting room of the office of a
+health care provider licensed pursuant to Title 45 of the Revised Statutes;
+child care center licensed pursuant to P.L.1983, c.492 (C.30:5B-1 et seq.);
+race track facility; facility used for the holding of sporting events;
+ambulatory recreational facility; shopping mall or retail store; hotel, motel
+or other lodging establishment; apartment building lobby or other public area
+in an otherwise private building; or a passenger elevator in a building other
+than a single-family dwelling.</p>
+
+<p class=MsoNormal style='line-height:150%'>     &quot;Person having control of
+an indoor public place or workplace&quot; means the owner or operator of a
+commercial or other office building or other indoor public place from whom a
+workplace or space within the building or indoor public place is leased.</p>
+
+<p class=MsoNormal style='line-height:150%'>     &quot;Person having control of
+<b><span style='font-family:"Albertus Extra Bold",sans-serif'>[</span></b>a<b><span
+style='font-family:"Albertus Extra Bold",sans-serif'>]</span></b> <u>an outdoor</u>
+public <b><span style='font-family:"Albertus Extra Bold",sans-serif'>[</span></b>park
+or beach<b><span style='font-family:"Albertus Extra Bold",sans-serif'>] </span></b><u>place</u>&quot;
+means the person having supervisory authority over <b><span style='font-family:
+"Albertus Extra Bold",sans-serif'>[</span></b>a<b><span style='font-family:
+"Albertus Extra Bold",sans-serif'>]</span></b> <u>an outdoor</u> public <b><span
+style='font-family:"Albertus Extra Bold",sans-serif'>[</span></b>park or beach<b><span
+style='font-family:"Albertus Extra Bold",sans-serif'>] </span></b><u>place</u>
+or that person's designee, as applicable.</p>
+
+<p class=MsoNormal style='line-height:150%'>     <u>“Outdoor public place”
+means an outdoor area within any of the following places, whether publicly or
+privately owned or operated on a for-profit or nonprofit basis: a race track
+facility, facility used for the holding of sporting events, ambulatory
+recreational facility, or amusement park. “Outdoor public place” also means any
+State, county, or municipal-owned or leased park, forest, beach, boardwalk,
+recreational area, marina, historic site, burial site, natural area, or other
+State-owned or leased land, water, or facility administered by the Department
+of Environmental Protection, but not including a wildlife management area or
+reservoir land. An outdoor public place does not include a parking lot that is
+adjacent to but not part of its premises.</u></p>
+
+<p class=MsoNormal style='line-height:150%'>     <b><span style='font-family:
+"Albertus Extra Bold",sans-serif'>[</span></b>&quot;Public park or beach&quot;
+means a State park or forest, a county or municipal park, or a State, county,
+or municipal beach, but does not include any parking lot that is adjacent to,
+but outside of, the public park or beach.<b><span style='font-family:"Albertus Extra Bold",sans-serif'>]</span></b></p>
+
+<p class=MsoNormal style='line-height:150%'>     &quot;Smoking&quot; means the
+burning of, inhaling from, exhaling the smoke from, or the possession of a
+lighted cigar, cigarette, pipe or any other matter or substance which contains
+tobacco or any other matter that can be smoked, or the inhaling or exhaling of
+smoke or vapor from an electronic smoking device.</p>
+
+<p class=MsoNormal style='line-height:150%'>     &quot;State park or
+forest&quot; means any State owned or leased land, water or facility
+administered by the Department of Environmental Protection, including, but not
+limited to, a park, forest, recreational area, marina, historic site, burial
+site, or natural area, but not including a wildlife management area or
+reservoir land.</p>
+
+<p class=MsoNormal style='line-height:150%'>     &quot;Tobacco retail
+establishment&quot; means an establishment in which at least <b><span
+style='font-family:"Albertus Extra Bold",sans-serif'>[</span></b>5 %<b><span
+style='font-family:"Albertus Extra Bold",sans-serif'>]</span></b> <u>five
+percent</u> of retail business is the sale of tobacco products and accessories,
+and in which the sale of other products is merely incidental.</p>
+
+<p class=MsoNormal style='line-height:150%'>     &quot;Workplace&quot; means a
+structurally enclosed location or portion thereof at which a person performs
+any type of service or labor.</p>
+
+<p class=MsoNormal style='line-height:150%'>(cf: P.L.2018, c.64, s.2)</p>
+
+<p class=MsoNormal style='line-height:150%'>&nbsp;</p>
+
+<p class=MsoNormal style='line-height:150%'>     3.    Section 4 of P.L.2005,
+c.383 (C.26:3D-58) is amended to 38 read as follows:</p>
+
+<p class=MsoNormal style='line-height:150%'>     4.    a.  Smoking is
+prohibited at the following locations: an indoor public place, a workplace, <b><span
+style='font-family:"Albertus Extra Bold",sans-serif'>[</span></b>a<b><span
+style='font-family:"Albertus Extra Bold",sans-serif'>]</span></b> <u>an outdoor</u>
+public <b><span style='font-family:"Albertus Extra Bold",sans-serif'>[</span></b>park
+or beach<b><span style='font-family:"Albertus Extra Bold",sans-serif'>]</span></b>
+<u>place</u>, and the outdoor passenger pick-up and drop-off area of an airport
+that is not owned or operated by a federal or military authority, except as
+otherwise provided in this act.</p>
+
+<p class=MsoNormal style='line-height:150%'>     b.    Smoking is prohibited in
+any area of any building of, or on the grounds of, any public or nonpublic
+elementary or secondary school, regardless of whether the area is an indoor
+public place or is outdoors.</p>
+
+<p class=MsoNormal style='line-height:150%'>(cf: P.L.2019, c.496, s.1)</p>
+
+<p class=MsoNormal style='line-height:150%'>&nbsp;</p>
+
+<p class=MsoNormal style='line-height:150%'>     4.    Section 5 of P.L.2018,
+c.64 (C.26:3D-61.1) is amended to read as follow:  </p>
+
+<p class=MsoNormal style='line-height:150%'>     5.    The Department of
+Environmental Protection, a municipality, or a county in this State having
+jurisdiction over <b><span style='font-family:"Albertus Extra Bold",sans-serif'>[</span></b>a<b><span
+style='font-family:"Albertus Extra Bold",sans-serif'>]</span></b> <u>an outdoor</u>
+public <b><span style='font-family:"Albertus Extra Bold",sans-serif'>[</span></b>park
+or beach<b><span style='font-family:"Albertus Extra Bold",sans-serif'>]</span></b>
+<u>place</u> on which smoking is prohibited pursuant to this act, P.L.2018,
+c.64 (C.26:3D-61.1 et al.), may take measures to educate the public about the
+prohibitions and penalties herein established, to support smoke-free <b><span
+style='font-family:"Albertus Extra Bold",sans-serif'>[</span></b>parks and
+beaches<b><span style='font-family:"Albertus Extra Bold",sans-serif'>]</span></b>
+<u>outdoor public places</u>. The Department of Environmental Protection is
+directed to provide information and assistance to counties and municipalities,
+as determined appropriate by the Commissioner of Environmental Protection and
+within the limits of resources available to the department for this purpose, to
+support smoke-free <u>outdoor</u> public <b><span style='font-family:"Albertus Extra Bold",sans-serif'>[</span></b>parks
+and beaches<b><span style='font-family:"Albertus Extra Bold",sans-serif'>]</span></b>
+<u>places</u>.</p>
+
+<p class=MsoNormal style='line-height:150%'>(cf: P.L.2018, c.64, s.5)</p>
+
+<p class=MsoNormal style='line-height:150%'>&nbsp;</p>
+
+<p class=MsoNormal style='line-height:150%'>     5.    Section 8 of P.L.2005, c.383
+(C.26:3D-62) is amended to read as follows:</p>
+
+<p class=MsoNormal style='line-height:150%'>     8.    a.  The person having
+control of an indoor public place or workplace shall order any person smoking
+in violation of this act to comply with the provisions of this act.  A person,
+after being so ordered, who smokes in violation of this act is subject to a
+fine of not less than $250 for the first offense, $500 for the second offense
+and $1,000 for each subsequent offense.  A penalty shall be recovered in
+accordance with the provisions of subsections c. and d. of this section.</p>
+
+<p class=MsoNormal style='line-height:150%'>     b.    The Department of Health
+or the local board of health or the board, body, or officers exercising the
+functions of the local board of health according to law, upon written complaint
+or having reason to suspect that an indoor public place or workplace covered by
+the provisions of this act is or may be in violation of the provisions of this
+act, shall, by written notification, advise the person having control of the
+place accordingly, and order appropriate action to be taken.  A person
+receiving that notice who fails or refuses to comply with the order is subject
+to a fine of not less than $250 for the first offense, $500 for the second
+offense, and $1,000 for each subsequent offense.  In addition to the penalty
+provided herein, the court may order immediate compliance with the provisions
+of this act.</p>
+
+<p class=MsoNormal style='line-height:150%'>     c.     A penalty recovered
+under the provisions of this act shall be recovered by and in the name of the
+Commissioner of Health or by and in the name of the local board of health. 
+When the plaintiff is the Commissioner of Health, the penalty recovered shall
+be paid by the commissioner into the treasury of the State.  When the plaintiff
+is a local board of health, the penalty recovered shall be paid by the local
+board into the treasury of the municipality where the violation occurred.</p>
+
+<p class=MsoNormal style='line-height:150%'>     d.    The Superior Court or a
+municipal court shall have jurisdiction over proceedings to enforce and collect
+any penalty imposed because of a violation of this act if the violation has
+occurred within the territorial jurisdiction of the court, except that the
+Superior Court shall have exclusive jurisdiction over violations that occur in
+an indoor public place or <b><span style='font-family:"Albertus Extra Bold",sans-serif'>[</span></b>a<b><span
+style='font-family:"Albertus Extra Bold",sans-serif'>]</span></b> <u>an outdoor</u>
+public <b><span style='font-family:"Albertus Extra Bold",sans-serif'>[</span></b>park
+or beach<b><span style='font-family:"Albertus Extra Bold",sans-serif'>]</span></b>
+<u>place</u> that may be issued against a State or local government entity
+pursuant to subsection b. of this section.  The proceedings shall be summary
+and in accordance with the &quot;Penalty Enforcement Law of 1999,&quot;
+P.L.1999, c.274 (C.2A:58-10 et seq.).  Process shall be in the nature of a
+summons and shall issue only at the suit of the Commissioner of Health, or the
+local board of health, as the case may be, as plaintiff.</p>
+
+<p class=MsoNormal style='line-height:150%'>     e.     The penalties provided
+in subsections a. and b. of this section shall be the only civil remedy for a
+violation of this act, and there shall be no private right of action against a
+party for failure to comply with the provisions of this act.</p>
+
+<p class=MsoNormal style='line-height:150%'>     f.     A penalty may be
+imposed and recovered for a violation at <b><span style='font-family:"Albertus Extra Bold",sans-serif'>[</span></b>a<b><span
+style='font-family:"Albertus Extra Bold",sans-serif'>]</span></b> <u>an outdoor</u>
+public <b><span style='font-family:"Albertus Extra Bold",sans-serif'>[</span></b>park
+or beach<b><span style='font-family:"Albertus Extra Bold",sans-serif'>]</span></b>
+<u>place</u> and, if so imposed and recovered, it shall be done in accordance
+with the provisions of this section, and shall involve the person having
+control of <b><span style='font-family:"Albertus Extra Bold",sans-serif'>[</span></b>a<b><span
+style='font-family:"Albertus Extra Bold",sans-serif'>]</span></b> <u>an outdoor</u>
+public <b><span style='font-family:"Albertus Extra Bold",sans-serif'>[</span></b>park
+or beach<b><span style='font-family:"Albertus Extra Bold",sans-serif'>]</span></b>
+<u>place</u>, the Department of Health or the local board of health or the
+board, body, or officers exercising the functions of the local board of health
+according to law, and the courts, as provided in this section, except that any
+penalty recovered for a violation at <b><span style='font-family:"Albertus Extra Bold",sans-serif'>[</span></b>a<b><span
+style='font-family:"Albertus Extra Bold",sans-serif'>]</span></b> <u>an outdoor</u>
+public <b><span style='font-family:"Albertus Extra Bold",sans-serif'>[</span></b>park
+or beach<b><span style='font-family:"Albertus Extra Bold",sans-serif'>]</span></b>
+<u>place</u> that is recovered by and in the name of the Commissioner of Health
+or by and in the name of the local board of health shall be paid 50 percent to
+the Treasury of the State and be dedicated to smoking cessation programs
+administered by the State Department of Health, and 50 percent shall be paid to
+the treasury of the municipality where the violation occurred.</p>
+
+<p class=MsoNormal style='line-height:150%'>(cf: P.L.2018, c.64, s.6)</p>
+
+<p class=MsoNormal style='line-height:150%'>&nbsp;</p>
+
+<p class=MsoNormal style='line-height:150%'>     6.    Section 9 of P.L.2005,
+c.383 (C.26:3D-63) is amended to 14 read as follows:</p>
+
+<p class=MsoNormal style='line-height:150%'>     9.    The provisions of this
+act shall supersede any other statute, municipal ordinance and rule or
+regulation adopted pursuant to law concerning smoking in an indoor public place
+or workplace or at <b><span style='font-family:"Albertus Extra Bold",sans-serif'>[</span></b>a<b><span
+style='font-family:"Albertus Extra Bold",sans-serif'>]</span></b> <u>an outdoor</u>
+public <b><span style='font-family:"Albertus Extra Bold",sans-serif'>[</span></b>park
+or beach<b><span style='font-family:"Albertus Extra Bold",sans-serif'>]</span></b>
+<u>place</u>, except where smoking is prohibited by municipal ordinance under
+authority of R.S.40:48-1 or 40:48-2, or by any other statute or regulation
+adopted pursuant to law for purposes of protecting life and property from fire
+or protecting public health, and except for those provisions of a municipal
+ordinance which provide restrictions on or prohibitions against smoking
+equivalent to, or greater than, those provided under this act.</p>
+
+<p class=MsoNormal style='line-height:150%'>(cf: P.L.2018, c.64, s.7)</p>
+
+<p class=MsoNormal style='line-height:150%'>&nbsp;</p>
+
+<p class=MsoNormal style='line-height:150%'>     7.    This act shall take
+effect immediately.</p>
+
+<p class=MsoNormal style='line-height:150%'>&nbsp;</p>
+
+<p class=MsoNormal style='line-height:150%'>&nbsp;</p>
+
+<p class=MsoNormal align=center style='text-align:center;line-height:150%'>STATEMENT</p>
+
+<p class=MsoNormal align=center style='text-align:center;line-height:150%'>&nbsp;</p>
+
+<p class=MsoNormal style='line-height:150%'>     This bill revises the “New
+Jersey Smoke-Free Air Act” to prohibit smoking at certain public places.  Under
+the revisions in the bill, smoking is to be prohibited in the following
+locations: race track facilities, facilities used for sporting events, ambulatory
+recreational facilities, amusement parks, recreational areas, marinas, historic
+sites, burial sites, natural areas, and boardwalks.</p>
+
+</div>
+
+</body>
+
+</html>

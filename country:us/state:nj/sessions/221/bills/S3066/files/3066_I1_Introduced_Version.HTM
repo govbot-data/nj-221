@@ -1,0 +1,818 @@
+<html>
+
+<head>
+<meta http-equiv=Content-Type content="text/html; charset=windows-1252">
+<meta name=Generator content="Microsoft Word 15 (filtered)">
+<title>S3066</title>
+<style>
+<!--
+ /* Font Definitions */
+ @font-face
+	{font-family:Wingdings;
+	panose-1:5 0 0 0 0 0 0 0 0 0;}
+@font-face
+	{font-family:"Cambria Math";
+	panose-1:2 4 5 3 5 4 6 3 2 4;}
+@font-face
+	{font-family:"Albertus Extra Bold";
+	panose-1:2 14 8 2 4 3 4 2 2 4;}
+@font-face
+	{font-family:Marlett;
+	panose-1:0 0 0 0 0 0 0 0 0 0;}
+@font-face
+	{font-family:Tahoma;
+	panose-1:2 11 6 4 3 5 4 4 2 4;}
+@font-face
+	{font-family:"Segoe UI";
+	panose-1:2 11 5 2 4 2 4 2 2 3;}
+ /* Style Definitions */
+ p.MsoNormal, li.MsoNormal, div.MsoNormal
+	{margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	line-height:120%;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	letter-spacing:.2pt;}
+p.MsoCommentText, li.MsoCommentText, div.MsoCommentText
+	{mso-style-link:"Comment Text Char";
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	font-size:10.0pt;
+	font-family:"Times New Roman",serif;
+	letter-spacing:.2pt;}
+p.MsoHeader, li.MsoHeader, div.MsoHeader
+	{margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;}
+p.MsoFooter, li.MsoFooter, div.MsoFooter
+	{margin:0in;
+	margin-bottom:.0001pt;
+	font-size:9.0pt;
+	font-family:"Times New Roman",serif;
+	font-weight:bold;}
+p.MsoBodyText, li.MsoBodyText, div.MsoBodyText
+	{mso-style-link:"Body Text Char";
+	margin-top:0in;
+	margin-right:0in;
+	margin-bottom:0in;
+	margin-left:7.95pt;
+	margin-bottom:.0001pt;
+	text-autospace:none;
+	font-size:11.0pt;
+	font-family:"Arial",sans-serif;
+	font-weight:bold;
+	text-decoration:underline;}
+p.MsoDocumentMap, li.MsoDocumentMap, div.MsoDocumentMap
+	{margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	background:navy;
+	font-size:12.0pt;
+	font-family:"Tahoma",sans-serif;}
+p.MsoCommentSubject, li.MsoCommentSubject, div.MsoCommentSubject
+	{mso-style-link:"Comment Subject Char";
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	font-size:10.0pt;
+	font-family:"Times New Roman",serif;
+	letter-spacing:.2pt;
+	font-weight:bold;}
+p.MsoAcetate, li.MsoAcetate, div.MsoAcetate
+	{mso-style-link:"Balloon Text Char";
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	font-size:9.0pt;
+	font-family:"Segoe UI",sans-serif;
+	letter-spacing:.2pt;}
+p.MsoListParagraph, li.MsoListParagraph, div.MsoListParagraph
+	{margin-top:0in;
+	margin-right:0in;
+	margin-bottom:0in;
+	margin-left:.5in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	line-height:120%;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	letter-spacing:.2pt;}
+p.MsoListParagraphCxSpFirst, li.MsoListParagraphCxSpFirst, div.MsoListParagraphCxSpFirst
+	{margin-top:0in;
+	margin-right:0in;
+	margin-bottom:0in;
+	margin-left:.5in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	line-height:120%;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	letter-spacing:.2pt;}
+p.MsoListParagraphCxSpMiddle, li.MsoListParagraphCxSpMiddle, div.MsoListParagraphCxSpMiddle
+	{margin-top:0in;
+	margin-right:0in;
+	margin-bottom:0in;
+	margin-left:.5in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	line-height:120%;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	letter-spacing:.2pt;}
+p.MsoListParagraphCxSpLast, li.MsoListParagraphCxSpLast, div.MsoListParagraphCxSpLast
+	{margin-top:0in;
+	margin-right:0in;
+	margin-bottom:0in;
+	margin-left:.5in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	line-height:120%;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	letter-spacing:.2pt;}
+span.11ptChar
+	{mso-style-name:11ptChar;
+	font-family:"Times New Roman",serif;}
+span.BillHead
+	{mso-style-name:BillHead;
+	font-family:"Times New Roman",serif;
+	font-variant:small-caps;
+	font-weight:bold;}
+span.BillHeading2
+	{mso-style-name:BillHeading2;
+	font-family:"Times New Roman",serif;
+	font-variant:small-caps;
+	font-weight:bold;}
+span.BillHeadUnBold
+	{mso-style-name:BillHeadUnBold;
+	font-family:"Times New Roman",serif;
+	font-variant:small-caps;}
+span.BillLanguage
+	{mso-style-name:BillLanguage;
+	font-family:"Times New Roman",serif;
+	font-style:italic;}
+p.bpuBill, li.bpuBill, div.bpuBill
+	{mso-style-name:bpuBill;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:center;
+	line-height:120%;
+	font-size:26.0pt;
+	font-family:"Times New Roman",serif;
+	font-weight:bold;}
+p.bpuHeadSpon, li.bpuHeadSpon, div.bpuHeadSpon
+	{mso-style-name:bpuHeadSpon;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:center;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;}
+span.bpuHeadSponChar
+	{mso-style-name:bpuHeadSponChar;
+	font-family:"Times New Roman",serif;
+	font-weight:bold;}
+p.bpuIntro, li.bpuIntro, div.bpuIntro
+	{mso-style-name:bpuIntro;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:center;
+	line-height:120%;
+	font-size:11.0pt;
+	font-family:"Times New Roman",serif;}
+p.bpuLegislature, li.bpuLegislature, div.bpuLegislature
+	{mso-style-name:bpuLegislature;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:center;
+	line-height:120%;
+	font-size:24.0pt;
+	font-family:"Times New Roman",serif;
+	font-weight:bold;}
+p.bpuNormText, li.bpuNormText, div.bpuNormText
+	{mso-style-name:bpuNormText;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	line-height:120%;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;}
+p.bpuReprint, li.bpuReprint, div.bpuReprint
+	{mso-style-name:bpuReprint;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:center;
+	line-height:120%;
+	font-size:22.0pt;
+	font-family:"Times New Roman",serif;
+	letter-spacing:.2pt;}
+p.bpuSponsor, li.bpuSponsor, div.bpuSponsor
+	{mso-style-name:bpuSponsor;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	line-height:120%;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	font-weight:bold;}
+p.bpuState, li.bpuState, div.bpuState
+	{mso-style-name:bpuState;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:center;
+	line-height:120%;
+	font-size:32.0pt;
+	font-family:"Arial",sans-serif;
+	font-weight:bold;}
+span.charMarlett
+	{mso-style-name:charMarlett;
+	font-family:Marlett;}
+p.ElevenPt, li.ElevenPt, div.ElevenPt
+	{mso-style-name:ElevenPt;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	font-size:11.0pt;
+	font-family:"Times New Roman",serif;}
+p.FronterPage, li.FronterPage, div.FronterPage
+	{mso-style-name:FronterPage;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	font-size:10.0pt;
+	font-family:"Times New Roman",serif;}
+p.FronterPage12pt, li.FronterPage12pt, div.FronterPage12pt
+	{mso-style-name:FronterPage12pt;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;}
+p.FronterPageBillHeading, li.FronterPageBillHeading, div.FronterPageBillHeading
+	{mso-style-name:FronterPageBillHeading;
+	margin-top:0in;
+	margin-right:0in;
+	margin-bottom:0in;
+	margin-left:.2in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	text-indent:-.2in;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	font-variant:small-caps;}
+p.FronterPageTBox2, li.FronterPageTBox2, div.FronterPageTBox2
+	{mso-style-name:FronterPageTBox2;
+	margin:0in;
+	margin-bottom:.0001pt;
+	font-size:10.0pt;
+	font-family:"Times New Roman",serif;}
+p.FronterPageTextBox, li.FronterPageTextBox, div.FronterPageTextBox
+	{mso-style-name:FronterPageTextBox;
+	margin:0in;
+	margin-bottom:.0001pt;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	font-weight:bold;}
+p.FronterSameAs, li.FronterSameAs, div.FronterSameAs
+	{mso-style-name:FronterSameAs;
+	margin:0in;
+	margin-bottom:.0001pt;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;}
+p.HangingAnAct, li.HangingAnAct, div.HangingAnAct
+	{mso-style-name:HangingAnAct;
+	mso-style-link:"HangingAnAct Char";
+	margin-top:0in;
+	margin-right:0in;
+	margin-bottom:0in;
+	margin-left:.2in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	text-indent:-.2in;
+	line-height:120%;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	letter-spacing:.2pt;}
+span.HangingAnActChar
+	{mso-style-name:"HangingAnAct Char";
+	mso-style-link:HangingAnAct;
+	letter-spacing:.2pt;}
+span.Para10pt
+	{mso-style-name:Para10pt;
+	font-family:"Times New Roman",serif;}
+p.Pg2Footer, li.Pg2Footer, div.Pg2Footer
+	{mso-style-name:Pg2Footer;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	font-size:8.0pt;
+	font-family:"Times New Roman",serif;
+	font-weight:bold;}
+p.StyleFronterPage11pt, li.StyleFronterPage11pt, div.StyleFronterPage11pt
+	{mso-style-name:"Style FronterPage + 11 pt";
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;}
+p.StyleFronterPageLoweredby3pt, li.StyleFronterPageLoweredby3pt, div.StyleFronterPageLoweredby3pt
+	{mso-style-name:"Style FronterPage + Lowered by  3 pt";
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	font-size:10.0pt;
+	font-family:"Times New Roman",serif;
+	position:relative;
+	top:3.0pt;}
+p.StyleFronterSameAsPatternSolid100White, li.StyleFronterSameAsPatternSolid100White, div.StyleFronterSameAsPatternSolid100White
+	{mso-style-name:"Style FronterSameAs + Pattern\: Solid \(100%\) \(White\)";
+	margin:0in;
+	margin-bottom:.0001pt;
+	background:white;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;}
+p.Style1, li.Style1, div.Style1
+	{mso-style-name:Style1;
+	margin-top:0in;
+	margin-right:0in;
+	margin-bottom:0in;
+	margin-left:.5in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	font-size:10.0pt;
+	font-family:"Times New Roman",serif;}
+span.Whereas
+	{mso-style-name:Whereas;
+	font-family:"Times New Roman",serif;
+	font-variant:small-caps;
+	font-weight:bold;}
+span.Style10pt
+	{mso-style-name:"Style 10 pt";
+	font-family:"Times New Roman",serif;}
+p.FronterPageNOCAPS, li.FronterPageNOCAPS, div.FronterPageNOCAPS
+	{mso-style-name:FronterPageNOCAPS;
+	margin-top:0in;
+	margin-right:0in;
+	margin-bottom:0in;
+	margin-left:.2in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;}
+p.bpuWpGraphic, li.bpuWpGraphic, div.bpuWpGraphic
+	{mso-style-name:bpuWpGraphic;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:center;
+	line-height:120%;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	letter-spacing:.2pt;}
+p.sponUdate, li.sponUdate, div.sponUdate
+	{mso-style-name:sponUdate;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:center;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	font-weight:bold;}
+span.fronterpagebillhead
+	{mso-style-name:fronterpagebillhead;
+	font-family:"Times New Roman",serif;
+	font-variant:small-caps;}
+p.FPHangingAnAct, li.FPHangingAnAct, div.FPHangingAnAct
+	{mso-style-name:FPHangingAnAct;
+	mso-style-link:"FPHangingAnAct Char";
+	margin-top:0in;
+	margin-right:0in;
+	margin-bottom:0in;
+	margin-left:.4in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	text-indent:-.2in;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	letter-spacing:.2pt;}
+span.FPHangingAnActChar
+	{mso-style-name:"FPHangingAnAct Char";
+	mso-style-link:FPHangingAnAct;
+	letter-spacing:.2pt;}
+span.LeftBrackt
+	{mso-style-name:LeftBrackt;
+	font-family:"Albertus Extra Bold",sans-serif;
+	font-weight:bold;}
+span.RightBrackt
+	{mso-style-name:RightBrackt;
+	font-family:"Albertus Extra Bold",sans-serif;
+	font-weight:bold;}
+span.BoldItal
+	{mso-style-name:BoldItal;
+	font-weight:bold;
+	font-style:italic;}
+p.HangingSup, li.HangingSup, div.HangingSup
+	{mso-style-name:HangingSup;
+	margin-top:0in;
+	margin-right:0in;
+	margin-bottom:0in;
+	margin-left:.2in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	text-indent:-.2in;
+	line-height:120%;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	letter-spacing:.2pt;}
+p.HangingTableBottom, li.HangingTableBottom, div.HangingTableBottom
+	{mso-style-name:HangingTableBottom;
+	margin-top:0in;
+	margin-right:1.0in;
+	margin-bottom:0in;
+	margin-left:.8in;
+	margin-bottom:.0001pt;
+	text-indent:-.8in;
+	line-height:120%;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	letter-spacing:.2pt;}
+p.HangingTableTop, li.HangingTableTop, div.HangingTableTop
+	{mso-style-name:HangingTableTop;
+	margin-top:0in;
+	margin-right:.5in;
+	margin-bottom:0in;
+	margin-left:.8in;
+	margin-bottom:.0001pt;
+	text-indent:-.8in;
+	line-height:120%;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	letter-spacing:.2pt;}
+span.BalloonTextChar
+	{mso-style-name:"Balloon Text Char";
+	mso-style-link:"Balloon Text";
+	font-family:"Segoe UI",sans-serif;
+	letter-spacing:.2pt;}
+span.BodyTextChar
+	{mso-style-name:"Body Text Char";
+	mso-style-link:"Body Text";
+	font-family:"Arial",sans-serif;
+	font-weight:bold;
+	text-decoration:underline;}
+span.CommentTextChar
+	{mso-style-name:"Comment Text Char";
+	mso-style-link:"Comment Text";
+	letter-spacing:.2pt;}
+span.CommentSubjectChar
+	{mso-style-name:"Comment Subject Char";
+	mso-style-link:"Comment Subject";
+	letter-spacing:.2pt;
+	font-weight:bold;}
+.MsoChpDefault
+	{font-size:10.0pt;}
+ /* Page Definitions */
+ @page WordSection1
+	{size:8.5in 14.0in;
+	margin:1.5in 1.0in 1.0in 1.0in;}
+div.WordSection1
+	{page:WordSection1;}
+@page WordSection2
+	{size:8.5in 14.0in;
+	margin:1.0in 113.75pt 1.0in 113.75pt;}
+div.WordSection2
+	{page:WordSection2;}
+@page WordSection3
+	{size:8.5in 14.0in;
+	margin:1.0in 1.75in 1.3in 2.0in;}
+div.WordSection3
+	{page:WordSection3;}
+ /* List Definitions */
+ ol
+	{margin-bottom:0in;}
+ul
+	{margin-bottom:0in;}
+-->
+</style>
+
+</head>
+
+<body lang=EN-US>
+
+<div class=WordSection1>
+
+<p class=bpuBill><a name=bpuFrontPg></a>SENATE, No. 3066 </p>
+
+<p class=bpuWpGraphic><b><span style='font-size:32.0pt;line-height:120%;
+font-family:"Arial",sans-serif;letter-spacing:0pt'>STATE OF NEW JERSEY</span></b></p>
+
+<p class=bpuLegislature>221st LEGISLATURE</p>
+
+<p class=bpuWpGraphic>  </p>
+
+<p class=bpuIntro>INTRODUCED APRIL 8, 2024</p>
+
+<p class=bpuIntro>&nbsp;</p>
+
+</div>
+
+<span style='font-size:11.0pt;line-height:120%;font-family:"Times New Roman",serif'><br
+clear=all style='page-break-before:auto'>
+</span>
+
+<div class=WordSection2>
+
+<p class=bpuIntro>&nbsp;</p>
+
+<p class=bpuSponsor>Sponsored by:</p>
+
+<p class=bpuSponsor>Senator  RAJ MUKHERJI</p>
+
+<p class=bpuSponsor>District 32 (Hudson)</p>
+
+<p class=bpuSponsor>Senator  BOB SMITH</p>
+
+<p class=bpuSponsor>District 17 (Middlesex and Somerset)</p>
+
+<p class=bpuSponsor>&nbsp;</p>
+
+<p class=bpuSponsor>&nbsp;</p>
+
+<p class=bpuSponsor>&nbsp;</p>
+
+<p class=bpuSponsor>&nbsp;</p>
+
+<p class=bpuSponsor>SYNOPSIS</p>
+
+<p class=bpuNormText>     The &quot;Healthy and Affordable Construction for
+Tomorrow Act.&quot; </p>
+
+<p class=bpuNormText>&nbsp;</p>
+
+<p class=bpuSponsor>CURRENT VERSION OF TEXT </p>
+
+<p class=bpuNormText>     As introduced.</p>
+
+<p class=bpuNormText>   </p>
+
+</div>
+
+<span style='font-size:12.0pt;line-height:120%;font-family:"Times New Roman",serif;
+letter-spacing:.2pt'><br clear=all style='page-break-before:always'>
+</span>
+
+<div class=WordSection3>
+
+<p class=HangingAnAct style='line-height:150%'><span class=BillHead>An Act</span><span
+class=HangingAnActChar> </span>concerning standards for certain emissions
+within newly constructed structures and supplementing P.L.1975, c.217
+(C.52:27D-119 et seq.).</p>
+
+<p class=MsoNormal style='line-height:150%'>&nbsp;</p>
+
+<p class=MsoNormal style='line-height:150%'>     <span class=BillHeading2>Be It
+Enacted </span><span class=BillLanguage>by the Senate and General Assembly of
+the State of New Jersey:</span></p>
+
+<p class=MsoNormal style='line-height:150%'>&nbsp;</p>
+
+<p class=MsoNormal style='line-height:150%'>     1.    P.L.    , c.   
+(C.        ) (pending before the Legislature as this bill) shall be known and
+may be cited as the &quot;Healthy and Affordable Construction for Tomorrow Act.&quot;</p>
+
+<p class=MsoNormal style='line-height:150%'>&nbsp;</p>
+
+<p class=MsoNormal style='line-height:150%'>     2.    As used in P.L.    ,
+c.    (C.        ) (pending before the Legislature as this bill):</p>
+
+<p class=MsoNormal style='line-height:150%'>     &quot;All-electric ready&quot;
+means a building or structure, project, or portion thereof, that contains
+electrical systems and designs that provide sufficient capacity for a future
+retrofit of a mixed-fuel building or structure to an all-electric building or
+structure, including sufficient space, drainage, electrical conductors or
+raceways, bus bar capacity, and overcurrent protective devices for such
+retrofit.  </p>
+
+<p class=MsoNormal style='line-height:150%'>     &quot;Qualifying substance&quot;
+means a substance that, when combusted, emits 25 kilograms or more of carbon
+dioxide per million British thermal units of energy, as determined by the
+United States Energy Information Administration.</p>
+
+<p class=MsoNormal style='line-height:150%'>&nbsp;</p>
+
+<p class=MsoNormal style='line-height:150%'>     3.    a.  Notwithstanding any other
+provision of law to the contrary, the Commissioner of Community Affairs shall
+amend the State Uniform Construction Code in accordance with the following
+requirements:</p>
+
+<p class=MsoNormal style='line-height:150%'>     (1)   On and after the first
+day of the 12th month next following the date of enactment of P.L.    , c.   
+(C.        ) (pending before the Legislature as this bill), the code shall
+prohibit the combustion of any qualifying substance in a new building or
+structure that is less than seven stories in height.</p>
+
+<p class=MsoNormal style='line-height:150%'>     (2)   On and after the first
+day of the 36th month next following the date of enactment of P.L.    , c.   
+(C.        ) (pending before the Legislature as this bill), the code shall
+prohibit the combustion of any qualifying substance in new buildings or
+structures, regardless of height.</p>
+
+<p class=MsoNormal style='line-height:150%'>     (3)   No enforcing agency
+shall issue a certificate of occupancy pursuant to section 15 of P.L.1975,
+c.217 (C.52:27D-133), following the effective date of the prohibitions in this subsection,
+unless the building or structure complies with the provisions of P.L.&nbsp;&nbsp;&nbsp;&nbsp;,&nbsp;c.&nbsp;&nbsp;&nbsp;&nbsp;(C.&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;)
+(pending before the Legislature as this bill).</p>
+
+<p class=MsoNormal style='line-height:150%'>     b.    (1)  Notwithstanding the
+provisions of subsection a. of this section, the code shall exempt:</p>
+
+<p class=MsoNormal style='line-height:150%'>     (a)   systems for emergency
+back-up power and standby power systems;</p>
+
+<p class=MsoNormal style='line-height:150%'>     (b)   emergency management
+facilities; and </p>
+
+<p class=MsoNormal style='line-height:150%'>     (c)   buildings or structures specifically
+designated for occupancy by a commercial food establishment.</p>
+
+<p class=MsoNormal style='line-height:150%'>     (2)   The code shall limit,
+for a building or structure that is granted an exemption pursuant to paragraph
+(1) of this subsection, the combustion of a qualifying substance to the system
+and areas of a building or structure for which compliance with subsection a. of
+this section is infeasible.  The code shall require, to the fullest extent
+feasible, that an area or service within the building or structure described in
+this paragraph be all-electric ready, where there exists the combustion of any qualifying
+substance.  </p>
+
+<p class=MsoNormal style='line-height:150%'>     (3)   Financial considerations
+shall not constitute a sufficient basis to determine physical or technical
+infeasibility.</p>
+
+<p class=MsoNormal style='line-height:150%'>     (4)   Exemptions provided by
+the code pursuant to paragraph (1) of this subsection shall be reviewed by the
+commissioner during each major code update cycle to determine whether the
+exemption remains necessary.</p>
+
+<p class=MsoNormal style='line-height:150%'>&nbsp;</p>
+
+<p class=MsoNormal style='line-height:150%'>     4.    On or before the first
+day of the 12th month next following the date of enactment of P.L.    , c.   
+(C.        ) (pending before the Legislature as this bill), the Commissioner of
+Community Affairs and the President of the New Jersey Board of Public Utilities
+shall submit a joint report to the Governor, and, pursuant to section 2 of P.L.1991,
+c.164 (C.52:14-19.1), to the Legislature, which shall contain information
+regarding what changes to electric rate designs, new or existing subsidy
+programs, statutes, rules, regulations, or policies are necessary since the
+date of enactment of P.L.    , c.    (C.        ) (pending before the
+Legislature as this bill).  </p>
+
+<p class=MsoNormal style='line-height:150%'>&nbsp;</p>
+
+<p class=MsoNormal style='line-height:150%'>     5.    Notwithstanding section
+5 of P.L.1983, c.496 (C.52:27D-123.1), any other provision of the &quot;State
+Uniform Construction Code Act,&quot; P.L.1975, c.217 (C.52:27D-119 et seq.), or
+regulations promulgated pursuant to the &quot;State Uniform Construction Code
+Act,&quot; P.L.1975, c.217 (C.52:27D-119 et seq.), nothing in P.L.&nbsp;&nbsp;&nbsp;&nbsp;,&nbsp;c.&nbsp;&nbsp;&nbsp;&nbsp;(C.&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;)
+(pending before the Legislature as this bill) shall be interpreted or otherwise
+construed as preempting a municipality<span style='letter-spacing:-.25pt'> </span>from<span
+style='letter-spacing:-.25pt'> </span>prohibiting<span style='letter-spacing:
+-.25pt'> </span>infrastructure,<span style='letter-spacing:-.25pt'> </span>building<span
+style='letter-spacing:-.25pt'> </span>systems,<span style='letter-spacing:-.25pt'>
+</span>or<span style='letter-spacing:-.25pt'> </span>equipment<span
+style='letter-spacing:-.25pt'> </span>that<span style='letter-spacing:-.25pt'> </span>uses<span
+style='letter-spacing:-.25pt'> </span>or combusts fossil fuels or any
+qualifying substances, or from prescribing standards that are more restrictive
+than P.L.    , c.    (C.        ) (pending before the Legislature as this bill)
+for infrastructure, building systems, or equipment that uses or combusts fossil
+fuels or any qualifying substance.  </p>
+
+<p class=MsoNormal style='line-height:150%'>&nbsp;</p>
+
+<p class=MsoNormal style='line-height:150%'>     6.    The commissioner shall,
+in accordance with the &quot;Administrative Procedure Act,&quot; P.L.1968,
+c.410 (C.52:14B-1 et seq.), adopt rules and regulations as necessary to
+implement the provisions of P.L.    , c.    (C.        ) (pending before the
+Legislature as this bill).</p>
+
+<p class=MsoNormal style='line-height:150%'>     7.    This act shall take
+effect on the first day of the third month next following the date of enactment,
+except that the commissioner may take anticipatory action necessary to
+effectuate the provisions of P.L.    , c.    (C.        ) (pending before the
+Legislature as this bill).  </p>
+
+<p class=MsoNormal style='line-height:150%'>&nbsp;</p>
+
+<p class=MsoNormal style='line-height:150%'>&nbsp;</p>
+
+<p class=MsoNormal align=center style='text-align:center;line-height:150%'>STATEMENT</p>
+
+<p class=MsoNormal style='line-height:150%'>&nbsp;</p>
+
+<p class=MsoNormal style='line-height:150%'>     This bill, known as the &quot;Healthy
+and Affordable Construction for Tomorrow Act,&quot; requires the Commissioner
+of Community Affairs (commissioner) to amend the State Uniform Construction
+Code (code) to prohibit the combustion of substances exceeding certain
+emissions levels of carbon dioxide in certain new buildings or structures.  </p>
+
+<p class=MsoNormal style='line-height:150%'>     In New Jersey, the
+electrification of buildings and structures protects the environment, reduces
+greenhouse gas emissions, significantly impacts indoor air quality, protects the
+public health, and creates substantial savings for New Jersey residents in
+utility costs.  Exposure to indoor air pollutants released by the combustion of
+natural gas and other similar substances can have severe, adverse effects on public
+health, including children.  These potential health effects which include:
+premature mortality, lung and breast cancer, asthma, brain and heart toxicity,
+sleep disorders, birth defects, and neurological disorders.  These effects are the
+highest for apartments due to smaller residence size, which disproportionately
+affects vulnerable, low-income renters in this State. </p>
+
+<p class=MsoNormal style='line-height:150%'>     Further, electrification
+lowers air pollution and reduces greenhouse gases, which are driving the
+current climate crisis.  Across the country, crop yields are dropping, fires
+are destroying vulnerable communities, and the planet is experiencing the
+warmest years on record.  Transitioning from natural gas and energy sources
+that significantly contribute to our current crisis is critical to ensure that
+the environment, and our communities, are protected for both present and future
+generations. </p>
+
+<p class=MsoNormal style='line-height:150%'>     In addition to severe health
+risks and crippling danger to our environment associated with the use of
+natural gas, electrification creates substantial savings for New Jersey residents,
+who could save up to 41 percent for utilities, while gas rates are expected to
+rise 35 percent by 2030.  Further, not only is it less expensive to build homes
+with high energy efficiency mechanicals and appliances, across the country on
+clothes dryers alone, Americans could save more than $1.5 billion each year in
+utility costs if certain electric appliances were utilized instead of natural
+gas.  </p>
+
+<p class=MsoNormal style='line-height:150%'>     Therefore, it is necessary to reduce
+New Jersey’s reliance on natural gas that causes severe health effects and cripples
+the environment, in order to protect the public health and our planet, reduce
+greenhouse gas emissions, create substantial savings for New Jersey residents
+on utility costs, and foster the electrification of new buildings and
+structures.  </p>
+
+<p class=MsoNormal style='line-height:150%'>     The bill prohibits, in any new
+building or structure of less than seven stories, the combustion of any
+qualifying substance beginning 12 months after the bill’s enactment.  The bill
+extends this prohibition to include all new buildings or structures, regardless
+of height, beginning 36 months after the date of enactment.  These prohibitions
+are subject to exceptions provided in the bill.  The bill defines the term &quot;qualifying
+substance&quot; to mean a substance that, when combusted, emits 25 kilograms or
+more of carbon dioxide per million British thermal units of energy, as
+determined by the United States Energy Information Administration.</p>
+
+<p class=MsoNormal style='line-height:150%'>     Following the applicable date
+of the requirements set forth in the bill, the bill prohibits the issuance of a
+certificate of occupancy for any noncompliant building or structure.</p>
+
+<p class=MsoNormal style='line-height:150%'>     The bill requires the code to
+provide exemptions from the requirements of the bill for:</p>
+
+<p class=MsoNormal style='line-height:150%'>     (1)  systems for emergency
+back-up power and standby power systems; </p>
+
+<p class=MsoNormal style='line-height:150%'>     (2)  emergency management
+facilities; and </p>
+
+<p class=MsoNormal style='line-height:150%'>     (3)  buildings or structures
+specifically designated for occupancy by a commercial food establishment.</p>
+
+<p class=MsoNormal style='line-height:150%'>     The code is required to limit,
+where an exemption is provided, the combustion of a qualifying substance to the
+system and areas of a building or structure for which compliance with the
+requirements is infeasible.  The code is also to require to the fullest extent
+feasible, that an area or service within the building or structure, where there
+exists the combustion of any qualifying substance, be all-electric ready, as
+defined in the bill.</p>
+
+<p class=MsoNormal style='line-height:150%'>     The bill provides that
+financial considerations are not to constitute a sufficient basis to determine
+physical or technical infeasibility, and exemptions granted by the code are to
+be reviewed by the commissioner during each major code update cycle to
+determine whether the exemption remains necessary.  The bill also provides that
+nothing in the bill is to be construed or interpreted as preempting a
+municipality from prohibiting infrastructure, building systems, or equipment
+that uses or combusts fossil fuels or any qualifying substances, or from
+prescribing standards that are more restrictive than the bill for
+infrastructure, building systems, or equipment that uses fossil fuels or any
+qualifying substances.</p>
+
+<p class=MsoNormal style='line-height:150%'>     The bill further requires the
+commissioner and the President of the New Jersey Board of Public Utilities to
+submit a joint report to the Governor and Legislature concerning what changes
+to electric rate designs, new or existing subsidy programs, statutes, rules,
+regulations, or policies are necessary since the date of enactment of the bill.<br
+clear=all style='page-break-before:always'>
+</p>
+
+<p class=MsoNormal style='line-height:150%'>     The bill is to take effect on
+the first day of the third month next following the date of enactment, except
+the commissioner is permitted to take anticipatory action necessary to
+effectuate the provisions of the bill.  </p>
+
+</div>
+
+</body>
+
+</html>

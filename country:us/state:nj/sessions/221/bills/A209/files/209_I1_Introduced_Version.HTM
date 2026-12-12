@@ -1,0 +1,844 @@
+<html>
+
+<head>
+<meta http-equiv=Content-Type content="text/html; charset=windows-1252">
+<meta name=Generator content="Microsoft Word 15 (filtered)">
+<title>A209</title>
+
+<style>
+<!--
+ /* Font Definitions */
+ @font-face
+	{font-family:"Cambria Math";
+	panose-1:2 4 5 3 5 4 6 3 2 4;}
+@font-face
+	{font-family:"Albertus Extra Bold";
+	panose-1:2 14 8 2 4 3 4 2 2 4;}
+@font-face
+	{font-family:Marlett;
+	panose-1:0 0 0 0 0 0 0 0 0 0;}
+@font-face
+	{font-family:Tahoma;
+	panose-1:2 11 6 4 3 5 4 4 2 4;}
+@font-face
+	{font-family:Times;
+	panose-1:2 2 6 3 6 4 5 2 3 4;}
+@font-face
+	{font-family:Albertus;
+	panose-1:0 0 0 0 0 0 0 0 0 0;}
+ /* Style Definitions */
+ p.MsoNormal, li.MsoNormal, div.MsoNormal
+	{margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	line-height:120%;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	letter-spacing:.2pt;}
+p.MsoHeader, li.MsoHeader, div.MsoHeader
+	{margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;}
+p.MsoFooter, li.MsoFooter, div.MsoFooter
+	{margin:0in;
+	margin-bottom:.0001pt;
+	font-size:9.0pt;
+	font-family:"Times New Roman",serif;
+	font-weight:bold;}
+p.MsoDocumentMap, li.MsoDocumentMap, div.MsoDocumentMap
+	{margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	background:navy;
+	font-size:12.0pt;
+	font-family:"Tahoma",sans-serif;}
+p.FronterPage, li.FronterPage, div.FronterPage
+	{mso-style-name:FronterPage;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	font-size:10.0pt;
+	font-family:"Times New Roman",serif;}
+span.Para10pt
+	{mso-style-name:Para10pt;
+	font-family:"Times New Roman",serif;}
+p.PrefileFronterTitle, li.PrefileFronterTitle, div.PrefileFronterTitle
+	{mso-style-name:PrefileFronterTitle;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:center;
+	font-size:17.0pt;
+	font-family:"Times New Roman",serif;
+	letter-spacing:.2pt;}
+p.StylePrefileFronterTitleLeft, li.StylePrefileFronterTitleLeft, div.StylePrefileFronterTitleLeft
+	{mso-style-name:"Style PrefileFronterTitle + Left";
+	margin-top:0in;
+	margin-right:-.2in;
+	margin-bottom:0in;
+	margin-left:0in;
+	margin-bottom:.0001pt;
+	font-size:17.0pt;
+	font-family:"Times New Roman",serif;
+	letter-spacing:.2pt;}
+span.BillHead
+	{mso-style-name:BillHead;
+	font-family:"Times New Roman",serif;
+	font-variant:small-caps;
+	font-weight:bold;}
+span.BillHeading2
+	{mso-style-name:BillHeading2;
+	font-family:"Times New Roman",serif;
+	font-variant:small-caps;
+	font-weight:bold;}
+span.BillLanguage
+	{mso-style-name:BillLanguage;
+	font-family:"Times New Roman",serif;
+	font-style:italic;}
+p.HangingAnAct, li.HangingAnAct, div.HangingAnAct
+	{mso-style-name:HangingAnAct;
+	mso-style-link:"HangingAnAct Char";
+	margin-top:0in;
+	margin-right:0in;
+	margin-bottom:0in;
+	margin-left:.2in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	text-indent:-.2in;
+	line-height:120%;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	letter-spacing:.2pt;}
+span.HangingAnActChar
+	{mso-style-name:"HangingAnAct Char";
+	mso-style-link:HangingAnAct;
+	letter-spacing:.2pt;}
+span.11ptChar
+	{mso-style-name:11ptChar;
+	font-family:"Times New Roman",serif;}
+span.BillHeadUnBold
+	{mso-style-name:BillHeadUnBold;
+	font-family:"Times New Roman",serif;
+	font-variant:small-caps;}
+p.bpuBill, li.bpuBill, div.bpuBill
+	{mso-style-name:bpuBill;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:center;
+	line-height:120%;
+	font-size:26.0pt;
+	font-family:"Times New Roman",serif;
+	font-weight:bold;}
+p.bpuHeadSpon, li.bpuHeadSpon, div.bpuHeadSpon
+	{mso-style-name:bpuHeadSpon;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:center;
+	line-height:120%;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;}
+span.bpuHeadSponChar
+	{mso-style-name:bpuHeadSponChar;
+	font-family:"Times New Roman",serif;
+	font-weight:bold;}
+p.bpuIntro, li.bpuIntro, div.bpuIntro
+	{mso-style-name:bpuIntro;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:center;
+	line-height:120%;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;}
+p.bpuLegislature, li.bpuLegislature, div.bpuLegislature
+	{mso-style-name:bpuLegislature;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:center;
+	line-height:120%;
+	font-size:24.0pt;
+	font-family:"Times New Roman",serif;
+	font-weight:bold;}
+p.bpuNormText, li.bpuNormText, div.bpuNormText
+	{mso-style-name:bpuNormText;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	line-height:120%;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;}
+p.bpuReprint, li.bpuReprint, div.bpuReprint
+	{mso-style-name:bpuReprint;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:center;
+	line-height:120%;
+	font-size:22.0pt;
+	font-family:"Times New Roman",serif;
+	letter-spacing:.2pt;}
+p.bpuSponsor, li.bpuSponsor, div.bpuSponsor
+	{mso-style-name:bpuSponsor;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	line-height:120%;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	font-weight:bold;}
+p.bpuState, li.bpuState, div.bpuState
+	{mso-style-name:bpuState;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:center;
+	line-height:120%;
+	font-size:32.0pt;
+	font-family:"Arial",sans-serif;
+	font-weight:bold;}
+span.charMarlett
+	{mso-style-name:charMarlett;
+	font-family:Marlett;}
+p.ElevenPt, li.ElevenPt, div.ElevenPt
+	{mso-style-name:ElevenPt;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	font-size:11.0pt;
+	font-family:"Times New Roman",serif;}
+p.FronterPage12pt, li.FronterPage12pt, div.FronterPage12pt
+	{mso-style-name:FronterPage12pt;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;}
+p.FronterPageBillHeading, li.FronterPageBillHeading, div.FronterPageBillHeading
+	{mso-style-name:FronterPageBillHeading;
+	margin-top:0in;
+	margin-right:0in;
+	margin-bottom:0in;
+	margin-left:.2in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	text-indent:-.2in;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	font-variant:small-caps;}
+p.FronterPageNOCAPS, li.FronterPageNOCAPS, div.FronterPageNOCAPS
+	{mso-style-name:FronterPageNOCAPS;
+	margin-top:0in;
+	margin-right:0in;
+	margin-bottom:0in;
+	margin-left:.2in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	text-indent:-.2in;
+	font-size:12.0pt;
+	font-family:"Times",serif;}
+p.FronterPageTBox2, li.FronterPageTBox2, div.FronterPageTBox2
+	{mso-style-name:FronterPageTBox2;
+	margin:0in;
+	margin-bottom:.0001pt;
+	font-size:10.0pt;
+	font-family:"Times New Roman",serif;}
+p.FronterPageTextBox, li.FronterPageTextBox, div.FronterPageTextBox
+	{mso-style-name:FronterPageTextBox;
+	margin:0in;
+	margin-bottom:.0001pt;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	font-weight:bold;}
+p.FronterSameAs, li.FronterSameAs, div.FronterSameAs
+	{mso-style-name:FronterSameAs;
+	margin:0in;
+	margin-bottom:.0001pt;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;}
+p.Pg2Footer, li.Pg2Footer, div.Pg2Footer
+	{mso-style-name:Pg2Footer;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	font-size:8.0pt;
+	font-family:"Times New Roman",serif;
+	font-weight:bold;}
+span.Style10pt
+	{mso-style-name:"Style 10 pt";
+	font-family:"Times New Roman",serif;}
+p.StyleFronterPage11pt, li.StyleFronterPage11pt, div.StyleFronterPage11pt
+	{mso-style-name:"Style FronterPage + 11 pt";
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;}
+p.StyleFronterPageLoweredby3pt, li.StyleFronterPageLoweredby3pt, div.StyleFronterPageLoweredby3pt
+	{mso-style-name:"Style FronterPage + Lowered by  3 pt";
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	font-size:10.0pt;
+	font-family:"Times New Roman",serif;
+	position:relative;
+	top:3.0pt;}
+p.StyleFronterSameAsPatternSolid100White, li.StyleFronterSameAsPatternSolid100White, div.StyleFronterSameAsPatternSolid100White
+	{mso-style-name:"Style FronterSameAs + Pattern\: Solid \(100%\) \(White\)";
+	margin:0in;
+	margin-bottom:.0001pt;
+	background:white;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;}
+p.Style1, li.Style1, div.Style1
+	{mso-style-name:Style1;
+	margin-top:0in;
+	margin-right:0in;
+	margin-bottom:0in;
+	margin-left:.5in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	font-size:10.0pt;
+	font-family:"Times New Roman",serif;}
+span.Whereas
+	{mso-style-name:Whereas;
+	font-family:"Times New Roman",serif;
+	font-variant:small-caps;
+	font-weight:bold;}
+p.bpuWpGraphic, li.bpuWpGraphic, div.bpuWpGraphic
+	{mso-style-name:bpuWpGraphic;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:center;
+	line-height:120%;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	letter-spacing:.2pt;}
+span.LeftBrackt
+	{mso-style-name:LeftBrackt;
+	font-family:"Albertus Extra Bold",sans-serif;
+	font-weight:bold;}
+span.RightBrackt
+	{mso-style-name:RightBrackt;
+	font-family:"Albertus Extra Bold",sans-serif;
+	font-weight:bold;}
+span.Superscript
+	{mso-style-name:Superscript;
+	font-family:"Albertus",sans-serif;
+	font-weight:bold;
+	vertical-align:super;}
+p.sponUdate, li.sponUdate, div.sponUdate
+	{mso-style-name:sponUdate;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:center;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	font-weight:bold;}
+span.BoldItal
+	{mso-style-name:BoldItal;
+	font-weight:bold;
+	font-style:italic;}
+p.amendfooter, li.amendfooter, div.amendfooter
+	{mso-style-name:amendfooter;
+	margin:0in;
+	margin-bottom:.0001pt;
+	font-size:9.0pt;
+	font-family:"Times New Roman",serif;
+	font-weight:bold;}
+p.HangingSup, li.HangingSup, div.HangingSup
+	{mso-style-name:HangingSup;
+	margin-top:0in;
+	margin-right:0in;
+	margin-bottom:0in;
+	margin-left:.2in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	text-indent:-.2in;
+	line-height:120%;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	letter-spacing:.2pt;}
+p.HangingTableBottom, li.HangingTableBottom, div.HangingTableBottom
+	{mso-style-name:HangingTableBottom;
+	margin-top:0in;
+	margin-right:1.0in;
+	margin-bottom:0in;
+	margin-left:.8in;
+	margin-bottom:.0001pt;
+	text-indent:-.8in;
+	line-height:120%;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	letter-spacing:.2pt;}
+p.HangingTableTop, li.HangingTableTop, div.HangingTableTop
+	{mso-style-name:HangingTableTop;
+	margin-top:0in;
+	margin-right:.5in;
+	margin-bottom:0in;
+	margin-left:.8in;
+	margin-bottom:.0001pt;
+	text-indent:-.8in;
+	line-height:120%;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	letter-spacing:.2pt;}
+.MsoChpDefault
+	{font-size:10.0pt;}
+ /* Page Definitions */
+ @page WordSection1
+	{size:8.5in 14.0in;
+	margin:1.5in 1.0in 1.0in 1.0in;}
+div.WordSection1
+	{page:WordSection1;}
+@page WordSection2
+	{size:8.5in 14.0in;
+	margin:1.5in 113.75pt 1.0in 113.75pt;}
+div.WordSection2
+	{page:WordSection2;}
+@page WordSection3
+	{size:8.5in 14.0in;
+	margin:1.0in 1.75in 1.2in 2.0in;}
+div.WordSection3
+	{page:WordSection3;}
+-->
+</style>
+
+</head>
+
+<body lang=EN-US>
+
+<div class=WordSection1>
+
+<p class=bpuBill><a name=bpuFrontPg></a>ASSEMBLY, No. 209 </p>
+
+<p class=bpuWpGraphic></p>
+
+<p class=bpuState>STATE OF NEW JERSEY</p>
+
+<p class=bpuLegislature>221st LEGISLATURE</p>
+
+<p class=bpuWpGraphic>  </p>
+
+<p class=bpuIntro>PRE-FILED FOR INTRODUCTION IN THE 2024 SESSION</p>
+
+<p class=bpuIntro>&nbsp;</p>
+
+</div>
+
+<span style='font-size:12.0pt;line-height:120%;font-family:"Times New Roman",serif'><br
+clear=all style='page-break-before:auto'>
+</span>
+
+<div class=WordSection2>
+
+<p class=bpuIntro>&nbsp;</p>
+
+<p class=bpuSponsor>Sponsored by:</p>
+
+<p class=bpuSponsor>Assemblyman  MICHAEL INGANAMORT</p>
+
+<p class=bpuSponsor>District 24 (Morris, Sussex and Warren)</p>
+
+<p class=bpuSponsor>Assemblywoman  DAWN FANTASIA</p>
+
+<p class=bpuSponsor>District 24 (Morris, Sussex and Warren)</p>
+
+<p class=bpuSponsor>&nbsp;</p>
+
+<p class=bpuSponsor>&nbsp;</p>
+
+<p class=bpuSponsor>&nbsp;</p>
+
+<p class=bpuSponsor>&nbsp;</p>
+
+<p class=bpuSponsor>SYNOPSIS</p>
+
+<p class=bpuNormText>     Requires public utilities and cable television
+companies to accommodate and relocate facilities when necessary for
+transportation infrastructure projects at direction of DOT. </p>
+
+<p class=bpuNormText>&nbsp;</p>
+
+<p class=bpuSponsor>CURRENT VERSION OF TEXT </p>
+
+<p class=bpuNormText>     Introduced Pending Technical Review by Legislative Counsel.</p>
+
+<p class=bpuNormText>   </p>
+
+</div>
+
+<span style='font-size:10.0pt;font-family:"Times New Roman",serif'><br
+clear=all style='page-break-before:always'>
+</span>
+
+<div class=WordSection3>
+
+<p class=HangingAnAct style='line-height:150%'><span class=BillHead>An Act</span><span
+class=HangingAnActChar> concerning the accommodation and relocation of certain
+public utility and cable television facilities for the purposes of transportation
+infrastructure projects and amending P.L.1983, c.283.</span></p>
+
+<p class=MsoNormal style='line-height:150%'>&nbsp;</p>
+
+<p class=MsoNormal style='line-height:150%'>     <span class=BillHeading2>Be It
+Enacted </span><span class=BillLanguage>by the Senate and General Assembly of
+the State of New Jersey:</span></p>
+
+<p class=MsoNormal style='line-height:150%'>&nbsp;</p>
+
+<p class=MsoNormal style='line-height:150%'>     1.    Section 1 of<span
+class=HangingAnActChar> P.L.1983, c.283 (C.</span>27:7-44.9) is amended to read
+as follows:</p>
+
+<p class=MsoNormal style='line-height:150%'>     1.    a. In addition to other
+powers conferred upon the Commissioner of Transportation by any other law and
+not in limitation thereof, the commissioner, in connection with the
+construction, reconstruction, maintenance or operation of any <b><span
+style='font-family:"Albertus Extra Bold",sans-serif'>[</span></b>highway<b><span
+style='font-family:"Albertus Extra Bold",sans-serif'>]</span></b> <u>infrastructure</u>
+project, may make reasonable regulations for the installation, construction,
+maintenance, repair, renewal, relocation and removal of <b><span
+style='font-family:"Albertus Extra Bold",sans-serif'>[</span></b>pipes, mains,
+conduits, cables, wires, towers, poles and other equipment and appliances,
+herein called &quot;facilities,&quot;<b><span style='font-family:"Albertus Extra Bold",sans-serif'>]</span></b>
+<u>facilities</u> of any <b><span style='font-family:"Albertus Extra Bold",sans-serif'>[</span></b>public<b><span
+style='font-family:"Albertus Extra Bold",sans-serif'>]</span></b> utility <u>company,</u>
+as defined in <b><span style='font-family:"Albertus Extra Bold",sans-serif'>[</span></b>R.S.48:2-13,
+and of any cable television company as defined in the &quot;Cable Television
+Act,&quot; P.L.1972, c.186 (C.48:5A-1 et seq.),<b><span style='font-family:
+"Albertus Extra Bold",sans-serif'>]</span></b> <u>subsection c. of this
+section, having been granted privileges by the State or any political
+subdivision thereof,</u> in, on, along, over or under any <b><span
+style='font-family:"Albertus Extra Bold",sans-serif'>[</span></b>highway<b><span
+style='font-family:"Albertus Extra Bold",sans-serif'>]</span></b> <u>infrastructure</u>
+project.  Whenever the commissioner determines that it is necessary that
+facilities which now are, or hereafter may be, located in, on, along, over or
+under any <b><span style='font-family:"Albertus Extra Bold",sans-serif'>[</span></b>highway<b><span
+style='font-family:"Albertus Extra Bold",sans-serif'>]</span></b> <u>infrastructure</u>
+project shall be relocated in the project or should be removed from the project,
+the <b><span style='font-family:"Albertus Extra Bold",sans-serif'>[</span></b>public<b><span
+style='font-family:"Albertus Extra Bold",sans-serif'>]</span></b> utility <b><span
+style='font-family:"Albertus Extra Bold",sans-serif'>[</span></b>or cable
+television<b><span style='font-family:"Albertus Extra Bold",sans-serif'>]</span></b>
+company owning or operating the facilities shall relocate or remove the same in
+accordance with the order of the commissioner.  The cost and expenses of such
+relocation or removal, including the cost of installing the facilities in a new
+location, or new locations, and the cost of any lands, or any rights or
+interests in lands, and any other rights acquired to accomplish the relocation
+or removal, shall be ascertained and paid by the commissioner as a part of the
+cost of the <u>infrastructure</u> project<u>, provided the utility company
+complies with all applicable federal and State statutes and regulations as they
+apply to the contracting for, and the cost reimbursement and accounting of, the
+accommodation of facilities within the highway right-of-way.  The department may
+audit all records associated with the reimbursement of facilities accommodation
+costs within three years of completion of the accommodation work and recover or
+deduct from future payments for any other infrastructure project requiring
+facilities</u></p>
+
+<p class=MsoNormal style='line-height:150%'><u>accommodation work, any
+non-allowable costs discovered through that audit</u>.  In the case of the
+relocation or removal of facilities, <b><span style='font-family:"Albertus Extra Bold",sans-serif'>[</span></b>as
+aforesaid,<b><span style='font-family:"Albertus Extra Bold",sans-serif'>]</span></b>
+the <b><span style='font-family:"Albertus Extra Bold",sans-serif'>[</span></b>public<b><span
+style='font-family:"Albertus Extra Bold",sans-serif'>]</span></b> utility <b><span
+style='font-family:"Albertus Extra Bold",sans-serif'>[</span></b>or cable
+television<b><span style='font-family:"Albertus Extra Bold",sans-serif'>]</span></b>
+company owning or operating the same, its successors or assigns may maintain
+and operate the facilities, with the necessary appurtenances, in the new
+location or new locations for as long a period, and upon the same terms and
+conditions, as it had the right to maintain and operate the facilities in the
+former location or locations. </p>
+
+<p class=MsoNormal style='line-height:150%'>     b.    <b><span
+style='font-family:"Albertus Extra Bold",sans-serif'>[</span></b>As used in
+this act, &quot;highway project,&quot; in addition to its ordinary meaning,
+means one which is administered and contracted for by the commissioner.</p>
+
+<p class=MsoNormal style='line-height:150%'>     c.<b><span style='font-family:
+"Albertus Extra Bold",sans-serif'>]</span></b> <u>For infrastructure projects
+undertaken by the department and financed with public funds wherein utility
+facilities will require accommodation, the accommodation work shall be done in
+accordance with a final infrastructure project work plan, utility accommodation
+plan, and construction schedule developed by the department, in consultation
+with the utility companies.  Costs associated with pre-engineering, field
+location testing, engineering design and review, and any costs attributable to
+the utility company from its delay in the relocation of its facilities, shall
+be paid by the utility company.</u></p>
+
+<p class=MsoNormal style='line-height:150%'>     <u>c.     As used in this act:</u></p>
+
+<p class=MsoNormal style='line-height:150%'><span style='color:black'>     <u>“Cable
+television company” shall have the same meaning as defined in section 3 of
+P.L.1972, c.186 (C.48:5A-3).  </u></span></p>
+
+<p class=MsoNormal style='line-height:150%'><span style='color:black'>     <u>“Contractor”
+means a person who is directly awarded and enters into a contract for services
+related to an infrastructure project by the department. </u></span></p>
+
+<p class=MsoNormal style='line-height:150%'><span style='color:black'>     <u>“Department”
+means the Department of Transportation.</u></span></p>
+
+<p class=MsoNormal style='line-height:150%'><span style='color:black'>     <u>“Draft
+infrastructure project work plan and construction schedule” means a draft of a
+plan and construction schedule for an infrastructure project being contemplated
+by the department, which shall include, but need not be limited to, the
+preliminary design and construction completion schedule anticipated for the
+infrastructure project.</u></span></p>
+
+<p class=MsoNormal style='line-height:150%'><span style='color:black'>     <u>“Facilities”
+means a utility company’s tracks, pipes, mains or laterals, conduits, access
+manholes or chambers, cables, wires, towers, poles, telecommunications
+equipment, data transmissions systems, or other equipment, appliances, or
+apparatus, but not including any railroad.</u></span></p>
+
+<p class=MsoNormal style='line-height:150%'><span style='color:black'>     <u>“Final
+infrastructure project work plan and construction schedule” means a plan and
+construction schedule for an infrastructure project that has been adopted by
+the department.  This shall include, at a minimum, the final design and construction
+completion schedule anticipated for the infrastructure project.</u></span></p>
+
+<p class=MsoNormal style='line-height:150%'><span style='color:black'>     <u>“Highway”
+means any road, street, highway, thoroughfare, bridge, tunnel, overpass,
+interchange, or right-of-way which is open to the use of the public for the
+purpose of vehicular travel and which is maintained, owned, controlled, or
+otherwise under the jurisdiction of the department.</u></span></p>
+
+<p class=MsoNormal style='line-height:150%'><span style='color:black'>     <u>“Highway
+project” means a project comprising the planning, acquisition, engineering,
+construction, reconstruction, repair, resurfacing, and rehabilitation of
+highways and the planning, acquisition, engineering, construction,
+reconstruction, repair, maintenance, and rehabilitation of public
+transportation projects or other transportation projects which the department
+may be authorized by law to undertake.</u></span></p>
+
+<p class=MsoNormal style='line-height:150%'><span style='color:black'>     <u>“Impact
+cost” means any direct or indirect cost resulting from any action or inaction
+by a utility company required by this section that prevents the department, a
+contractor, or both from timely proceeding with the construction and completion
+of an infrastructure project.  </u></span></p>
+
+<p class=MsoNormal style='line-height:150%'><span style='color:black'>     <u>“Infrastructure
+project” means any highway project, public transportation project,
+transportation project, or the construction, reconstruction, alteration,
+addition, physical betterment, or improvement of any other infrastructure
+within the department’s jurisdiction.</u><b> </b></span></p>
+
+<p class=MsoNormal style='line-height:150%'><span style='color:black'>     <u>“Project
+area” means the physical area in which an infrastructure project is located,
+including, but not limited to, a public right-of-way. </u></span></p>
+
+<p class=MsoNormal style='line-height:150%'><span style='color:black'>     <u>“Public
+highways” means public roads, streets, expressways, freeways, parkways,
+motorways and boulevards, including bridges, tunnels, overpasses, underpasses,
+interchanges, rest areas, express bus roadways, bus pullouts and turnarounds,
+park-ride facilities, traffic circles, grade separations, traffic control
+devices, the elimination or improvement of crossings of railroads and highways,
+whether at grade or not at grade, bicycle and pedestrian pathways and
+pedestrian and bicycle bridges traversing public highways and any facilities,
+equipment, property, rights of way, easements and interests therein needed for
+the construction, improvement, and maintenance of highways.</u></span></p>
+
+<p class=MsoNormal style='line-height:150%'><span style='color:black'>     <u>“Public
+transportation project” means, in connection with public transportation
+service, passenger stations, shelters and terminals, automobile parking
+facilities, ferries and ferry facilities, including capital projects for ferry
+terminals, approach roadways, pedestrian accommodations, parking, docks, and
+other necessary land-side improvements, ramps, track connections, signal
+systems, power systems, information and communication systems, roadbeds,
+transit lanes or rights of way, equipment storage, pedestrian walkways and
+bridges connecting to passenger stations and servicing facilities, bridges,
+grade crossings, rail cars, locomotives, motorbuses and other motor vehicles,
+maintenance and garage facilities, revenue handling equipment and any other
+equipment, facility or property useful for or related to the provision of
+public transportation service.</u></span></p>
+
+<p class=MsoNormal style='line-height:150%'><span style='color:black'>     <u>“Public
+utility” shall have the same meaning as defined in R.S.48:2-13.  </u></span></p>
+
+<p class=MsoNormal style='line-height:150%'><span style='color:black'>     <u>“Rights-of-way”
+means any right-of-way dedicated to public use, the jurisdiction over which is
+held by the department.</u></span></p>
+
+<p class=MsoNormal style='line-height:150%'><span style='color:black'>     <u>“Transportation
+project” means, in addition to public highways and public transportation
+projects, any equipment, facility or property useful or related to the
+provision of any ground, waterborne, or air transportation for the movement of
+people and goods, including rail freight infrastructure.</u></span></p>
+
+<p class=MsoNormal style='line-height:150%'><span style='color:black'>     <u>“Utility
+accommodation plan” means a plan that includes, but is not limited to: (1) an
+accurate description, characteristic, and location of all of the facilities in
+a project area; and (2) a written determination of all facilities that will
+have an impact on the infrastructure project, including whether the
+characteristic or location of the </u></span><u>facilities<span
+style='color:black'> will impact the productive cycle of construction activity
+on the infrastructure project or, in any manner, will prevent the department
+from proceeding in the construction and completion of the infrastructure
+project, and engineering plans showing the means by which the facilities shall
+be relocated or accommodated. </span></u><b><span style='color:black'> </span></b></p>
+
+<p class=MsoNormal style='line-height:150%'><span style='color:black'>     <u>“Utility
+accommodation work” means any work caused by, or resulting from, </u></span><u>facilities<span
+style='color:black'> within any project area, in the course of the design or
+performance of any infrastructure project.  This shall include, but need not be
+limited to, any work associated with any interference with construction,
+relocation, installation, support, or protection in place, or removal of
+facilities within a project area.</span></u></p>
+
+<p class=MsoNormal style='line-height:150%'><span style='color:black'>     <u>“Utility
+company” means any public utility or any cable television company, or both.</u></span></p>
+
+<p class=MsoNormal style='line-height:150%'><span style='color:black'>     <u>d.    (1)
+The department shall develop a draft infrastructure project work plan and
+construction schedule, in consultation with all utility companies doing
+business or located within the project area.</u>   </span></p>
+
+<p class=MsoNormal style='line-height:150%'><span style='color:black'>     <u>(2)   The
+department shall provide a copy of the draft infrastructure project work plan
+and construction schedule for a proposed infrastructure project to all utility
+companies doing business or located within the project area and request
+verification and information as to the extent of its facilities that exist
+within and adjacent to the project area.  Utility companies shall provide the
+verification and information related to its facilities in the project area to
+the department within 60 days of receipt of the request.  Failure to provide
+such verification and information within the given timeframe shall be
+considered to delay or interfere with the project work plan and a utility
+company shall be liable to the department for any impact costs incurred by the
+department as a result of these delays.  Verification and review costs incurred
+by a utility company shall be paid by the utility company.</u></span></p>
+
+<p class=MsoNormal style='line-height:150%'><span style='color:black'>     <u>(3)   If,
+upon final notice from the department, a utility company is advised that it
+will delay or prevent the department from proceeding with the design of the
+infrastructure project by a failure to provide necessary information or failure
+to respond to the department in a timely manner, a utility company shall be
+liable to the department for impact costs incurred as a result of the
+infrastructure project design delays.</u></span></p>
+
+<p class=MsoNormal style='line-height:150%'>     <u>e.     Based on the
+information provided pursuant to subsection d. of this section, the department
+shall prepare, in consultation with all utility companies within the project
+area, a final infrastructure project work plan and construction schedule and
+the utility accommodation plan.  Engineering design and review costs incurred
+by a utility company, in support of the development of the final infrastructure
+project work plan and construction schedule and the utility accommodation plan,
+shall be paid by the utility company.</u></p>
+
+<p class=MsoNormal style='line-height:150%'>     <u>f.     (1)  The department
+shall provide all utility companies within the project area a copy of the final
+infrastructure project work plan and construction schedule and the utility
+accommodation plan.  Responsibility for the relocation or accommodation of
+facilities  in the project area shall be assigned by the department, at its
+discretion, and identified in the final infrastructure project work plan.  </u></p>
+
+<p class=MsoNormal style='line-height:150%'>     <u>(2)   Within 30 days of
+receipt of the final infrastructure project work plan and construction schedule
+and the utility accommodation plan, a utility company within the project area
+shall provide the department acknowledgement of assignment of responsibility
+for the relocation or accommodation of their facility, as well as verification
+of acceptance of the final infrastructure project work plan and construction
+schedule and the utility accommodation plan.  Failure to provide such
+acknowledgement and verification within the given timeframe shall be considered
+to delay or interfere with the project work plan and the utility company shall
+be liable to the department for any impact costs incurred by the department as
+a result of these delays.  </u></p>
+
+<p class=MsoNormal style='line-height:150%'>     <u>g.    A utility company
+shall be responsible for any work it performs in accordance with the final infrastructure
+project work plan and construction schedule and the utility accommodation plan. 
+A utility company shall be liable to the department for any impact costs
+incurred by the department as a result of the failure of the utility company to
+complete the accommodation work in accordance with the final infrastructure
+project work plan and construction schedule and the utility accommodation plan. 
+<span style='color:black'>A utility company shall be liable to the contractor
+for any impact costs incurred by the contractor as a result of the failure of a
+utility company to complete the accommodation work in accordance with the </span>final
+infrastructure project work plan and construction schedule and the utility
+accommodation plan<span style='color:black'>.  The department shall not be
+liable to the contractor for any impact costs incurred by the contractor as a
+result of the failure of a utility company to complete the accommodation work
+in accordance with the </span>final infrastructure project work plan and construction
+schedule and the utility accommodation plan<span style='color:black'>.</span></u></p>
+
+<p class=MsoNormal style='line-height:150%'>     <u>h.    If the department
+determines that a utility company provided incorrect information regarding the
+location or type of its facilities, a utility company shall be liable to the
+department and the contractor for any impact costs incurred by the contractor
+as a result of the delays associated with the incorrect information.  The
+department shall not be liable to the contractor for any impact costs incurred
+by the contractor as a result of this delay.</u></p>
+
+<p class=MsoNormal style='line-height:150%'>     <u>i.</u>     The powers
+conferred upon the commissioner by this section also are conferred upon the
+governing body of any county having under its jurisdiction a limited access
+highway in the meaning of section 1 of P.L.1945, c.83 (C.27:7A-1) with respect
+to the construction, reconstruction, maintenance or operation of any highway
+project on that limited access highway. </p>
+
+<p class=MsoNormal style='line-height:150%'>(cf: P.L.1989, c.32, s.12)</p>
+
+<p class=MsoNormal style='line-height:150%'>&nbsp;</p>
+
+<p class=MsoNormal style='line-height:150%'><b>     </b>2.    This act shall
+take effect on the first day of the third month after enactment and shall apply
+to projects that are, or scheduled to be, bid 180 days after the effective date
+of this act, but shall not apply to projects for which engineering or
+construction agreements have been executed between the department and a utility
+company as of the effective date of this act.</p>
+
+<p class=MsoNormal style='line-height:150%'>&nbsp;</p>
+
+<p class=MsoNormal style='line-height:150%'>&nbsp;</p>
+
+<p class=MsoNormal align=center style='text-align:center;line-height:150%'>STATEMENT</p>
+
+<p class=MsoNormal style='line-height:150%'>&nbsp;</p>
+
+<p class=MsoNormal style='line-height:150%'>     This bill expands the current
+requirement that a public utility or a cable television company (collectively,
+“utility company”) accommodate and relocate facilities when necessary for
+transportation infrastructure projects, at the direction of the Department of
+Transportation (“department”).</p>
+
+<p class=MsoNormal style='line-height:150%'>     The bill defines facilities as
+<span style='color:black'>a utility company’s tracks, pipes, mains or laterals,
+conduits, access manholes or chambers, cables, wires, towers, poles,
+telecommunications equipment, data transmissions systems, or other equipment,
+appliances, or apparatus, but not including any railroad.</span></p>
+
+<p class=MsoNormal style='line-height:150%'>     The bill creates a process
+whereby the department and a utility company establish and assign
+responsibility for the relocation of utility facilities within the limits of
+construction projects.  The bill permits the department to manage utility
+relocations through its construction contract, and allows the department’s
+contractor to control the project’s construction schedule and the timing for
+utility<u> </u>facilities relocation work.  Where appropriate, the department
+may assign responsibility for the utility relocation to a utility company.  </p>
+
+<p class=MsoNormal style='line-height:150%'>     The bill’s provisions allow
+the department to hold a utility company liable for delaying the department or
+its contractor for failure to provide necessary data and support during the
+design process, or failure to relocate their facilities according to the
+construction schedule when the utility company accepts responsibility for
+relocating their facilities.  </p>
+
+<p class=MsoNormal style='line-height:150%'>     The bill maintains current
+practice by not requiring the utility company to pay relocation costs, but does
+require the utility company to pay for costs associated with pre-engineering,
+field location testing, engineering design and review, and any costs
+attributable to the utility company from its delay in the relocation of its
+facilities.</p>
+
+<p class=MsoNormal style='line-height:150%'>     Delays in relocating utility
+facilities typically delay other construction activities that are dependent on
+their relocation, thereby affecting the overall construction schedule. 
+Construction delays can increase material costs, which can increase over time,
+and labor costs as personnel must be retained on a construction project for a
+longer period of time.  Additionally, the general public may be inconvenienced
+by longer construction periods.  The bill is intended to considerably reduce
+delays and costs when a utility company’s facilities are not relocated in
+accordance with the construction schedule.</p>
+
+</div>
+
+</body>
+
+</html>

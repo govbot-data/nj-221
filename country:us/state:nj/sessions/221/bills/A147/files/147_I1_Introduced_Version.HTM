@@ -1,0 +1,841 @@
+<html>
+
+<head>
+<meta http-equiv=Content-Type content="text/html; charset=windows-1252">
+<meta name=Generator content="Microsoft Word 15 (filtered)">
+<title>A147</title>
+
+<style>
+<!--
+ /* Font Definitions */
+ @font-face
+	{font-family:"Cambria Math";
+	panose-1:2 4 5 3 5 4 6 3 2 4;}
+@font-face
+	{font-family:"Albertus Extra Bold";
+	panose-1:2 14 8 2 4 3 4 2 2 4;}
+@font-face
+	{font-family:Marlett;
+	panose-1:0 0 0 0 0 0 0 0 0 0;}
+@font-face
+	{font-family:Tahoma;
+	panose-1:2 11 6 4 3 5 4 4 2 4;}
+@font-face
+	{font-family:Times;
+	panose-1:2 2 6 3 6 4 5 2 3 4;}
+@font-face
+	{font-family:Albertus;
+	panose-1:0 0 0 0 0 0 0 0 0 0;}
+@font-face
+	{font-family:"Segoe UI";
+	panose-1:2 11 5 2 4 2 4 2 2 3;}
+ /* Style Definitions */
+ p.MsoNormal, li.MsoNormal, div.MsoNormal
+	{margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	line-height:120%;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	letter-spacing:.2pt;}
+p.MsoHeader, li.MsoHeader, div.MsoHeader
+	{margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;}
+p.MsoFooter, li.MsoFooter, div.MsoFooter
+	{margin:0in;
+	margin-bottom:.0001pt;
+	font-size:9.0pt;
+	font-family:"Times New Roman",serif;
+	font-weight:bold;}
+p.MsoDocumentMap, li.MsoDocumentMap, div.MsoDocumentMap
+	{margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	background:navy;
+	font-size:12.0pt;
+	font-family:"Tahoma",sans-serif;}
+p.MsoAcetate, li.MsoAcetate, div.MsoAcetate
+	{mso-style-link:"Balloon Text Char";
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	font-size:9.0pt;
+	font-family:"Segoe UI",sans-serif;
+	letter-spacing:.2pt;}
+p.FronterPage, li.FronterPage, div.FronterPage
+	{mso-style-name:FronterPage;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	font-size:10.0pt;
+	font-family:"Times New Roman",serif;}
+span.Para10pt
+	{mso-style-name:Para10pt;
+	font-family:"Times New Roman",serif;}
+p.PrefileFronterTitle, li.PrefileFronterTitle, div.PrefileFronterTitle
+	{mso-style-name:PrefileFronterTitle;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:center;
+	font-size:17.0pt;
+	font-family:"Times New Roman",serif;
+	letter-spacing:.2pt;}
+p.StylePrefileFronterTitleLeft, li.StylePrefileFronterTitleLeft, div.StylePrefileFronterTitleLeft
+	{mso-style-name:"Style PrefileFronterTitle + Left";
+	margin-top:0in;
+	margin-right:-.2in;
+	margin-bottom:0in;
+	margin-left:0in;
+	margin-bottom:.0001pt;
+	font-size:17.0pt;
+	font-family:"Times New Roman",serif;
+	letter-spacing:.2pt;}
+span.BillHead
+	{mso-style-name:BillHead;
+	font-family:"Times New Roman",serif;
+	font-variant:small-caps;
+	font-weight:bold;}
+span.BillHeading2
+	{mso-style-name:BillHeading2;
+	font-family:"Times New Roman",serif;
+	font-variant:small-caps;
+	font-weight:bold;}
+span.BillLanguage
+	{mso-style-name:BillLanguage;
+	font-family:"Times New Roman",serif;
+	font-style:italic;}
+p.HangingAnAct, li.HangingAnAct, div.HangingAnAct
+	{mso-style-name:HangingAnAct;
+	mso-style-link:"HangingAnAct Char";
+	margin-top:0in;
+	margin-right:0in;
+	margin-bottom:0in;
+	margin-left:.2in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	text-indent:-.2in;
+	line-height:120%;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	letter-spacing:.2pt;}
+span.HangingAnActChar
+	{mso-style-name:"HangingAnAct Char";
+	mso-style-link:HangingAnAct;
+	letter-spacing:.2pt;}
+span.11ptChar
+	{mso-style-name:11ptChar;
+	font-family:"Times New Roman",serif;}
+span.BillHeadUnBold
+	{mso-style-name:BillHeadUnBold;
+	font-family:"Times New Roman",serif;
+	font-variant:small-caps;}
+p.bpuBill, li.bpuBill, div.bpuBill
+	{mso-style-name:bpuBill;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:center;
+	line-height:120%;
+	font-size:26.0pt;
+	font-family:"Times New Roman",serif;
+	font-weight:bold;}
+p.bpuHeadSpon, li.bpuHeadSpon, div.bpuHeadSpon
+	{mso-style-name:bpuHeadSpon;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:center;
+	line-height:120%;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;}
+span.bpuHeadSponChar
+	{mso-style-name:bpuHeadSponChar;
+	font-family:"Times New Roman",serif;
+	font-weight:bold;}
+p.bpuIntro, li.bpuIntro, div.bpuIntro
+	{mso-style-name:bpuIntro;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:center;
+	line-height:120%;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;}
+p.bpuLegislature, li.bpuLegislature, div.bpuLegislature
+	{mso-style-name:bpuLegislature;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:center;
+	line-height:120%;
+	font-size:24.0pt;
+	font-family:"Times New Roman",serif;
+	font-weight:bold;}
+p.bpuNormText, li.bpuNormText, div.bpuNormText
+	{mso-style-name:bpuNormText;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	line-height:120%;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;}
+p.bpuReprint, li.bpuReprint, div.bpuReprint
+	{mso-style-name:bpuReprint;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:center;
+	line-height:120%;
+	font-size:22.0pt;
+	font-family:"Times New Roman",serif;
+	letter-spacing:.2pt;}
+p.bpuSponsor, li.bpuSponsor, div.bpuSponsor
+	{mso-style-name:bpuSponsor;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	line-height:120%;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	font-weight:bold;}
+p.bpuState, li.bpuState, div.bpuState
+	{mso-style-name:bpuState;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:center;
+	line-height:120%;
+	font-size:32.0pt;
+	font-family:"Arial",sans-serif;
+	font-weight:bold;}
+span.charMarlett
+	{mso-style-name:charMarlett;
+	font-family:Marlett;}
+p.ElevenPt, li.ElevenPt, div.ElevenPt
+	{mso-style-name:ElevenPt;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	font-size:11.0pt;
+	font-family:"Times New Roman",serif;}
+p.FronterPage12pt, li.FronterPage12pt, div.FronterPage12pt
+	{mso-style-name:FronterPage12pt;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;}
+p.FronterPageBillHeading, li.FronterPageBillHeading, div.FronterPageBillHeading
+	{mso-style-name:FronterPageBillHeading;
+	margin-top:0in;
+	margin-right:0in;
+	margin-bottom:0in;
+	margin-left:.2in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	text-indent:-.2in;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	font-variant:small-caps;}
+p.FronterPageNOCAPS, li.FronterPageNOCAPS, div.FronterPageNOCAPS
+	{mso-style-name:FronterPageNOCAPS;
+	margin-top:0in;
+	margin-right:0in;
+	margin-bottom:0in;
+	margin-left:.2in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	text-indent:-.2in;
+	font-size:12.0pt;
+	font-family:"Times",serif;}
+p.FronterPageTBox2, li.FronterPageTBox2, div.FronterPageTBox2
+	{mso-style-name:FronterPageTBox2;
+	margin:0in;
+	margin-bottom:.0001pt;
+	font-size:10.0pt;
+	font-family:"Times New Roman",serif;}
+p.FronterPageTextBox, li.FronterPageTextBox, div.FronterPageTextBox
+	{mso-style-name:FronterPageTextBox;
+	margin:0in;
+	margin-bottom:.0001pt;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	font-weight:bold;}
+p.FronterSameAs, li.FronterSameAs, div.FronterSameAs
+	{mso-style-name:FronterSameAs;
+	margin:0in;
+	margin-bottom:.0001pt;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;}
+p.Pg2Footer, li.Pg2Footer, div.Pg2Footer
+	{mso-style-name:Pg2Footer;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	font-size:8.0pt;
+	font-family:"Times New Roman",serif;
+	font-weight:bold;}
+span.Style10pt
+	{mso-style-name:"Style 10 pt";
+	font-family:"Times New Roman",serif;}
+p.StyleFronterPage11pt, li.StyleFronterPage11pt, div.StyleFronterPage11pt
+	{mso-style-name:"Style FronterPage + 11 pt";
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;}
+p.StyleFronterPageLoweredby3pt, li.StyleFronterPageLoweredby3pt, div.StyleFronterPageLoweredby3pt
+	{mso-style-name:"Style FronterPage + Lowered by  3 pt";
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	font-size:10.0pt;
+	font-family:"Times New Roman",serif;
+	position:relative;
+	top:3.0pt;}
+p.StyleFronterSameAsPatternSolid100White, li.StyleFronterSameAsPatternSolid100White, div.StyleFronterSameAsPatternSolid100White
+	{mso-style-name:"Style FronterSameAs + Pattern\: Solid \(100%\) \(White\)";
+	margin:0in;
+	margin-bottom:.0001pt;
+	background:white;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;}
+p.Style1, li.Style1, div.Style1
+	{mso-style-name:Style1;
+	margin-top:0in;
+	margin-right:0in;
+	margin-bottom:0in;
+	margin-left:.5in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	font-size:10.0pt;
+	font-family:"Times New Roman",serif;}
+span.Whereas
+	{mso-style-name:Whereas;
+	font-family:"Times New Roman",serif;
+	font-variant:small-caps;
+	font-weight:bold;}
+p.bpuWpGraphic, li.bpuWpGraphic, div.bpuWpGraphic
+	{mso-style-name:bpuWpGraphic;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:center;
+	line-height:120%;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	letter-spacing:.2pt;}
+span.LeftBrackt
+	{mso-style-name:LeftBrackt;
+	font-family:"Albertus Extra Bold",sans-serif;
+	font-weight:bold;}
+span.RightBrackt
+	{mso-style-name:RightBrackt;
+	font-family:"Albertus Extra Bold",sans-serif;
+	font-weight:bold;}
+span.Superscript
+	{mso-style-name:Superscript;
+	font-family:"Albertus",sans-serif;
+	font-weight:bold;
+	vertical-align:super;}
+p.sponUdate, li.sponUdate, div.sponUdate
+	{mso-style-name:sponUdate;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:center;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	font-weight:bold;}
+span.BoldItal
+	{mso-style-name:BoldItal;
+	font-weight:bold;
+	font-style:italic;}
+p.amendfooter, li.amendfooter, div.amendfooter
+	{mso-style-name:amendfooter;
+	margin:0in;
+	margin-bottom:.0001pt;
+	font-size:9.0pt;
+	font-family:"Times New Roman",serif;
+	font-weight:bold;}
+p.HangingSup, li.HangingSup, div.HangingSup
+	{mso-style-name:HangingSup;
+	margin-top:0in;
+	margin-right:0in;
+	margin-bottom:0in;
+	margin-left:.2in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	text-indent:-.2in;
+	line-height:120%;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	letter-spacing:.2pt;}
+p.HangingTableBottom, li.HangingTableBottom, div.HangingTableBottom
+	{mso-style-name:HangingTableBottom;
+	margin-top:0in;
+	margin-right:1.0in;
+	margin-bottom:0in;
+	margin-left:.8in;
+	margin-bottom:.0001pt;
+	text-indent:-.8in;
+	line-height:120%;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	letter-spacing:.2pt;}
+p.HangingTableTop, li.HangingTableTop, div.HangingTableTop
+	{mso-style-name:HangingTableTop;
+	margin-top:0in;
+	margin-right:.5in;
+	margin-bottom:0in;
+	margin-left:.8in;
+	margin-bottom:.0001pt;
+	text-indent:-.8in;
+	line-height:120%;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	letter-spacing:.2pt;}
+span.BalloonTextChar
+	{mso-style-name:"Balloon Text Char";
+	mso-style-link:"Balloon Text";
+	font-family:"Segoe UI",sans-serif;
+	letter-spacing:.2pt;}
+.MsoChpDefault
+	{font-size:10.0pt;}
+ /* Page Definitions */
+ @page WordSection1
+	{size:8.5in 14.0in;
+	margin:1.5in 1.0in 1.0in 1.0in;}
+div.WordSection1
+	{page:WordSection1;}
+@page WordSection2
+	{size:8.5in 14.0in;
+	margin:1.5in 113.75pt 1.0in 113.75pt;}
+div.WordSection2
+	{page:WordSection2;}
+@page WordSection3
+	{size:8.5in 14.0in;
+	margin:1.0in 1.75in 1.2in 2.0in;}
+div.WordSection3
+	{page:WordSection3;}
+-->
+</style>
+
+</head>
+
+<body lang=EN-US>
+
+<div class=WordSection1>
+
+<p class=bpuBill><a name=bpuFrontPg></a>ASSEMBLY, No. 147 </p>
+
+<p class=bpuWpGraphic></p>
+
+<p class=bpuState>STATE OF NEW JERSEY</p>
+
+<p class=bpuLegislature>221st LEGISLATURE</p>
+
+<p class=bpuWpGraphic>  </p>
+
+<p class=bpuIntro>PRE-FILED FOR INTRODUCTION IN THE 2024 SESSION</p>
+
+<p class=bpuIntro>&nbsp;</p>
+
+</div>
+
+<span style='font-size:12.0pt;line-height:120%;font-family:"Times New Roman",serif'><br
+clear=all style='page-break-before:auto'>
+</span>
+
+<div class=WordSection2>
+
+<p class=bpuIntro>&nbsp;</p>
+
+<p class=bpuSponsor>Sponsored by:</p>
+
+<p class=bpuSponsor>Assemblywoman  DAWN FANTASIA</p>
+
+<p class=bpuSponsor>District 24 (Morris, Sussex and Warren)</p>
+
+<p class=bpuSponsor>Assemblyman  MICHAEL INGANAMORT</p>
+
+<p class=bpuSponsor>District 24 (Morris, Sussex and Warren)</p>
+
+<p class=bpuSponsor>&nbsp;</p>
+
+<p class=bpuSponsor>Co-Sponsored by:</p>
+
+<p class=bpuSponsor>Assemblywoman Dunn</p>
+
+<p class=bpuSponsor>&nbsp;</p>
+
+<p class=bpuSponsor>&nbsp;</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=bpuSponsor>SYNOPSIS</p>
+
+<p class=bpuNormText>     Provides for direct property tax relief from
+Highlands Property Tax Stabilization Fund. </p>
+
+<p class=bpuNormText>&nbsp;</p>
+
+<p class=bpuSponsor>CURRENT VERSION OF TEXT </p>
+
+<p class=bpuNormText>     Introduced Pending Technical Review by Legislative
+Counsel.</p>
+
+<p class=bpuNormText>   </p>
+
+</div>
+
+<span style='font-size:10.0pt;font-family:"Times New Roman",serif'><br
+clear=all style='page-break-before:always'>
+</span>
+
+<div class=WordSection3>
+
+<p class=HangingAnAct style='line-height:150%'><span class=BillHead>An Act</span>
+concerning the Highlands Municipal Property Tax Stabilization program, and
+amending P.L.2004, c.120.</p>
+
+<p class=MsoNormal style='line-height:150%'>&nbsp;</p>
+
+<p class=MsoNormal style='line-height:150%'>     <span class=BillHeading2>Be It
+Enacted </span><span class=BillLanguage>by the Senate and General Assembly of
+the State of New Jersey:</span></p>
+
+<p class=MsoNormal style='line-height:150%'>&nbsp;</p>
+
+<p class=MsoNormal style='line-height:150%'>     1.    Section 21 of P.L.2004,
+c.120 (C.13:20-19) is amended to read as follows:</p>
+
+<p class=MsoNormal style='line-height:150%'>     21.  a.  There is created in
+the Department of the Treasury a special non-lapsing fund to be known as the
+&quot;Highlands Protection Fund.&quot;  The monies in the fund are dedicated
+and shall be used only to carry out the purposes enumerated in subsection b. of
+this section.  The fund shall be credited with all revenues collected and
+deposited in the fund pursuant to section 4 of P.L.1968, c.49 (C.46:15-8), all
+interest and other income received from the investment of monies in the fund,
+and any monies which, from time to time, may otherwise become available for the
+purposes of the fund.  Pending the use thereof pursuant to the provisions of
+subsection b. of this section, the monies deposited in the fund shall be held
+in interest-bearing accounts in public depositories, as defined pursuant to
+section 1 of P.L.1970, c.236 (C.17:9-41), and may be invested or reinvested in
+such securities as are approved by the State Treasurer.  Interest or other
+income earned on monies deposited into the fund shall be credited to the fund
+for use as set forth in subsection b. of this section for other monies in the
+fund.</p>
+
+<p class=MsoNormal style='line-height:150%'>     b.    Monies deposited in the
+&quot;Highlands Protection Fund&quot; shall be used only for:</p>
+
+<p class=MsoNormal style='line-height:150%'>     (1)   payments to the
+&quot;Highlands <b><span style='font-family:"Albertus Extra Bold",sans-serif'>[</span></b>Municipal<b><span
+style='font-family:"Albertus Extra Bold",sans-serif'>]</span></b> Property Tax
+Stabilization Fund&quot; established pursuant to subsection b. of section 19 of
+<b><span style='font-family:"Albertus Extra Bold",sans-serif'>[</span></b>this
+act<b><span style='font-family:"Albertus Extra Bold",sans-serif'>]</span></b> <u>P.L.2004,
+c.120 (C.54:1-85)</u> in such amounts as are necessary to provide property tax
+stabilization aid pursuant to that section;</p>
+
+<p class=MsoNormal style='line-height:150%'>     (2)   payments of watershed
+moratorium offset aid pursuant to section 1 of P.L.1999, c.225 (C.58:29-8);</p>
+
+<p class=MsoNormal style='line-height:150%'>     (3)   the making of grants by
+the Highlands Water Protection and Planning Council pursuant to sections 13 and
+18 of <b><span style='font-family:"Albertus Extra Bold",sans-serif'>[</span></b>this
+act<b><span style='font-family:"Albertus Extra Bold",sans-serif'>]</span></b> <u>P.L.2004,
+c.120 (C.13:20-13 and C.13:20-18)</u> ; and</p>
+
+<p class=MsoNormal style='line-height:150%'>     (4)   allocations to the
+Pinelands Property Tax Assistance Fund established pursuant to section 20 of <b><span
+style='font-family:"Albertus Extra Bold",sans-serif'>[</span></b>this act<b><span
+style='font-family:"Albertus Extra Bold",sans-serif'>]</span></b> <u>P.L.2004,
+c.120 (C.54:1-84)</u>.</p>
+
+<p class=MsoNormal style='line-height:150%'>(cf: P.L.2004, c.120, s.21)</p>
+
+<p class=MsoNormal style='line-height:150%'>&nbsp;</p>
+
+<p class=MsoNormal style='line-height:150%'>     2.    Section 19 of P.L.2004,
+c.120 (C.54:1-85) is amended to read as follows:</p>
+
+<p class=MsoNormal style='line-height:150%'>     19.  a.   (1)     There is
+established in the Department of the Treasury the &quot;Highlands <b><span
+style='font-family:"Albertus Extra Bold",sans-serif'>[</span></b>Municipal<b><span
+style='font-family:"Albertus Extra Bold",sans-serif'>]</span></b> Property Tax
+Stabilization Board,&quot; which shall consist of three members to be appointed
+by the Governor, who shall be recognized experts in the field of taxation. 
+Members of the board may also be members of the Highlands Water Protection and
+Planning Council established pursuant to section 4 of P.L.2004, c.120
+(C.13:20-4).</p>
+
+<p class=MsoNormal style='line-height:150%'>     (2)   Within 120 days after
+the date of enactment of P.L.2004, c.120 (C.13:20-1 et al.), the board, in
+consultation with the Highlands Water Protection and Planning Council, shall
+establish procedures for determining the valuation base of a qualified
+municipality, whether fiscal stress has been caused by the implementation of
+the &quot;Highlands Water Protection and Planning Act,&quot; P.L.2004, c.120
+(C.13:20-1 et al.) in a qualified municipality, and the amount due a qualified
+municipality to compensate for a decline in the aggregate true value of vacant
+land directly attributable to the implementation of the &quot;Highlands Water
+Protection and Planning Act.&quot;</p>
+
+<p class=MsoNormal style='line-height:150%'>     b.    The &quot;Highlands
+<b><span style='font-family:"Albertus Extra Bold",sans-serif'>[</span></b>Municipal<b><span
+style='font-family:"Albertus Extra Bold",sans-serif'>]</span></b> Property Tax
+Stabilization Fund&quot; is established in the General Fund as a special
+nonlapsing fund for the purpose of providing State aid to <u>property taxpayers
+in</u> qualified municipalities pursuant to this section.  There shall be
+credited each State fiscal year from the &quot;Highlands Protection Fund&quot;
+created pursuant to section 21 of P.L.2004, c.120 (C.13:20-19) to the Highlands
+<b><span style='font-family:"Albertus Extra Bold",sans-serif'>[</span></b>Municipal<b><span
+style='font-family:"Albertus Extra Bold",sans-serif'>]</span></b> Property Tax
+Stabilization Fund such sums as shall be necessary to provide State aid to <u>reduce
+property taxes to residents in</u> qualified municipalities pursuant to this
+section.  Every qualified municipality shall be eligible for a distribution
+from the fund pursuant to the provisions of this section.</p>
+
+<p class=MsoNormal style='line-height:150%'>     c.     The assessor of every
+qualified municipality shall certify to the county tax board on a form to be
+prescribed by the Director of the Division of Taxation in the Department of the
+Treasury, and on or before December 1 annually, a report of the assessed value
+of each parcel of vacant land in the base year and the change in the assessed
+value of each such parcel in the current tax year attributable to successful
+appeals of assessed values of vacant land to the county tax board pursuant to
+R.S.54:3-21 et seq. or attributable to a revaluation approved by the director
+and implemented or a reassessment approved by the county <u>tax</u> board <b><span
+style='font-family:"Albertus Extra Bold",sans-serif'>[</span></b>of taxation<b><span
+style='font-family:"Albertus Extra Bold",sans-serif'>]</span></b>.  If a
+judgment or an appeal is overturned or modified, upon a final judgment an
+appropriate adjustment shall be made by the director in the payment of the
+entitlement due next following the judgment.</p>
+
+<p class=MsoNormal style='line-height:150%'>     d.    (1)  Upon receipt of
+reports filed pursuant to subsection c. of this section and using procedures
+developed by the board pursuant to subsection a. of this section, the county
+tax board shall compute and certify to the director on or before December 20 of
+each year, in such manner as to identify for each qualified municipality the
+aggregate decline, if any, in the true value of vacant land, comparing the
+current tax year to the base year.  The aggregate changes so identified for
+each qualified municipality shall constitute its valuation base for purposes of
+this section.</p>
+
+<p class=MsoNormal style='line-height:150%'>     (2)   The Director of the
+Division of Taxation shall, on or before January 10 of each year, provide the
+board with all relevant information collected pursuant to the provisions of
+this section and any other information deemed necessary by the board to
+determine the valuation base.</p>
+
+<p class=MsoNormal style='line-height:150%'>     (3)   Upon receipt of the
+information, the board shall make a final determination on the valuation base
+of each qualified municipality; calculate the amount due <u>to compensate
+property taxpayers in</u> a qualified municipality, in accordance with the
+procedures developed pursuant to subsection a. of this section, <b><span
+style='font-family:"Albertus Extra Bold",sans-serif'>[</span></b>to compensate<b><span
+style='font-family:"Albertus Extra Bold",sans-serif'>]</span></b> for a
+decline, if any, by multiplying its valuation base by its tax rate; and certify
+to the director and the State Treasurer, on or before February 1 of each year,
+that amount to which each qualified municipality is entitled.</p>
+
+<p class=MsoNormal style='line-height:150%'>     e.     Upon receipt of the
+certification by the board, the State Treasurer shall certify to each qualified
+municipality, on or before February 15, its property tax stabilization amount <u>for
+the purposes of subsection f. of this section</u>.  A copy of the certified
+amounts shall be forwarded to the Director of the Division of Local Government
+Services in the Department of Community Affairs.</p>
+
+<p class=MsoNormal style='line-height:150%'>     f.     (1) <b><span
+style='font-family:"Albertus Extra Bold",sans-serif'>[</span></b>The State
+Treasurer, upon warrant of the Director of the Division of Budget and
+Accounting in the Department of the Treasury, shall pay to each qualified
+municipality its entitlement as State aid from the sums available in the
+&quot;Highlands Municipal Property Tax Stabilization Fund&quot; in two equal
+installments pursuant to a schedule prescribed by the Division of Local
+Government Services.<b><span style='font-family:"Albertus Extra Bold",sans-serif'>]</span></b> 
+<u>A Highlands Property Tax Stabilization Credit, paid from the sums available
+in the “Highlands Property Tax Stabilization Fund,” shall be applied to each
+real property line item each year as follows:</u></p>
+
+<p class=MsoNormal style='line-height:150%'>     <u>(a)   The Director of the
+Division of Taxation and the State Treasurer shall certify to each county tax board,
+the Director of the Division of Budget and Accounting, the Legislative Budget
+and Finance Officer, and the Senate President and the Speaker of the General
+Assembly, by May 1 of each year, the amount of Highlands Property Tax
+Stabilization Aid due to each county and taxing district for that tax year.</u></p>
+
+<p class=MsoNormal style='line-height:150%'>     <u>(b)   When the table of
+aggregates prepared pursuant to R.S.54:4-52 for each municipality is prepared,
+a tax credit rate shall be calculated using the calculation of total Highlands Property Tax Stabilization Aid divided by the total taxable value of all
+property.</u></p>
+
+<p class=MsoNormal style='line-height:150%'>     <u>(c)   The tax credit rate
+shall be multiplied by the taxable value for each taxable line item, the
+product of which shall be deducted from the total taxes due, before deductions,
+on each line item for the tax year.  The tax credit rate and amount of the Highlands Property Tax Stabilization Credit shall be displayed on the tax bill.</u></p>
+
+<p class=MsoNormal style='line-height:150%'>     <u>(d)   In the event that the
+tax credit rate is less than $0.005 per $100 of taxable value, the municipal
+chief financial officer shall reserve the funds until such time as the addition
+of subsequent tax credits exceed that threshold.</u></p>
+
+<p class=MsoNormal style='line-height:150%'>     <u>(e)   The State Treasurer also
+shall reimburse each qualified municipality and county tax board from the sums
+available in the &quot;Highlands Property Tax Stabilization Fund&quot; for any
+costs, including but not limited to attorney fees and personnel costs, incurred
+in conducting reassessments and revaluations, and in processing, administering,
+and defending successful and unsuccessful appeals of assessed values for vacant
+land in accordance with this section.</u></p>
+
+<p class=MsoNormal style='line-height:150%'>     (2)   If the amount available
+in the &quot;Highlands <b><span style='font-family:"Albertus Extra Bold",sans-serif'>[</span></b>Municipal<b><span
+style='font-family:"Albertus Extra Bold",sans-serif'>]</span></b> Property Tax
+Stabilization Fund&quot; in any year is insufficient to pay the full amount <b><span
+style='font-family:"Albertus Extra Bold",sans-serif'>[</span></b>to which each
+qualified municipality is entitled<b><span style='font-family:"Albertus Extra Bold",sans-serif'>]</span></b>
+<u>due</u> pursuant to this <b><span style='font-family:"Albertus Extra Bold",sans-serif'>[</span></b>section<b><span
+style='font-family:"Albertus Extra Bold",sans-serif'>]</span></b> <u>subsection</u>,
+the payments shall be made on a pro rata basis.</p>
+
+<p class=MsoNormal style='line-height:150%'>     (3)   <b><span
+style='font-family:"Albertus Extra Bold",sans-serif'>[</span></b>Notwithstanding
+any provisions of this section to the contrary, in the sixth, seventh, eighth,
+ninth, and tenth years of the State aid program created by this section, a
+qualified municipality shall be entitled to receive, respectively, 90%, 70%,
+50%, 30%, and 10% of the sum it otherwise would have been paid pursuant to this
+subsection, and thereafter the program shall expire.<b><span style='font-family:
+"Albertus Extra Bold",sans-serif'>]</span></b> <u>(Deleted by amendment,
+P.L.    , c.    ) (pending before the Legislature as this bill).</u></p>
+
+<p class=MsoNormal style='line-height:150%'>     g.    Any municipality
+receiving a certification from the State Treasurer pursuant to subsection e. of
+this section shall anticipate such sums in its annual budget or any amendments
+or supplements thereto as a direct offset to the amount to be raised by
+taxation.</p>
+
+<p class=MsoNormal style='line-height:150%'>     h.    The Director of the
+Division of Taxation in reviewing the reports filed pursuant to subsection c.
+of this section may make such changes therein as the director deems necessary
+to ensure that the reports accurately reflect the change in the assessed value of
+vacant land.</p>
+
+<p class=MsoNormal style='line-height:150%'>     i.     The Director of the
+Division of Local Government Services shall make such changes in the budget of
+any qualified municipality to ensure that all sums received pursuant to this
+section are utilized as a direct offset to the amount to be raised by taxation
+and shall make such changes therein as the director deems necessary to ensure
+that the offset occurs.</p>
+
+<p class=MsoNormal style='line-height:150%'>     j.     Any sum received by a
+qualified municipality pursuant to this section shall not be considered as an
+exception or exemption under P.L.1976, c.68 (C.40A:4-45.1 et seq.).</p>
+
+<p class=MsoNormal style='line-height:150%'>     k.    Notwithstanding the
+provisions of the &quot;Local Budget Law&quot;  (N.J.S.40A:4-1 et seq.), a
+qualified municipality which is due a property tax stabilization payment
+pursuant to this section may anticipate the amount of the entitlement in its
+annual budget for the year in which the payment is made.</p>
+
+<p class=MsoNormal style='line-height:150%'>     l.     The State Treasurer may
+deduct from the State aid a municipality would otherwise receive pursuant to
+this section an amount equivalent to that portion of any sums received by a municipality
+pursuant to section 1 of P.L.1999, c.225 (C.58:29-8) that the State Treasurer,
+in consultation with the Director of the Division of Local Government Services,
+determines to be duplicative of any State aid received pursuant to this
+section.</p>
+
+<p class=MsoNormal style='line-height:150%'>     m.   The Director of the
+Division of Taxation and the Director of the Division of Local Government
+Services shall each adopt, pursuant to the &quot;Administrative Procedure
+Act,&quot; P.L.1968, c.410 (C.52:14B-1 et seq.), such rules and regulations as
+may be necessary to implement the provisions of this section.</p>
+
+<p class=MsoNormal style='line-height:150%'>     n.    As used in this section:</p>
+
+<p class=MsoNormal style='line-height:150%'>     &quot;Base year&quot; means
+the calendar year 2003;</p>
+
+<p class=MsoNormal style='line-height:150%'>     &quot;Board&quot; means the Highlands
+<b><span style='font-family:"Albertus Extra Bold",sans-serif'>[</span></b>Municipal<b><span
+style='font-family:"Albertus Extra Bold",sans-serif'>]</span></b> Property Tax
+Stabilization Board established pursuant to subsection a. of this section;</p>
+
+<p class=MsoNormal style='line-height:150%'>     <u>&quot;County tax
+board&quot; means a county board of taxation;</u></p>
+
+<p class=MsoNormal style='line-height:150%'>     &quot;Current tax year&quot;
+means the most recent year for which a report is filed pursuant to subsection
+c. of this section;</p>
+
+<p class=MsoNormal style='line-height:150%'>     &quot;Highlands preservation
+area&quot; means the preservation area of the Highlands Region designated by
+subsection b. of section 7 of P.L.2004, c.120 (C.13:20-7);</p>
+
+<p class=MsoNormal style='line-height:150%'>     &quot;Qualified
+municipality&quot; means any municipality located wholly or partially in the
+Highlands preservation area <b><span style='font-family:"Albertus Extra Bold",sans-serif'>[</span></b>,
+provided however, that after the adoption of the Highlands regional master plan
+by the Highlands Water Protection and Planning Council pursuant to section 8 of
+P.L.2004, c.120 (C.13:20-8), qualified municipality shall mean only a
+municipality that has conformed its municipal master plan and development
+regulations to the Highlands regional master plan pursuant to section 14 of
+P.L.2004, c.120 (C.13:20-14)<b><span style='font-family:"Albertus Extra Bold",sans-serif'>]</span></b>;</p>
+
+<p class=MsoNormal style='line-height:150%'>     &quot;Tax rate&quot; means
+that portion of the effective property tax rate for the current tax year which
+reflects local taxes to be raised for district school purposes and local
+municipal purposes, calculated by dividing the total of column 12, section C by
+net valuation on which county taxes are apportioned in column 11, both as
+reflected in the Abstract of Ratables for the current tax year, and expressed
+as a rate per $100 of true value;</p>
+
+<p class=MsoNormal style='line-height:150%'>     &quot;True value of vacant
+land&quot; or &quot;true value&quot; means the aggregate assessed value of
+vacant land divided by the average ratio of assessed-to-true value of real
+property (commonly known as the equalization rate) promulgated by the Director
+of the Division of Taxation in the Department of the Treasury and published in
+the table of equalized valuation; and</p>
+
+<p class=MsoNormal style='line-height:150%'>     &quot;Valuation base&quot;
+means the change in the aggregate true value of vacant land directly
+attributable to the implementation of the  &quot;Highlands Water Protection and
+Planning Act,&quot; P.L.2004, c.120 (C.13:20-1 et al.) in a qualified
+municipality when comparing the current tax year to the base year.</p>
+
+<p class=MsoNormal style='line-height:150%'>     o.    <b><span
+style='font-family:"Albertus Extra Bold",sans-serif'>[</span></b>This section
+shall expire July 1 next following one year after the date the last State aid
+payment is made to a qualified municipality in the tenth year as provided
+pursuant to paragraph (3) of subsection f. of this section.<b><span
+style='font-family:"Albertus Extra Bold",sans-serif'>]</span></b> <u>(Deleted
+by amendment, P.L.&nbsp;&nbsp;&nbsp;&nbsp;,&nbsp;c.&nbsp;&nbsp;&nbsp;&nbsp;)&nbsp;(pending
+before the Legislature as this bill).</u></p>
+
+<p class=MsoNormal style='line-height:150%'>(cf: P.L.2004, c.120, s.19)</p>
+
+<p class=MsoNormal style='line-height:150%'>&nbsp;</p>
+
+<p class=MsoNormal style='line-height:150%'>     3.    This act shall take effect
+immediately.</p>
+
+<p class=MsoNormal style='line-height:150%'>&nbsp;</p>
+
+<p class=MsoNormal style='line-height:150%'>&nbsp;</p>
+
+<p class=MsoNormal align=center style='text-align:center;line-height:150%'>STATEMENT</p>
+
+<p class=MsoNormal style='line-height:150%'>&nbsp;</p>
+
+<p class=MsoNormal style='line-height:150%'>     This bill would revise the
+Highlands Property Tax Stabilization Program to require that the distribution
+of the stabilization aid reflect all elements of the property tax bill.  The
+bill would provide that the tax credit rate shall be multiplied by the taxable
+value for each taxable line item, the product of which shall be deducted from
+the total taxes due, before deductions, on each line item for the tax year. 
+The tax credit rate and amount of the Highlands Property Tax Stabilization
+Credit would be displayed on the tax bill.</p>
+
+</div>
+
+</body>
+
+</html>

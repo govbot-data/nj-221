@@ -1,0 +1,676 @@
+<html>
+
+<head>
+<meta http-equiv=Content-Type content="text/html; charset=windows-1252">
+<meta name=Generator content="Microsoft Word 15 (filtered)">
+<title>A583</title>
+<style>
+<!--
+ /* Font Definitions */
+ @font-face
+	{font-family:"Cambria Math";
+	panose-1:2 4 5 3 5 4 6 3 2 4;}
+@font-face
+	{font-family:"Albertus Extra Bold";
+	panose-1:2 14 8 2 4 3 4 2 2 4;}
+@font-face
+	{font-family:Marlett;
+	panose-1:0 0 0 0 0 0 0 0 0 0;}
+@font-face
+	{font-family:Tahoma;
+	panose-1:2 11 6 4 3 5 4 4 2 4;}
+@font-face
+	{font-family:Times;
+	panose-1:2 2 6 3 6 4 5 2 3 4;}
+@font-face
+	{font-family:Albertus;
+	panose-1:0 0 0 0 0 0 0 0 0 0;}
+ /* Style Definitions */
+ p.MsoNormal, li.MsoNormal, div.MsoNormal
+	{margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	line-height:120%;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	letter-spacing:.2pt;}
+p.MsoHeader, li.MsoHeader, div.MsoHeader
+	{margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;}
+p.MsoFooter, li.MsoFooter, div.MsoFooter
+	{margin:0in;
+	margin-bottom:.0001pt;
+	font-size:9.0pt;
+	font-family:"Times New Roman",serif;
+	font-weight:bold;}
+p.MsoDocumentMap, li.MsoDocumentMap, div.MsoDocumentMap
+	{margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	background:navy;
+	font-size:12.0pt;
+	font-family:"Tahoma",sans-serif;}
+p.FronterPage, li.FronterPage, div.FronterPage
+	{mso-style-name:FronterPage;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	font-size:10.0pt;
+	font-family:"Times New Roman",serif;}
+span.Para10pt
+	{mso-style-name:Para10pt;
+	font-family:"Times New Roman",serif;}
+p.PrefileFronterTitle, li.PrefileFronterTitle, div.PrefileFronterTitle
+	{mso-style-name:PrefileFronterTitle;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:center;
+	font-size:17.0pt;
+	font-family:"Times New Roman",serif;
+	letter-spacing:.2pt;}
+p.StylePrefileFronterTitleLeft, li.StylePrefileFronterTitleLeft, div.StylePrefileFronterTitleLeft
+	{mso-style-name:"Style PrefileFronterTitle + Left";
+	margin-top:0in;
+	margin-right:-.2in;
+	margin-bottom:0in;
+	margin-left:0in;
+	margin-bottom:.0001pt;
+	font-size:17.0pt;
+	font-family:"Times New Roman",serif;
+	letter-spacing:.2pt;}
+span.BillHead
+	{mso-style-name:BillHead;
+	font-family:"Times New Roman",serif;
+	font-variant:small-caps;
+	font-weight:bold;}
+span.BillHeading2
+	{mso-style-name:BillHeading2;
+	font-family:"Times New Roman",serif;
+	font-variant:small-caps;
+	font-weight:bold;}
+span.BillLanguage
+	{mso-style-name:BillLanguage;
+	font-family:"Times New Roman",serif;
+	font-style:italic;}
+p.HangingAnAct, li.HangingAnAct, div.HangingAnAct
+	{mso-style-name:HangingAnAct;
+	mso-style-link:"HangingAnAct Char";
+	margin-top:0in;
+	margin-right:0in;
+	margin-bottom:0in;
+	margin-left:.2in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	text-indent:-.2in;
+	line-height:120%;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	letter-spacing:.2pt;}
+span.HangingAnActChar
+	{mso-style-name:"HangingAnAct Char";
+	mso-style-link:HangingAnAct;
+	letter-spacing:.2pt;}
+span.11ptChar
+	{mso-style-name:11ptChar;
+	font-family:"Times New Roman",serif;}
+span.BillHeadUnBold
+	{mso-style-name:BillHeadUnBold;
+	font-family:"Times New Roman",serif;
+	font-variant:small-caps;}
+p.bpuBill, li.bpuBill, div.bpuBill
+	{mso-style-name:bpuBill;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:center;
+	line-height:120%;
+	font-size:26.0pt;
+	font-family:"Times New Roman",serif;
+	font-weight:bold;}
+p.bpuHeadSpon, li.bpuHeadSpon, div.bpuHeadSpon
+	{mso-style-name:bpuHeadSpon;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:center;
+	line-height:120%;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;}
+span.bpuHeadSponChar
+	{mso-style-name:bpuHeadSponChar;
+	font-family:"Times New Roman",serif;
+	font-weight:bold;}
+p.bpuIntro, li.bpuIntro, div.bpuIntro
+	{mso-style-name:bpuIntro;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:center;
+	line-height:120%;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;}
+p.bpuLegislature, li.bpuLegislature, div.bpuLegislature
+	{mso-style-name:bpuLegislature;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:center;
+	line-height:120%;
+	font-size:24.0pt;
+	font-family:"Times New Roman",serif;
+	font-weight:bold;}
+p.bpuNormText, li.bpuNormText, div.bpuNormText
+	{mso-style-name:bpuNormText;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	line-height:120%;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;}
+p.bpuReprint, li.bpuReprint, div.bpuReprint
+	{mso-style-name:bpuReprint;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:center;
+	line-height:120%;
+	font-size:22.0pt;
+	font-family:"Times New Roman",serif;
+	letter-spacing:.2pt;}
+p.bpuSponsor, li.bpuSponsor, div.bpuSponsor
+	{mso-style-name:bpuSponsor;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	line-height:120%;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	font-weight:bold;}
+p.bpuState, li.bpuState, div.bpuState
+	{mso-style-name:bpuState;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:center;
+	line-height:120%;
+	font-size:32.0pt;
+	font-family:"Arial",sans-serif;
+	font-weight:bold;}
+span.charMarlett
+	{mso-style-name:charMarlett;
+	font-family:Marlett;}
+p.ElevenPt, li.ElevenPt, div.ElevenPt
+	{mso-style-name:ElevenPt;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	font-size:11.0pt;
+	font-family:"Times New Roman",serif;}
+p.FronterPage12pt, li.FronterPage12pt, div.FronterPage12pt
+	{mso-style-name:FronterPage12pt;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;}
+p.FronterPageBillHeading, li.FronterPageBillHeading, div.FronterPageBillHeading
+	{mso-style-name:FronterPageBillHeading;
+	margin-top:0in;
+	margin-right:0in;
+	margin-bottom:0in;
+	margin-left:.2in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	text-indent:-.2in;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	font-variant:small-caps;}
+p.FronterPageNOCAPS, li.FronterPageNOCAPS, div.FronterPageNOCAPS
+	{mso-style-name:FronterPageNOCAPS;
+	margin-top:0in;
+	margin-right:0in;
+	margin-bottom:0in;
+	margin-left:.2in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	text-indent:-.2in;
+	font-size:12.0pt;
+	font-family:"Times",serif;}
+p.FronterPageTBox2, li.FronterPageTBox2, div.FronterPageTBox2
+	{mso-style-name:FronterPageTBox2;
+	margin:0in;
+	margin-bottom:.0001pt;
+	font-size:10.0pt;
+	font-family:"Times New Roman",serif;}
+p.FronterPageTextBox, li.FronterPageTextBox, div.FronterPageTextBox
+	{mso-style-name:FronterPageTextBox;
+	margin:0in;
+	margin-bottom:.0001pt;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	font-weight:bold;}
+p.FronterSameAs, li.FronterSameAs, div.FronterSameAs
+	{mso-style-name:FronterSameAs;
+	margin:0in;
+	margin-bottom:.0001pt;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;}
+p.Pg2Footer, li.Pg2Footer, div.Pg2Footer
+	{mso-style-name:Pg2Footer;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	font-size:8.0pt;
+	font-family:"Times New Roman",serif;
+	font-weight:bold;}
+span.Style10pt
+	{mso-style-name:"Style 10 pt";
+	font-family:"Times New Roman",serif;}
+p.StyleFronterPage11pt, li.StyleFronterPage11pt, div.StyleFronterPage11pt
+	{mso-style-name:"Style FronterPage + 11 pt";
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;}
+p.StyleFronterPageLoweredby3pt, li.StyleFronterPageLoweredby3pt, div.StyleFronterPageLoweredby3pt
+	{mso-style-name:"Style FronterPage + Lowered by  3 pt";
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	font-size:10.0pt;
+	font-family:"Times New Roman",serif;
+	position:relative;
+	top:3.0pt;}
+p.StyleFronterSameAsPatternSolid100White, li.StyleFronterSameAsPatternSolid100White, div.StyleFronterSameAsPatternSolid100White
+	{mso-style-name:"Style FronterSameAs + Pattern\: Solid \(100%\) \(White\)";
+	margin:0in;
+	margin-bottom:.0001pt;
+	background:white;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;}
+p.Style1, li.Style1, div.Style1
+	{mso-style-name:Style1;
+	margin-top:0in;
+	margin-right:0in;
+	margin-bottom:0in;
+	margin-left:.5in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	font-size:10.0pt;
+	font-family:"Times New Roman",serif;}
+span.Whereas
+	{mso-style-name:Whereas;
+	font-family:"Times New Roman",serif;
+	font-variant:small-caps;
+	font-weight:bold;}
+p.bpuWpGraphic, li.bpuWpGraphic, div.bpuWpGraphic
+	{mso-style-name:bpuWpGraphic;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:center;
+	line-height:120%;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	letter-spacing:.2pt;}
+span.LeftBrackt
+	{mso-style-name:LeftBrackt;
+	font-family:"Albertus Extra Bold",sans-serif;
+	font-weight:bold;}
+span.RightBrackt
+	{mso-style-name:RightBrackt;
+	font-family:"Albertus Extra Bold",sans-serif;
+	font-weight:bold;}
+span.Superscript
+	{mso-style-name:Superscript;
+	font-family:"Albertus",sans-serif;
+	font-weight:bold;
+	vertical-align:super;}
+p.sponUdate, li.sponUdate, div.sponUdate
+	{mso-style-name:sponUdate;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:center;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	font-weight:bold;}
+span.BoldItal
+	{mso-style-name:BoldItal;
+	font-weight:bold;
+	font-style:italic;}
+p.amendfooter, li.amendfooter, div.amendfooter
+	{mso-style-name:amendfooter;
+	margin:0in;
+	margin-bottom:.0001pt;
+	font-size:9.0pt;
+	font-family:"Times New Roman",serif;
+	font-weight:bold;}
+p.HangingSup, li.HangingSup, div.HangingSup
+	{mso-style-name:HangingSup;
+	margin-top:0in;
+	margin-right:0in;
+	margin-bottom:0in;
+	margin-left:.2in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	text-indent:-.2in;
+	line-height:120%;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	letter-spacing:.2pt;}
+p.HangingTableBottom, li.HangingTableBottom, div.HangingTableBottom
+	{mso-style-name:HangingTableBottom;
+	margin-top:0in;
+	margin-right:1.0in;
+	margin-bottom:0in;
+	margin-left:.8in;
+	margin-bottom:.0001pt;
+	text-indent:-.8in;
+	line-height:120%;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	letter-spacing:.2pt;}
+p.HangingTableTop, li.HangingTableTop, div.HangingTableTop
+	{mso-style-name:HangingTableTop;
+	margin-top:0in;
+	margin-right:.5in;
+	margin-bottom:0in;
+	margin-left:.8in;
+	margin-bottom:.0001pt;
+	text-indent:-.8in;
+	line-height:120%;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	letter-spacing:.2pt;}
+.MsoChpDefault
+	{font-size:10.0pt;}
+ /* Page Definitions */
+ @page WordSection1
+	{size:8.5in 14.0in;
+	margin:1.5in 1.0in 1.0in 1.0in;}
+div.WordSection1
+	{page:WordSection1;}
+@page WordSection2
+	{size:8.5in 14.0in;
+	margin:1.5in 113.75pt 1.0in 113.75pt;}
+div.WordSection2
+	{page:WordSection2;}
+@page WordSection3
+	{size:8.5in 14.0in;
+	margin:1.0in 1.75in 1.2in 2.0in;}
+div.WordSection3
+	{page:WordSection3;}
+-->
+</style>
+
+</head>
+
+<body lang=EN-US>
+
+<div class=WordSection1>
+
+<p class=bpuBill><a name=bpuFrontPg></a>ASSEMBLY, No. 583 </p>
+
+<p class=bpuWpGraphic></p>
+
+<p class=bpuState>STATE OF NEW JERSEY</p>
+
+<p class=bpuLegislature>221st LEGISLATURE</p>
+
+<p class=bpuWpGraphic>  </p>
+
+<p class=bpuIntro>PRE-FILED FOR INTRODUCTION IN THE 2024 SESSION</p>
+
+<p class=bpuIntro>&nbsp;</p>
+
+</div>
+
+<span style='font-size:12.0pt;line-height:120%;font-family:"Times New Roman",serif'><br
+clear=all style='page-break-before:auto'>
+</span>
+
+<div class=WordSection2>
+
+<p class=bpuIntro>&nbsp;</p>
+
+<p class=bpuSponsor>Sponsored by:</p>
+
+<p class=bpuSponsor>Assemblyman  STERLEY S. STANLEY</p>
+
+<p class=bpuSponsor>District 18 (Middlesex)</p>
+
+<p class=bpuSponsor>Assemblyman  JOE DANIELSEN</p>
+
+<p class=bpuSponsor>District 17 (Middlesex and Somerset)</p>
+
+<p class=bpuSponsor>&nbsp;</p>
+
+<p class=bpuSponsor>Co-Sponsored by:</p>
+
+<p class=bpuSponsor>Assemblyman Atkins</p>
+
+<p class=bpuSponsor>&nbsp;</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=bpuSponsor>&nbsp;</p>
+
+<p class=bpuSponsor>SYNOPSIS</p>
+
+<p class=bpuNormText>     Permits deputy clerks to perform marriages. </p>
+
+<p class=bpuNormText>&nbsp;</p>
+
+<p class=bpuSponsor>CURRENT VERSION OF TEXT </p>
+
+<p class=bpuNormText>     Introduced Pending Technical Review by Legislative
+Counsel.</p>
+
+<p class=bpuNormText>   </p>
+
+</div>
+
+<span style='font-size:10.0pt;font-family:"Times New Roman",serif'><br
+clear=all style='page-break-before:always'>
+</span>
+
+<div class=WordSection3>
+
+<p class=HangingAnAct style='line-height:150%'><span class=BillHead>An Act</span><span
+class=HangingAnActChar> </span>concerning the duties of deputy clerks of
+counties and municipalities and amending R.S.37:1-13.</p>
+
+<p class=MsoNormal style='line-height:150%'>&nbsp;</p>
+
+<p class=MsoNormal style='line-height:150%'>     <span class=BillHeading2>Be It
+Enacted </span><span class=BillLanguage>by the Senate and General Assembly of
+the State of New Jersey:</span></p>
+
+<p class=MsoNormal style='line-height:150%'>&nbsp;</p>
+
+<p class=MsoNormal style='line-height:150%'>     1.    R.S.37:1-13 is amended
+to read as follows:</p>
+
+<p class=MsoNormal style='line-height:150%'>     37:1-13.  a. Authorization to
+solemnize marriages and civil unions.</p>
+
+<p class=MsoNormal style='line-height:150%'>     <b><span style='font-family:
+"Albertus Extra Bold",sans-serif'>[</span></b>Each<b><span style='font-family:
+"Albertus Extra Bold",sans-serif'>]</span></b> <u>The following persons are
+hereby authorized to solemnize marriages or civil unions between such persons
+as may lawfully enter into the matrimonial relation or civil union:</u> </p>
+
+<p class=MsoNormal style='line-height:150%'>     <u>(1) any</u> judge of the
+United States Court of Appeals for the Third Circuit<b><span style='font-family:
+"Albertus Extra Bold",sans-serif'>[</span></b>,<b><span style='font-family:
+"Albertus Extra Bold",sans-serif'>]</span></b> <u>;</u> </p>
+
+<p class=MsoNormal style='line-height:150%'>     <b><span style='font-family:
+"Albertus Extra Bold",sans-serif'>[</span></b>each<b><span style='font-family:
+"Albertus Extra Bold",sans-serif'>]</span></b> <u>(2) any</u> judge of a
+federal district court<b><span style='font-family:"Albertus Extra Bold",sans-serif'>[</span></b>,<b><span
+style='font-family:"Albertus Extra Bold",sans-serif'>]</span></b><u>;</u> </p>
+
+<p class=MsoNormal style='line-height:150%'>     <u>(3) any</u> United States
+magistrate<b><span style='font-family:"Albertus Extra Bold",sans-serif'>[</span></b>,<b><span
+style='font-family:"Albertus Extra Bold",sans-serif'>]</span></b> <u>judge;</u>
+</p>
+
+<p class=MsoNormal style='line-height:150%'>     <u>(4) any</u> judge of a
+municipal court<b><span style='font-family:"Albertus Extra Bold",sans-serif'>[</span></b>,<b><span
+style='font-family:"Albertus Extra Bold",sans-serif'>]</span></b><u>;</u></p>
+
+<p class=MsoNormal style='line-height:150%'>     <u>(5) any</u> judge of the
+Superior Court<b><span style='font-family:"Albertus Extra Bold",sans-serif'>[</span></b>,<b><span
+style='font-family:"Albertus Extra Bold",sans-serif'>]</span></b><u>;</u></p>
+
+<p class=MsoNormal style='line-height:150%'>     <u>(6) any</u> judge of the
+Tax Court<b><span style='font-family:"Albertus Extra Bold",sans-serif'>[</span></b>,<b><span
+style='font-family:"Albertus Extra Bold",sans-serif'>]</span></b><u>;</u></p>
+
+<p class=MsoNormal style='line-height:150%'>     <u>(7) any</u> administrative
+law judge<b><span style='font-family:"Albertus Extra Bold",sans-serif'>[</span></b>,<b><span
+style='font-family:"Albertus Extra Bold",sans-serif'>]</span></b><u>;</u> </p>
+
+<p class=MsoNormal style='line-height:150%'>     <u>(8) any</u> retired judge
+of the Superior Court or Tax Court<b><span style='font-family:"Albertus Extra Bold",sans-serif'>[</span></b>,<b><span
+style='font-family:"Albertus Extra Bold",sans-serif'>]</span></b><u>;</u></p>
+
+<p class=MsoNormal style='line-height:150%'>     <u>(9) any</u> retired
+administrative law judge<b><span style='font-family:"Albertus Extra Bold",sans-serif'>[</span></b>,
+or judge of the Superior Court or Tax Court,<b><span style='font-family:"Albertus Extra Bold",sans-serif'>]</span></b><u>;</u></p>
+
+<p class=MsoNormal style='line-height:150%'>     <u>(10) any judge of</u> the
+former County Court, the former County Juvenile and Domestic Relations Court,
+or the former County District Court who has resigned in good standing<b><span
+style='font-family:"Albertus Extra Bold",sans-serif'>[</span></b>,<b><span
+style='font-family:"Albertus Extra Bold",sans-serif'>]</span></b><u>;</u></p>
+
+<p class=MsoNormal style='line-height:150%'>     <u>(11) a</u> surrogate of any
+county<b><span style='font-family:"Albertus Extra Bold",sans-serif'>[</span></b>,<b><span
+style='font-family:"Albertus Extra Bold",sans-serif'>]</span></b><u>;</u> </p>
+
+<p class=MsoNormal style='line-height:150%'>     <u>(12) any</u> county clerk, <u>or
+deputy county clerk;</u> </p>
+
+<p class=MsoNormal style='line-height:150%'>     <b><span style='font-family:
+"Albertus Extra Bold",sans-serif'>[</span></b>and<b><span style='font-family:
+"Albertus Extra Bold",sans-serif'>]</span></b> <u>(13)</u> any mayor or former
+mayor not currently serving on the municipal governing body or the deputy mayor
+when authorized by the mayor<b><span style='font-family:"Albertus Extra Bold",sans-serif'>[</span></b>,<b><span
+style='font-family:"Albertus Extra Bold",sans-serif'>]</span></b><u>;</u></p>
+
+<p class=MsoNormal style='line-height:150%'>     <b><span style='font-family:
+"Albertus Extra Bold",sans-serif'>[</span></b>or<b><span style='font-family:
+"Albertus Extra Bold",sans-serif'>]</span></b> <u>(14) the</u> chairman of any
+township committee or village president of this State<b><span style='font-family:
+"Albertus Extra Bold",sans-serif'>[</span></b>,<b><span style='font-family:
+"Albertus Extra Bold",sans-serif'>]</span></b><u>;</u></p>
+
+<p class=MsoNormal style='line-height:150%'>     <b><span style='font-family:
+"Albertus Extra Bold",sans-serif'>[</span></b>every<b><span style='font-family:
+"Albertus Extra Bold",sans-serif'>]</span></b> <u>(15) any</u> member of the
+clergy of <b><span style='font-family:"Albertus Extra Bold",sans-serif'>[</span></b>every<b><span
+style='font-family:"Albertus Extra Bold",sans-serif'>]</span></b> <u>any</u>
+religion<b><span style='font-family:"Albertus Extra Bold",sans-serif'>[</span></b>,<b><span
+style='font-family:"Albertus Extra Bold",sans-serif'>]</span></b><u>; and </u></p>
+
+<p class=MsoNormal style='line-height:150%'>     <u>(16)</u> any civil
+celebrant who is certified by the Secretary of State to solemnize marriages or
+civil unions as set forth in subsection b. of this section<b><span
+style='font-family:"Albertus Extra Bold",sans-serif'>[</span></b>, are hereby
+authorized to solemnize marriages or civil unions between such persons as may
+lawfully enter into the matrimonial relation or civil union; and every<b><span
+style='font-family:"Albertus Extra Bold",sans-serif'>]</span></b><u>.</u></p>
+
+<p class=MsoNormal style='line-height:150%'>     <u>Every</u> religious
+society, institution<u>,</u> or organization in this State may join together in
+marriage or civil union such persons according to the rules and customs of the
+society, institution or organization.</p>
+
+<p class=MsoNormal style='line-height:150%'>     b.    A civil celebrant shall
+be authorized to solemnize marriages or civil unions if certified to do so by
+the Secretary of State.</p>
+
+<p class=MsoNormal style='line-height:150%'>     (1)   A civil celebrant shall
+receive a certification from the Secretary of State to solemnize marriages or
+civil unions if the celebrant:</p>
+
+<p class=MsoNormal style='line-height:150%'>     (a)   is at least 18 years of
+age and has graduated from a secondary school in this State or another state;</p>
+
+<p class=MsoNormal style='line-height:150%'>     (b)   has completed a civil
+celebrant course offered by a non-denominational or educational charitable
+organization that is registered with the State under the &quot;Charitable
+Registration and Investigation Act,&quot; P.L.1994, c.16 (C.45:17A-18 et seq.),
+and which course:</p>
+
+<p class=MsoNormal style='line-height:150%'>     (i)    includes classes that
+meet weekly or with more frequency, either administered in person or by other
+means, over a period of not less than six months; and</p>
+
+<p class=MsoNormal style='line-height:150%'>     (ii)   educates on topics
+including, but not limited to, celebrant philosophy and history, ceremonial
+structure, and ceremonial presentations; and</p>
+
+<p class=MsoNormal style='line-height:150%'>     (c) (i) submits a completed
+application form, developed by the secretary pursuant to regulation, which
+includes the name and address of the celebrant-applicant along with any other
+relevant information on the celebrant-applicant required by the secretary, and
+supporting documentation with respect to all certification requirements set
+forth in this subsection; and </p>
+
+<p class=MsoNormal style='line-height:150%'>     (ii)   pays to the Department
+of State, at the time of submitting the completed application, a fee of not
+less than $50 or more than $75, as determined by the secretary by regulation,
+to cover costs for processing applications, producing and issuing certificates,
+and maintaining records on applications and certificates issued or denied.</p>
+
+<p class=MsoNormal style='line-height:150%'>     (2) (a) A celebrant-applicant
+shall not be authorized to solemnize marriages or civil unions until the
+application for certification is approved and the certificate received from the
+secretary.</p>
+
+<p class=MsoNormal style='line-height:150%'>     (b)   A civil celebrant who
+has received a certification from the secretary may have that certification
+revoked, through a hearing before an administrative law judge, if the secretary
+determines that any information provided in the celebrant's application was
+inaccurate or otherwise did not comply with the certification requirements set
+forth in this subsection.  A civil celebrant subject to a revocation hearing
+before an administrative law judge or any appeal thereof shall not be
+authorized to solemnize marriages or civil unions, and shall only again be
+authorized to do so if a final determination is made permitting the civil
+celebrant to retain the certification.</p>
+
+<p class=MsoNormal style='line-height:150%'>(cf: P.L.2016, c.61, s.1)</p>
+
+<p class=MsoNormal style='line-height:150%'>&nbsp;</p>
+
+<p class=MsoNormal style='line-height:150%'>     2.    This act shall take
+effect immediately. <br clear=all style='page-break-before:always'>
+</p>
+
+<p class=MsoNormal align=center style='text-align:center;line-height:150%'>STATEMENT</p>
+
+<p class=MsoNormal style='line-height:150%'>&nbsp;</p>
+
+<p class=MsoNormal style='line-height:150%'>     This bill expands the list of
+public officials that may perform marriages or civil union ceremonies to
+include deputy county clerks. </p>
+
+<p class=MsoNormal style='line-height:150%'>     Currently, the public
+officials that may perform ceremonies include: judges (the United States Court
+of Appeals for the Third Circuit, any federal district court, United States
+magistrate, municipal court, Superior Court, Tax Court, and administrative
+law); retired judges (Superior Court, Tax Court, and retired administrative
+law); former judges of courts that are no longer in existence, who resigned in
+good standing (the former County Court, the former County Juvenile and Domestic
+Relations Court, or the former County District Court); surrogates of any
+county; county clerks; and any mayor or former mayor not currently serving on
+the municipal governing body or the deputy mayor when authorized by the mayor;
+or chairman of any township committee or village president of this State.</p>
+
+</div>
+
+</body>
+
+</html>

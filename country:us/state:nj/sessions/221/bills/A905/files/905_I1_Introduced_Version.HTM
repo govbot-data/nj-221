@@ -1,0 +1,736 @@
+<html>
+
+<head>
+<meta http-equiv=Content-Type content="text/html; charset=windows-1252">
+<meta name=Generator content="Microsoft Word 15 (filtered)">
+<title>A905</title>
+<style>
+<!--
+ /* Font Definitions */
+ @font-face
+	{font-family:"Cambria Math";
+	panose-1:2 4 5 3 5 4 6 3 2 4;}
+@font-face
+	{font-family:"Albertus Extra Bold";
+	panose-1:2 14 8 2 4 3 4 2 2 4;}
+@font-face
+	{font-family:Marlett;
+	panose-1:0 0 0 0 0 0 0 0 0 0;}
+@font-face
+	{font-family:Tahoma;
+	panose-1:2 11 6 4 3 5 4 4 2 4;}
+@font-face
+	{font-family:Times;
+	panose-1:2 2 6 3 6 4 5 2 3 4;}
+@font-face
+	{font-family:Albertus;
+	panose-1:0 0 0 0 0 0 0 0 0 0;}
+@font-face
+	{font-family:"Segoe UI";
+	panose-1:2 11 5 2 4 2 4 2 2 3;}
+ /* Style Definitions */
+ p.MsoNormal, li.MsoNormal, div.MsoNormal
+	{margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	line-height:120%;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	letter-spacing:.2pt;}
+p.MsoHeader, li.MsoHeader, div.MsoHeader
+	{margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;}
+p.MsoFooter, li.MsoFooter, div.MsoFooter
+	{margin:0in;
+	margin-bottom:.0001pt;
+	font-size:9.0pt;
+	font-family:"Times New Roman",serif;
+	font-weight:bold;}
+p.MsoDocumentMap, li.MsoDocumentMap, div.MsoDocumentMap
+	{margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	background:navy;
+	font-size:12.0pt;
+	font-family:"Tahoma",sans-serif;}
+p.MsoAcetate, li.MsoAcetate, div.MsoAcetate
+	{mso-style-link:"Balloon Text Char";
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	font-size:9.0pt;
+	font-family:"Segoe UI",sans-serif;
+	letter-spacing:.2pt;}
+p.FronterPage, li.FronterPage, div.FronterPage
+	{mso-style-name:FronterPage;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	font-size:10.0pt;
+	font-family:"Times New Roman",serif;}
+span.Para10pt
+	{mso-style-name:Para10pt;
+	font-family:"Times New Roman",serif;}
+p.PrefileFronterTitle, li.PrefileFronterTitle, div.PrefileFronterTitle
+	{mso-style-name:PrefileFronterTitle;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:center;
+	font-size:17.0pt;
+	font-family:"Times New Roman",serif;
+	letter-spacing:.2pt;}
+p.StylePrefileFronterTitleLeft, li.StylePrefileFronterTitleLeft, div.StylePrefileFronterTitleLeft
+	{mso-style-name:"Style PrefileFronterTitle + Left";
+	margin-top:0in;
+	margin-right:-.2in;
+	margin-bottom:0in;
+	margin-left:0in;
+	margin-bottom:.0001pt;
+	font-size:17.0pt;
+	font-family:"Times New Roman",serif;
+	letter-spacing:.2pt;}
+span.BillHead
+	{mso-style-name:BillHead;
+	font-family:"Times New Roman",serif;
+	font-variant:small-caps;
+	font-weight:bold;}
+span.BillHeading2
+	{mso-style-name:BillHeading2;
+	font-family:"Times New Roman",serif;
+	font-variant:small-caps;
+	font-weight:bold;}
+span.BillLanguage
+	{mso-style-name:BillLanguage;
+	font-family:"Times New Roman",serif;
+	font-style:italic;}
+p.HangingAnAct, li.HangingAnAct, div.HangingAnAct
+	{mso-style-name:HangingAnAct;
+	mso-style-link:"HangingAnAct Char";
+	margin-top:0in;
+	margin-right:0in;
+	margin-bottom:0in;
+	margin-left:.2in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	text-indent:-.2in;
+	line-height:120%;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	letter-spacing:.2pt;}
+span.HangingAnActChar
+	{mso-style-name:"HangingAnAct Char";
+	mso-style-link:HangingAnAct;
+	letter-spacing:.2pt;}
+span.11ptChar
+	{mso-style-name:11ptChar;
+	font-family:"Times New Roman",serif;}
+span.BillHeadUnBold
+	{mso-style-name:BillHeadUnBold;
+	font-family:"Times New Roman",serif;
+	font-variant:small-caps;}
+p.bpuBill, li.bpuBill, div.bpuBill
+	{mso-style-name:bpuBill;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:center;
+	line-height:120%;
+	font-size:26.0pt;
+	font-family:"Times New Roman",serif;
+	font-weight:bold;}
+p.bpuHeadSpon, li.bpuHeadSpon, div.bpuHeadSpon
+	{mso-style-name:bpuHeadSpon;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:center;
+	line-height:120%;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;}
+span.bpuHeadSponChar
+	{mso-style-name:bpuHeadSponChar;
+	font-family:"Times New Roman",serif;
+	font-weight:bold;}
+p.bpuIntro, li.bpuIntro, div.bpuIntro
+	{mso-style-name:bpuIntro;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:center;
+	line-height:120%;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;}
+p.bpuLegislature, li.bpuLegislature, div.bpuLegislature
+	{mso-style-name:bpuLegislature;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:center;
+	line-height:120%;
+	font-size:24.0pt;
+	font-family:"Times New Roman",serif;
+	font-weight:bold;}
+p.bpuNormText, li.bpuNormText, div.bpuNormText
+	{mso-style-name:bpuNormText;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	line-height:120%;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;}
+p.bpuReprint, li.bpuReprint, div.bpuReprint
+	{mso-style-name:bpuReprint;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:center;
+	line-height:120%;
+	font-size:22.0pt;
+	font-family:"Times New Roman",serif;
+	letter-spacing:.2pt;}
+p.bpuSponsor, li.bpuSponsor, div.bpuSponsor
+	{mso-style-name:bpuSponsor;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	line-height:120%;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	font-weight:bold;}
+p.bpuState, li.bpuState, div.bpuState
+	{mso-style-name:bpuState;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:center;
+	line-height:120%;
+	font-size:32.0pt;
+	font-family:"Arial",sans-serif;
+	font-weight:bold;}
+span.charMarlett
+	{mso-style-name:charMarlett;
+	font-family:Marlett;}
+p.ElevenPt, li.ElevenPt, div.ElevenPt
+	{mso-style-name:ElevenPt;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	font-size:11.0pt;
+	font-family:"Times New Roman",serif;}
+p.FronterPage12pt, li.FronterPage12pt, div.FronterPage12pt
+	{mso-style-name:FronterPage12pt;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;}
+p.FronterPageBillHeading, li.FronterPageBillHeading, div.FronterPageBillHeading
+	{mso-style-name:FronterPageBillHeading;
+	margin-top:0in;
+	margin-right:0in;
+	margin-bottom:0in;
+	margin-left:.2in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	text-indent:-.2in;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	font-variant:small-caps;}
+p.FronterPageNOCAPS, li.FronterPageNOCAPS, div.FronterPageNOCAPS
+	{mso-style-name:FronterPageNOCAPS;
+	margin-top:0in;
+	margin-right:0in;
+	margin-bottom:0in;
+	margin-left:.2in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	text-indent:-.2in;
+	font-size:12.0pt;
+	font-family:"Times",serif;}
+p.FronterPageTBox2, li.FronterPageTBox2, div.FronterPageTBox2
+	{mso-style-name:FronterPageTBox2;
+	margin:0in;
+	margin-bottom:.0001pt;
+	font-size:10.0pt;
+	font-family:"Times New Roman",serif;}
+p.FronterPageTextBox, li.FronterPageTextBox, div.FronterPageTextBox
+	{mso-style-name:FronterPageTextBox;
+	margin:0in;
+	margin-bottom:.0001pt;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	font-weight:bold;}
+p.FronterSameAs, li.FronterSameAs, div.FronterSameAs
+	{mso-style-name:FronterSameAs;
+	margin:0in;
+	margin-bottom:.0001pt;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;}
+p.Pg2Footer, li.Pg2Footer, div.Pg2Footer
+	{mso-style-name:Pg2Footer;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	font-size:8.0pt;
+	font-family:"Times New Roman",serif;
+	font-weight:bold;}
+span.Style10pt
+	{mso-style-name:"Style 10 pt";
+	font-family:"Times New Roman",serif;}
+p.StyleFronterPage11pt, li.StyleFronterPage11pt, div.StyleFronterPage11pt
+	{mso-style-name:"Style FronterPage + 11 pt";
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;}
+p.StyleFronterPageLoweredby3pt, li.StyleFronterPageLoweredby3pt, div.StyleFronterPageLoweredby3pt
+	{mso-style-name:"Style FronterPage + Lowered by  3 pt";
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	font-size:10.0pt;
+	font-family:"Times New Roman",serif;
+	position:relative;
+	top:3.0pt;}
+p.StyleFronterSameAsPatternSolid100White, li.StyleFronterSameAsPatternSolid100White, div.StyleFronterSameAsPatternSolid100White
+	{mso-style-name:"Style FronterSameAs + Pattern\: Solid \(100%\) \(White\)";
+	margin:0in;
+	margin-bottom:.0001pt;
+	background:white;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;}
+p.Style1, li.Style1, div.Style1
+	{mso-style-name:Style1;
+	margin-top:0in;
+	margin-right:0in;
+	margin-bottom:0in;
+	margin-left:.5in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	font-size:10.0pt;
+	font-family:"Times New Roman",serif;}
+span.Whereas
+	{mso-style-name:Whereas;
+	font-family:"Times New Roman",serif;
+	font-variant:small-caps;
+	font-weight:bold;}
+p.bpuWpGraphic, li.bpuWpGraphic, div.bpuWpGraphic
+	{mso-style-name:bpuWpGraphic;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:center;
+	line-height:120%;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	letter-spacing:.2pt;}
+span.LeftBrackt
+	{mso-style-name:LeftBrackt;
+	font-family:"Albertus Extra Bold",sans-serif;
+	font-weight:bold;}
+span.RightBrackt
+	{mso-style-name:RightBrackt;
+	font-family:"Albertus Extra Bold",sans-serif;
+	font-weight:bold;}
+span.Superscript
+	{mso-style-name:Superscript;
+	font-family:"Albertus",sans-serif;
+	font-weight:bold;
+	vertical-align:super;}
+p.sponUdate, li.sponUdate, div.sponUdate
+	{mso-style-name:sponUdate;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:center;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	font-weight:bold;}
+span.BoldItal
+	{mso-style-name:BoldItal;
+	font-weight:bold;
+	font-style:italic;}
+p.amendfooter, li.amendfooter, div.amendfooter
+	{mso-style-name:amendfooter;
+	margin:0in;
+	margin-bottom:.0001pt;
+	font-size:9.0pt;
+	font-family:"Times New Roman",serif;
+	font-weight:bold;}
+p.HangingSup, li.HangingSup, div.HangingSup
+	{mso-style-name:HangingSup;
+	margin-top:0in;
+	margin-right:0in;
+	margin-bottom:0in;
+	margin-left:.2in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	text-indent:-.2in;
+	line-height:120%;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	letter-spacing:.2pt;}
+p.HangingTableBottom, li.HangingTableBottom, div.HangingTableBottom
+	{mso-style-name:HangingTableBottom;
+	margin-top:0in;
+	margin-right:1.0in;
+	margin-bottom:0in;
+	margin-left:.8in;
+	margin-bottom:.0001pt;
+	text-indent:-.8in;
+	line-height:120%;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	letter-spacing:.2pt;}
+p.HangingTableTop, li.HangingTableTop, div.HangingTableTop
+	{mso-style-name:HangingTableTop;
+	margin-top:0in;
+	margin-right:.5in;
+	margin-bottom:0in;
+	margin-left:.8in;
+	margin-bottom:.0001pt;
+	text-indent:-.8in;
+	line-height:120%;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	letter-spacing:.2pt;}
+span.BalloonTextChar
+	{mso-style-name:"Balloon Text Char";
+	mso-style-link:"Balloon Text";
+	font-family:"Segoe UI",sans-serif;
+	letter-spacing:.2pt;}
+.MsoChpDefault
+	{font-size:10.0pt;}
+ /* Page Definitions */
+ @page WordSection1
+	{size:8.5in 14.0in;
+	margin:1.5in 1.0in 1.0in 1.0in;}
+div.WordSection1
+	{page:WordSection1;}
+@page WordSection2
+	{size:8.5in 14.0in;
+	margin:1.5in 113.75pt 1.0in 113.75pt;}
+div.WordSection2
+	{page:WordSection2;}
+@page WordSection3
+	{size:8.5in 14.0in;
+	margin:1.0in 1.75in 1.2in 2.0in;}
+div.WordSection3
+	{page:WordSection3;}
+-->
+</style>
+
+</head>
+
+<body lang=EN-US>
+
+<div class=WordSection1>
+
+<p class=bpuBill><a name=bpuFrontPg></a>ASSEMBLY, No. 905 </p>
+
+<p class=bpuWpGraphic></p>
+
+<p class=bpuState>STATE OF NEW JERSEY</p>
+
+<p class=bpuLegislature>221st LEGISLATURE</p>
+
+<p class=bpuWpGraphic>  </p>
+
+<p class=bpuIntro>PRE-FILED FOR INTRODUCTION IN THE 2024 SESSION</p>
+
+<p class=bpuIntro>&nbsp;</p>
+
+</div>
+
+<span style='font-size:12.0pt;line-height:120%;font-family:"Times New Roman",serif'><br
+clear=all style='page-break-before:auto'>
+</span>
+
+<div class=WordSection2>
+
+<p class=bpuIntro>&nbsp;</p>
+
+<p class=bpuSponsor>Sponsored by:</p>
+
+<p class=bpuSponsor>Assemblywoman  VERLINA REYNOLDS-JACKSON</p>
+
+<p class=bpuSponsor>District 15 (Hunterdon and Mercer)</p>
+
+<p class=bpuSponsor>Assemblyman  ANTHONY S. VERRELLI</p>
+
+<p class=bpuSponsor>District 15 (Hunterdon and Mercer)</p>
+
+<p class=bpuSponsor>&nbsp;</p>
+
+<p class=bpuSponsor>&nbsp;</p>
+
+<p class=bpuSponsor>&nbsp;</p>
+
+<p class=bpuSponsor>&nbsp;</p>
+
+<p class=bpuSponsor>SYNOPSIS</p>
+
+<p class=bpuNormText>     Establishes Residential Property Repair Program;
+appropriates $30,000,000. </p>
+
+<p class=bpuNormText>&nbsp;</p>
+
+<p class=bpuSponsor>CURRENT VERSION OF TEXT </p>
+
+<p class=bpuNormText>     Introduced Pending Technical Review by Legislative
+Counsel.</p>
+
+<p class=bpuNormText>   </p>
+
+</div>
+
+<span style='font-size:10.0pt;font-family:"Times New Roman",serif'><br
+clear=all style='page-break-before:always'>
+</span>
+
+<div class=WordSection3>
+
+<p class=HangingAnAct style='line-height:150%'><span class=BillHead>An Act</span><span
+class=HangingAnActChar> </span>establishing the Residential Property Repair
+Program, supplementing P.L.1983, c.530 (C.55:14K-1 et seq.), and making an
+appropriation.</p>
+
+<p class=MsoNormal style='line-height:150%'>&nbsp;</p>
+
+<p class=MsoNormal style='line-height:150%'>     <span class=BillHeading2>Be It
+Enacted </span><span class=BillLanguage>by the Senate and General Assembly of
+the State of New Jersey:</span></p>
+
+<p class=MsoNormal style='line-height:150%'>&nbsp;</p>
+
+<p class=MsoNormal style='line-height:150%'>     1.  P.L.    , c.    (C.       
+) (pending before the Legislature as this bill) shall be known and may be cited
+as the &quot;Residential Property Repair Act.&quot;</p>
+
+<p class=MsoNormal style='line-height:150%'>&nbsp;</p>
+
+<p class=MsoNormal style='line-height:150%'>     2.  As used in P.L.    , c.   
+(C.        ) (pending before the Legislature as this bill):</p>
+
+<p class=MsoNormal style='line-height:150%'>     &quot;Agency&quot; means the
+New Jersey Housing and Mortgage Finance Agency consolidated by section 4 of
+P.L.1983, c.530 (C.55:14K-4).</p>
+
+<p class=MsoNormal style='line-height:150%'>     &quot;Existing home repair
+program&quot; means a program administered by a nonprofit organization,
+governmental entity, public utility, or the contractors and assignees of such
+entities, that provides services to repair residential housing that are funded
+in accordance with or through, but not exclusively limited to, the
+“Weatherization Assistance Program” administered by the Department of Community
+Affairs. </p>
+
+<p class=MsoNormal style='line-height:150%'>     &quot;Eligible applicant&quot;
+means a homeowner or prospective homeowner, who:</p>
+
+<p class=MsoNormal style='line-height:150%'>     a.  has a household income
+that does not exceed 120 percent of the area median income, and resides in an
+eligible municipality; or</p>
+
+<p class=MsoNormal style='line-height:150%'>     b.  is a first responder who
+either resides in an eligible municipality or intends to purchase a home that
+contains a home defect as a principal residence in an eligible municipality.</p>
+
+<p class=MsoNormal style='line-height:150%'>     &quot;Eligible municipality&quot;
+means a municipality that met the criteria for designation as an urban aid
+municipality in the 2022 State fiscal year, and that has established an
+abandoned property list pursuant to section 36 of P.L.1996, c.62 (C.55:19-55). 
+</p>
+
+<p class=MsoNormal style='line-height:150%'>     &quot;First responder&quot;
+means a law enforcement officer, paid or volunteer firefighter, paid or
+volunteer member of a duly incorporated first aid, emergency, ambulance, or
+rescue squad association, or any other individual who, in the course of his
+employment, is dispatched to the scene of a motor vehicle accident or other
+emergency situation for the purpose of providing medical care or other
+assistance.</p>
+
+<p class=MsoNormal style='line-height:150%'>     &quot;Fund&quot; means the
+Residential Property Repair Fund, established pursuant to section 4 of P.L.   
+, c.    (C.        ) (pending before the Legislature as this bill).</p>
+
+<p class=MsoNormal style='line-height:150%'>     &quot;Home defect&quot; means
+a defect of a residential unit that: </p>
+
+<p class=MsoNormal style='line-height:150%'>     a.  renders the unit unfit for
+human habitation;</p>
+
+<p class=MsoNormal style='line-height:150%'>     b.  creates a substantial
+health and safety hazard involving the presence of asbestos, mold, pests, or
+lead; or</p>
+
+<p class=MsoNormal style='line-height:150%'>     c.  has resulted in the
+placement of the property on an abandoned property list, established by a
+municipality pursuant to section 36 of P.L.1996, c.62 (C.55:19-55). </p>
+
+<p class=MsoNormal style='line-height:150%'>     &quot;Low-interest loan&quot;
+means a loan issued at an interest rate to be determined by the agency, that
+shall not exceed the applicable federal funds rate on the date of submission of
+an application for the program by an eligible applicant.  </p>
+
+<p class=MsoNormal style='line-height:150%'>     &quot;Program&quot; means the
+Residential Property Repair Program, established pursuant to section 3 of
+P.L.    , c.    (C.        ) (pending before the Legislature as this bill).</p>
+
+<p class=MsoNormal style='line-height:150%'>&nbsp;</p>
+
+<p class=MsoNormal style='line-height:150%'>     3.  There is established in
+the agency, the Residential Property Repair Program.  </p>
+
+<p class=MsoNormal style='line-height:150%'>     a.  The agency shall make applications
+available for the program and award funding to eligible applicants for the
+purpose of correcting home defects impacting a residential property in an
+eligible municipality, in which an eligible applicant resides, or intends to
+reside, as the eligible applicant’s principal residence.  </p>
+
+<p class=MsoNormal style='line-height:150%'>     b.  Program funding shall not
+be awarded to an eligible applicant to correct a home defect unless the
+eligible applicant commits to residing in the home as the eligible applicant’s
+principal residence for no less than five years after the home defect is
+corrected.  If a beneficiary of the program stops residing in the property as a
+principal residence before the end of this timeframe, that person shall be
+subject to a civil penalty of $5,000.  </p>
+
+<p class=MsoNormal style='line-height:150%'>     c.  Funding for the purposes
+of this section shall be provided as a low-interest loan, not to exceed $50,000
+per residential unit for an eligible applicant.  Program funds shall not
+supplant existing resources dedicated to existing home repair programs.  </p>
+
+<p class=MsoNormal style='line-height:150%'>      d.  <span style='letter-spacing:
+0pt'>Each eligible applicant who receives financial assistance through the
+program as a prospective homeowner shall, prior to the award of financial
+assistance, complete not less than eight hours of a homebuyer counseling course,
+as directed by the agency.  The homebuyer counseling course shall include, but
+not be limited to, coursework concerning:</span></p>
+
+<p class=MsoNormal style='line-height:150%'><span style='letter-spacing:0pt'>      (1) 
+the maintenance of housing costs, including methods for budgeting mortgage
+payments, utility charges, property taxes, and any other applicable housing
+cost;</span></p>
+
+<p class=MsoNormal style='line-height:150%'><span style='letter-spacing:0pt'>      (2) 
+the basics of home finance, property taxes, home warranties, and home
+inspection;</span></p>
+
+<p class=MsoNormal style='line-height:150%'><span style='letter-spacing:0pt'>      (3) 
+the legal components of finalizing a home purchase; and</span></p>
+
+<p class=MsoNormal style='line-height:150%'><span style='letter-spacing:0pt'>      (4) 
+the process of finding an appropriate house, including how to search real
+estate listings through a real estate agent or other sources.</span></p>
+
+<p class=MsoNormal style='line-height:150%'>&nbsp;</p>
+
+<p class=MsoNormal style='line-height:150%'>     4.  a.  There is established a
+Residential Property Repair Fund, to be administered by the agency, for the
+purpose of providing the moneys necessary to administer the program. </p>
+
+<p class=MsoNormal style='line-height:150%'>     b.  The fund shall consist of
+any allocations received by the State from the federal government made
+available pursuant to section 6 of P.L.    , c.    (C.        ) (pending before
+the Legislature as this bill) for purposes of funding the program.</p>
+
+<p class=MsoNormal style='line-height:150%'>     c.  Any interest or earnings
+that are attributable to moneys in the fund shall be deposited into the fund. </p>
+
+<p class=MsoNormal style='line-height:150%'>     d.  The agency shall be
+reimbursed by the fund for its reasonable administrative costs in carrying out
+the provisions of
+P.L.&nbsp;&nbsp;&nbsp;&nbsp;,&nbsp;c.&nbsp;&nbsp;&nbsp;&nbsp;(C.&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;)
+(pending before the Legislature as this bill). </p>
+
+<p class=MsoNormal style='line-height:150%'>&nbsp;</p>
+
+<p class=MsoNormal style='line-height:150%'>     5.  The agency shall adopt,
+pursuant to the &quot;Administrative Procedures Act,&quot; P.L.1968, c.410
+(C.52:14B-1 et seq.), rules and regulations as necessary for the implementation
+of
+P.L.&nbsp;&nbsp;&nbsp;&nbsp;,&nbsp;c.&nbsp;&nbsp;&nbsp;&nbsp;(C.&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;)
+(pending before the Legislature as this bill), which shall include, but shall
+not be limited to, guidance for what constitutes a home defect, as that term is
+defined in section 2 of P.L.    , c.    (C.        ) (pending before the
+Legislature as this bill).</p>
+
+<p class=MsoNormal style='line-height:150%'>&nbsp;</p>
+
+<p class=MsoNormal style='line-height:150%'>     6.  There is appropriated from
+the funds provided to the State by the United States government, through the &quot;American
+Rescue Plan Act of 2021,&quot; Pub.L.117-2, to the New Jersey Housing and
+Mortgage Finance Agency the sum of $30,000,000 for deposit in the Residential
+Property Repair Fund, established pursuant to section 4 of P.L.    , c.   
+(C.        ) (pending before the Legislature as this bill) to carry out the
+purposes of P.L.    , c.    (C.        ) (pending before the Legislature as
+this bill).</p>
+
+<p class=MsoNormal style='line-height:150%'>&nbsp;</p>
+
+<p class=MsoNormal style='line-height:150%'>     7.  This act shall take effect
+immediately. </p>
+
+<p class=MsoNormal style='line-height:150%'>&nbsp;</p>
+
+<p class=MsoNormal style='line-height:150%'>&nbsp;</p>
+
+<p class=MsoNormal align=center style='text-align:center;line-height:150%'>STATEMENT</p>
+
+<p class=MsoNormal style='line-height:150%'>&nbsp;</p>
+
+<p class=MsoNormal style='line-height:150%'>     This bill establishes the &quot;Residential
+Property Repair Program&quot; in the New Jersey Housing and Mortgage Finance
+Agency (&quot;HMFA&quot;).  </p>
+
+<p class=MsoNormal style='line-height:150%'>     The bill directs HMFA to award
+program funding, in the form of low-interest loans, to correct home defects for
+homes within eligible municipalities, in which an eligible applicant resides or
+intends to reside.  The bill defines a “home defect” as a defect of a
+residential unit that: (1) renders the home unfit for human habitation; (2)
+creates a substantial health and safety hazard involving the presence of
+asbestos, mold, pests, or lead; or (3) has resulted in the placement of the
+property on an abandoned property list, established by a municipality pursuant
+to N.J.S.A.55:19-55.  The program would only be available for home purchases in
+“eligible municipalities” that met the criteria for designation as an urban aid
+municipality in the 2022 State fiscal year, and that have established an
+abandoned property list pursuant to N.J.S.A.55:19-55.  The program would be
+further limited to &quot;eligible applicants,&quot; meaning homeowners or
+prospective homeowners, who (1) have a household income that does not exceed
+120 percent of the area median income, and reside in an eligible municipality;
+or (2) are first responders who either reside in an eligible municipality or
+intend to purchase a home that contains a home defect in an eligible
+municipality.  </p>
+
+<p class=MsoNormal style='line-height:150%'>     Program funding would not be
+awarded to an eligible applicant unless the eligible applicant commits to
+residing in the home as the eligible applicant’s principal residence for no
+less than five years after the home defect, for which funding is provided, is
+corrected.  If a beneficiary of the program stops residing in the property as a
+principal residence before the end of this timeframe, that person would be
+subject to a civil penalty of $5,000.  </p>
+
+<p class=MsoNormal style='line-height:150%'>     Funding for the program would
+be provided as a low-interest loan, not to exceed $50,000 per home for an
+eligible applicant.  Program funds would not supplant existing resources
+dedicated to existing home repair programs.  <span style='letter-spacing:0pt'>Each
+eligible applicant who receives financial assistance through the program as a
+prospective homeowner would be required, prior to the award of financial
+assistance, to complete not less than eight hours of a homebuyer counseling course,
+as directed by HMFA.</span> </p>
+
+<p class=MsoNormal style='line-height:150%'>     The bill would establish a
+Residential Property Repair Fund, to be administered by HMFA, for the purpose
+of providing the moneys necessary to administer the program.  The bill would
+appropriate $30,000,000 to HMFA from the funds provided to the State by the
+federal government, through the “American Rescue Plan Act of 2021,”
+Pub.L.117-2, to carry out the purposes of the bill.  Any interest or earnings
+that are attributable to moneys in the fund would also be deposited into the fund.</p>
+
+<p class=MsoNormal style='line-height:150%'>     The bill directs HMFA to adopt
+rules and regulations to carry out the requirements of the bill.  </p>
+
+<p class=MsoNormal style='line-height:150%'>     The bill would take effect
+immediately.</p>
+
+</div>
+
+</body>
+
+</html>

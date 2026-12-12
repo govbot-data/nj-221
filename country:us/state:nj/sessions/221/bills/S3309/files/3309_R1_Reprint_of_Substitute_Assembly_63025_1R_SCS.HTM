@@ -1,0 +1,1584 @@
+<html>
+
+<head>
+<meta http-equiv=Content-Type content="text/html; charset=windows-1252">
+<meta name=Generator content="Microsoft Word 15 (filtered)">
+<base href="Assembly%206/30/25%201R%20ACS">
+<title>S3309 1R SCS</title>
+<style>
+<!--
+ /* Font Definitions */
+ @font-face
+	{font-family:"Cambria Math";
+	panose-1:2 4 5 3 5 4 6 3 2 4;}
+@font-face
+	{font-family:Calibri;
+	panose-1:2 15 5 2 2 2 4 3 2 4;}
+@font-face
+	{font-family:"Albertus Extra Bold";
+	panose-1:2 14 8 2 4 3 4 2 2 4;}
+@font-face
+	{font-family:Marlett;
+	panose-1:0 0 0 0 0 0 0 0 0 0;}
+@font-face
+	{font-family:Tahoma;
+	panose-1:2 11 6 4 3 5 4 4 2 4;}
+@font-face
+	{font-family:Times;
+	panose-1:2 2 6 3 6 4 5 2 3 4;}
+@font-face
+	{font-family:Albertus;
+	panose-1:0 0 0 0 0 0 0 0 0 0;}
+@font-face
+	{font-family:"Segoe UI";
+	panose-1:2 11 5 2 4 2 4 2 2 3;}
+@font-face
+	{font-family:AlbertusExtraBold;
+	panose-1:0 0 0 0 0 0 0 0 0 0;}
+ /* Style Definitions */
+ p.MsoNormal, li.MsoNormal, div.MsoNormal
+	{margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	line-height:120%;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	letter-spacing:.2pt;}
+p.MsoCommentText, li.MsoCommentText, div.MsoCommentText
+	{mso-style-link:"Comment Text Char";
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	font-size:10.0pt;
+	font-family:"Times New Roman",serif;
+	letter-spacing:.2pt;}
+p.MsoHeader, li.MsoHeader, div.MsoHeader
+	{margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;}
+p.MsoFooter, li.MsoFooter, div.MsoFooter
+	{margin:0in;
+	margin-bottom:.0001pt;
+	font-size:9.0pt;
+	font-family:"Times New Roman",serif;
+	font-weight:bold;}
+p.MsoDocumentMap, li.MsoDocumentMap, div.MsoDocumentMap
+	{margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	background:navy;
+	font-size:12.0pt;
+	font-family:"Tahoma",sans-serif;}
+p.MsoCommentSubject, li.MsoCommentSubject, div.MsoCommentSubject
+	{mso-style-link:"Comment Subject Char";
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	font-size:10.0pt;
+	font-family:"Times New Roman",serif;
+	letter-spacing:.2pt;
+	font-weight:bold;}
+p.MsoAcetate, li.MsoAcetate, div.MsoAcetate
+	{mso-style-link:"Balloon Text Char";
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	font-size:9.0pt;
+	font-family:"Segoe UI",sans-serif;
+	letter-spacing:.2pt;}
+span.BillHeading2
+	{mso-style-name:BillHeading2;
+	font-family:"Times New Roman",serif;
+	font-variant:small-caps;
+	font-weight:bold;}
+span.BillLanguage
+	{mso-style-name:BillLanguage;
+	font-family:"Times New Roman",serif;
+	font-style:italic;}
+span.BillHeadUnBold
+	{mso-style-name:BillHeadUnBold;
+	font-family:"Times New Roman",serif;
+	font-variant:small-caps;}
+span.BillHead
+	{mso-style-name:BillHead;
+	font-family:"Times New Roman",serif;
+	font-variant:small-caps;
+	font-weight:bold;}
+p.Pg2Footer, li.Pg2Footer, div.Pg2Footer
+	{mso-style-name:Pg2Footer;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	font-size:8.0pt;
+	font-family:"Times New Roman",serif;
+	font-weight:bold;}
+p.SubType, li.SubType, div.SubType
+	{mso-style-name:SubType;
+	margin-top:0in;
+	margin-right:-.75in;
+	margin-bottom:0in;
+	margin-left:-1.0in;
+	margin-bottom:.0001pt;
+	text-align:center;
+	line-height:120%;
+	font-size:18.0pt;
+	font-family:"Times New Roman",serif;
+	letter-spacing:.2pt;}
+p.StateStyle, li.StateStyle, div.StateStyle
+	{mso-style-name:StateStyle;
+	margin-top:0in;
+	margin-right:-.75in;
+	margin-bottom:0in;
+	margin-left:-1.0in;
+	margin-bottom:.0001pt;
+	text-align:center;
+	line-height:120%;
+	font-size:28.0pt;
+	font-family:"Arial",sans-serif;
+	letter-spacing:.2pt;
+	font-weight:bold;}
+p.SponsoredBy, li.SponsoredBy, div.SponsoredBy
+	{mso-style-name:SponsoredBy;
+	margin-top:0in;
+	margin-right:-.75in;
+	margin-bottom:0in;
+	margin-left:-1.0in;
+	margin-bottom:.0001pt;
+	text-align:center;
+	line-height:120%;
+	font-size:12.0pt;
+	font-family:"Arial",sans-serif;
+	letter-spacing:.2pt;
+	font-weight:bold;}
+p.IndentHang, li.IndentHang, div.IndentHang
+	{mso-style-name:IndentHang;
+	margin-top:0in;
+	margin-right:0in;
+	margin-bottom:0in;
+	margin-left:.25in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	text-indent:-.25in;
+	line-height:120%;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	letter-spacing:.2pt;}
+span.11ptChar
+	{mso-style-name:11ptChar;
+	font-family:"Times New Roman",serif;}
+p.bpuBill, li.bpuBill, div.bpuBill
+	{mso-style-name:bpuBill;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:center;
+	line-height:120%;
+	font-size:26.0pt;
+	font-family:"Times New Roman",serif;
+	font-weight:bold;}
+p.bpuComLine, li.bpuComLine, div.bpuComLine
+	{mso-style-name:bpuComLine;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:center;
+	line-height:120%;
+	font-size:22.0pt;
+	font-family:"Times New Roman",serif;
+	letter-spacing:.2pt;}
+p.bpuHeadSpon, li.bpuHeadSpon, div.bpuHeadSpon
+	{mso-style-name:bpuHeadSpon;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:center;
+	line-height:120%;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;}
+span.bpuHeadSponChar
+	{mso-style-name:bpuHeadSponChar;
+	font-family:"Times New Roman",serif;
+	font-weight:bold;}
+p.bpuIntro, li.bpuIntro, div.bpuIntro
+	{mso-style-name:bpuIntro;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:center;
+	line-height:120%;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;}
+p.bpuLegislature, li.bpuLegislature, div.bpuLegislature
+	{mso-style-name:bpuLegislature;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:center;
+	line-height:120%;
+	font-size:24.0pt;
+	font-family:"Times New Roman",serif;
+	font-weight:bold;}
+p.bpuNormText, li.bpuNormText, div.bpuNormText
+	{mso-style-name:bpuNormText;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	line-height:120%;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;}
+p.bpuReprint, li.bpuReprint, div.bpuReprint
+	{mso-style-name:bpuReprint;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:center;
+	line-height:120%;
+	font-size:22.0pt;
+	font-family:"Times New Roman",serif;
+	letter-spacing:.2pt;}
+p.bpuSponsor, li.bpuSponsor, div.bpuSponsor
+	{mso-style-name:bpuSponsor;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	line-height:120%;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	font-weight:bold;}
+p.bpuState, li.bpuState, div.bpuState
+	{mso-style-name:bpuState;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:center;
+	line-height:120%;
+	font-size:32.0pt;
+	font-family:"Arial",sans-serif;
+	font-weight:bold;}
+p.bpuWpGraphic, li.bpuWpGraphic, div.bpuWpGraphic
+	{mso-style-name:bpuWpGraphic;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:center;
+	line-height:120%;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	letter-spacing:.2pt;}
+span.charMarlett
+	{mso-style-name:charMarlett;
+	font-family:Marlett;}
+p.ElevenPt, li.ElevenPt, div.ElevenPt
+	{mso-style-name:ElevenPt;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	font-size:11.0pt;
+	font-family:"Times New Roman",serif;}
+p.FronterPage, li.FronterPage, div.FronterPage
+	{mso-style-name:FronterPage;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	font-size:10.0pt;
+	font-family:"Times New Roman",serif;}
+p.FronterPage12pt, li.FronterPage12pt, div.FronterPage12pt
+	{mso-style-name:FronterPage12pt;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;}
+p.FronterPageBillHeading, li.FronterPageBillHeading, div.FronterPageBillHeading
+	{mso-style-name:FronterPageBillHeading;
+	margin-top:0in;
+	margin-right:0in;
+	margin-bottom:0in;
+	margin-left:.2in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	text-indent:-.2in;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	font-variant:small-caps;}
+p.FronterPageNOCAPS, li.FronterPageNOCAPS, div.FronterPageNOCAPS
+	{mso-style-name:FronterPageNOCAPS;
+	margin-top:0in;
+	margin-right:0in;
+	margin-bottom:0in;
+	margin-left:.2in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	text-indent:-.2in;
+	font-size:12.0pt;
+	font-family:"Times",serif;}
+p.FronterPageTBox2, li.FronterPageTBox2, div.FronterPageTBox2
+	{mso-style-name:FronterPageTBox2;
+	margin:0in;
+	margin-bottom:.0001pt;
+	font-size:10.0pt;
+	font-family:"Times New Roman",serif;}
+p.FronterPageTextBox, li.FronterPageTextBox, div.FronterPageTextBox
+	{mso-style-name:FronterPageTextBox;
+	margin:0in;
+	margin-bottom:.0001pt;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	font-weight:bold;}
+p.FronterSameAs, li.FronterSameAs, div.FronterSameAs
+	{mso-style-name:FronterSameAs;
+	margin:0in;
+	margin-bottom:.0001pt;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;}
+p.HangingAnAct, li.HangingAnAct, div.HangingAnAct
+	{mso-style-name:HangingAnAct;
+	mso-style-link:"HangingAnAct Char";
+	margin-top:0in;
+	margin-right:0in;
+	margin-bottom:0in;
+	margin-left:.2in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	text-indent:-.2in;
+	line-height:120%;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	letter-spacing:.2pt;}
+span.HangingAnActChar
+	{mso-style-name:"HangingAnAct Char";
+	mso-style-link:HangingAnAct;
+	letter-spacing:.2pt;}
+span.LeftBrackt
+	{mso-style-name:LeftBrackt;}
+span.Para10pt
+	{mso-style-name:Para10pt;
+	font-family:"Times New Roman",serif;}
+p.PrefileFronterTitle, li.PrefileFronterTitle, div.PrefileFronterTitle
+	{mso-style-name:PrefileFronterTitle;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:center;
+	font-size:17.0pt;
+	font-family:"Times New Roman",serif;
+	letter-spacing:.2pt;}
+span.RightBrackt
+	{mso-style-name:RightBrackt;}
+span.Style10pt
+	{mso-style-name:"Style 10 pt";
+	font-family:"Times New Roman",serif;}
+p.StyleFronterPage11pt, li.StyleFronterPage11pt, div.StyleFronterPage11pt
+	{mso-style-name:"Style FronterPage + 11 pt";
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;}
+p.StyleFronterPageLoweredby3pt, li.StyleFronterPageLoweredby3pt, div.StyleFronterPageLoweredby3pt
+	{mso-style-name:"Style FronterPage + Lowered by  3 pt";
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	font-size:10.0pt;
+	font-family:"Times New Roman",serif;
+	position:relative;
+	top:3.0pt;}
+p.StyleFronterSameAsPatternSolid100White, li.StyleFronterSameAsPatternSolid100White, div.StyleFronterSameAsPatternSolid100White
+	{mso-style-name:"Style FronterSameAs + Pattern\: Solid \(100%\) \(White\)";
+	margin:0in;
+	margin-bottom:.0001pt;
+	background:white;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;}
+p.StylePrefileFronterTitleLeft, li.StylePrefileFronterTitleLeft, div.StylePrefileFronterTitleLeft
+	{mso-style-name:"Style PrefileFronterTitle + Left";
+	margin-top:0in;
+	margin-right:-.2in;
+	margin-bottom:0in;
+	margin-left:0in;
+	margin-bottom:.0001pt;
+	font-size:17.0pt;
+	font-family:"Times New Roman",serif;
+	letter-spacing:.2pt;}
+p.Style1, li.Style1, div.Style1
+	{mso-style-name:Style1;
+	margin-top:0in;
+	margin-right:0in;
+	margin-bottom:0in;
+	margin-left:.5in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	font-size:10.0pt;
+	font-family:"Times New Roman",serif;}
+span.Superscript
+	{mso-style-name:Superscript;
+	font-family:"Albertus",sans-serif;
+	font-weight:bold;
+	vertical-align:super;}
+span.Whereas
+	{mso-style-name:Whereas;
+	font-family:"Times New Roman",serif;
+	font-variant:small-caps;
+	font-weight:bold;}
+p.Style10ptRight-025, li.Style10ptRight-025, div.Style10ptRight-025
+	{mso-style-name:"Style 10 pt Right\:  -0\.25\0022";
+	mso-style-link:"Style 10 pt Right\:  -0\.25\0022 Char";
+	margin-top:0in;
+	margin-right:-.25in;
+	margin-bottom:0in;
+	margin-left:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	font-size:10.0pt;
+	font-family:"Times New Roman",serif;
+	letter-spacing:.2pt;}
+span.Style10ptRight-025Char
+	{mso-style-name:"Style 10 pt Right\:  -0\.25\0022 Char";
+	mso-style-link:"Style 10 pt Right\:  -0\.25\0022";
+	letter-spacing:.2pt;}
+p.sponUdate, li.sponUdate, div.sponUdate
+	{mso-style-name:sponUdate;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:center;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	font-weight:bold;}
+p.BillFor, li.BillFor, div.BillFor
+	{mso-style-name:BillFor;
+	margin-top:0in;
+	margin-right:-.75in;
+	margin-bottom:0in;
+	margin-left:-1.0in;
+	margin-bottom:.0001pt;
+	text-align:center;
+	line-height:120%;
+	font-size:18.0pt;
+	font-family:"Times New Roman",serif;
+	letter-spacing:.2pt;}
+p.BillPropBy, li.BillPropBy, div.BillPropBy
+	{mso-style-name:BillPropBy;
+	margin-top:0in;
+	margin-right:-.75in;
+	margin-bottom:0in;
+	margin-left:-1.0in;
+	margin-bottom:.0001pt;
+	text-align:center;
+	line-height:120%;
+	font-size:17.0pt;
+	font-family:"Times New Roman",serif;
+	letter-spacing:.2pt;}
+span.BoldItal
+	{mso-style-name:BoldItal;
+	font-weight:bold;
+	font-style:italic;}
+span.CommentTextChar
+	{mso-style-name:"Comment Text Char";
+	mso-style-link:"Comment Text";
+	letter-spacing:.2pt;}
+span.CommentSubjectChar
+	{mso-style-name:"Comment Subject Char";
+	mso-style-link:"Comment Subject";
+	letter-spacing:.2pt;
+	font-weight:bold;}
+span.BalloonTextChar
+	{mso-style-name:"Balloon Text Char";
+	mso-style-link:"Balloon Text";
+	font-family:"Segoe UI",sans-serif;
+	letter-spacing:.2pt;}
+.MsoChpDefault
+	{font-size:10.0pt;}
+ /* Page Definitions */
+ @page WordSection1
+	{size:8.5in 14.0in;
+	margin:87.0pt 1.0in 1.0in 1.0in;}
+div.WordSection1
+	{page:WordSection1;}
+@page WordSection2
+	{size:8.5in 14.0in;
+	margin:1.5in 113.75pt 1.0in 113.75pt;}
+div.WordSection2
+	{page:WordSection2;}
+@page WordSection3
+	{size:8.5in 14.0in;
+	margin:1.0in 1.75in 1.2in 2.0in;}
+div.WordSection3
+	{page:WordSection3;}
+-->
+</style>
+
+</head>
+
+<body lang=EN-US>
+
+<div class=WordSection1>
+
+<p class=bpuReprint><a name=bpuFrontPg></a>[First Reprint]</p>
+
+<p class=bpuReprint><span style='font-size:10.0pt;line-height:120%'>&nbsp;</span></p>
+
+<p class=bpuReprint>SENATE COMMITTEE SUBSTITUTE FOR</p>
+
+<p class=bpuBill>SENATE, No. 3309</p>
+
+<p class=bpuWpGraphic></p>
+
+<p class=bpuState>STATE OF NEW JERSEY</p>
+
+<p class=bpuLegislature>221st LEGISLATURE</p>
+
+<p class=bpuWpGraphic>  <span style='line-height:120%;letter-spacing:0pt'>ADOPTED
+JUNE 19, 2025</span></p>
+
+<p class=bpuWpGraphic>&nbsp;</p>
+
+</div>
+
+<span style='font-size:12.0pt;line-height:120%;font-family:"Times New Roman",serif;
+letter-spacing:.2pt'><br clear=all style='page-break-before:auto'>
+</span>
+
+<div class=WordSection2>
+
+<p class=bpuWpGraphic>&nbsp;</p>
+
+<p class=bpuSponsor><span style='font-size:11.0pt;line-height:120%'>Sponsored
+by:</span></p>
+
+<p class=bpuSponsor><span style='font-size:11.0pt;line-height:120%'>Senator 
+NICHOLAS P. SCUTARI</span></p>
+
+<p class=bpuSponsor><span style='font-size:11.0pt;line-height:120%'>District 22
+(Somerset and Union)</span></p>
+
+<p class=bpuSponsor><span style='font-size:11.0pt;line-height:120%'>Senator 
+ANTHONY M. BUCCO</span></p>
+
+<p class=bpuSponsor><span style='font-size:11.0pt;line-height:120%'>District 25
+(Morris and Passaic)</span></p>
+
+<p class=bpuSponsor><span style='font-size:11.0pt;line-height:120%'>Assemblyman 
+CRAIG J. COUGHLIN</span></p>
+
+<p class=bpuSponsor><span style='font-size:11.0pt;line-height:120%'>District 19
+(Middlesex)</span></p>
+
+<p class=bpuSponsor><span style='font-size:11.0pt;line-height:120%'>Assemblyman 
+JOHN DIMAIO</span></p>
+
+<p class=bpuSponsor><span style='font-size:11.0pt;line-height:120%'>District 23
+(Hunterdon, Somerset and Warren)</span></p>
+
+<p class=bpuSponsor><span style='font-size:11.0pt;line-height:120%'>Assemblyman 
+WILLIAM B. SAMPSON, IV</span></p>
+
+<p class=bpuSponsor><span style='font-size:11.0pt;line-height:120%'>District 31
+(Hudson)</span></p>
+
+<p class=MsoNormal><span style='font-size:11.0pt;line-height:120%'>&nbsp;</span></p>
+
+<p class=bpuSponsor><span style='font-size:10.0pt;line-height:120%'>Co-Sponsored
+by:</span></p>
+
+<p class=bpuSponsor><span style='font-size:10.0pt;line-height:120%'>Senators
+Amato, Singer, Singleton, Holzapfel, Polistina, Turner, Diegnan, Pennacchio,
+Ruiz, McKnight, Zwicker, Bramnick, Steinhardt, Henry, Tiver, Space, Pou, Gopal,
+Moriarty, B.Smith, Burzichelli, Schepisi, McKeon, Cruz-Perez, Assemblymen
+Azzariti Jr., Inganamort, Barranco, Miller, Calabrese, Assemblywoman Ramirez,
+Assemblyman Marenco, Assemblywoman Donlon, Assemblyman Schnall, Assemblywoman
+Bagolie, Assemblymen Rumpf, DePhillips, Barlas, Assemblywoman Quijano,
+Assemblyman Myhre, Assemblywomen N.Munoz, Dunn, Matsikoudis, Assemblymen
+Hutchison, Greenwald, Danielsen, Verrelli, Karabinchak, Assemblywoman
+Reynolds-Jackson, Assemblymen Atkins, Spearman, Assemblywomen Haider, Fantasia,
+Assemblyman Clifton, Assemblywomen Hall, Swain, Assemblymen Webber, Torrissi,
+Assemblywomen Park, Peterpaul, Assemblymen Bailey, Kanitra, Assemblywoman
+Simmons, Assemblyman Auth, Assemblywoman Flynn, Assemblyman Egan, Assemblywoman
+Pintor Marin, Assemblyman Tully, Assemblywomen Speight, Carter and Murphy</span></p>
+
+<p class=bpuSponsor>&nbsp;</p>
+
+<p class=bpuSponsor>SYNOPSIS</p>
+
+<p class=bpuNormText>     Establishes “Motor Vehicle Open Recall Notice and
+Fair Compensation Act”; revises motor vehicle franchise agreements. </p>
+
+<p class=bpuNormText>&nbsp;</p>
+
+<p class=bpuSponsor>CURRENT VERSION OF TEXT </p>
+
+<p class=bpuNormText>     As amended by the General Assembly on June 30, 2025.</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+</div>
+
+<span style='font-size:12.0pt;line-height:120%;font-family:"Times New Roman",serif;
+letter-spacing:.2pt'><br clear=all style='page-break-before:always'>
+</span>
+
+<div class=WordSection3>
+
+<p class=HangingAnAct style='line-height:150%'><b><span style='font-variant:
+small-caps'>An Act</span></b> concerning motor vehicle open recalls and motor
+vehicle franchises, supplementing Title 56 and Title 39 of the Revised
+Statutes, and amending P.L.1989, c.24 and P.L.1977, c.84.  </p>
+
+<p class=MsoNormal style='line-height:150%'>&nbsp;</p>
+
+<p class=MsoNormal style='line-height:150%'><b>     <span style='font-variant:
+small-caps'>Be It Enacted</span></b><span style='font-size:10.0pt;line-height:
+150%'> </span><i>by the Senate and General Assembly of the State of New Jersey:</i></p>
+
+<p class=MsoNormal style='line-height:150%'>&nbsp;</p>
+
+<p class=MsoNormal style='line-height:150%'>     1.    (New section)  Sections
+1 through 5 of P.L.&nbsp;&nbsp;&nbsp;&nbsp;, c.&nbsp;&nbsp;&nbsp;
+(C.&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;) (pending before the
+Legislature as this bill) shall be known and may be cited as the “Motor Vehicle
+Open Recall Notice and Fair Compensation Act.”  </p>
+
+<p class=MsoNormal style='line-height:150%'>&nbsp;</p>
+
+<p class=MsoNormal style='line-height:150%'>     2.    (New section)  As used
+in sections 2 through <b><sup><span style='font-family:"Albertus Extra Bold",sans-serif'>1</span></sup></b><b><span
+style='font-family:"Albertus Extra Bold",sans-serif'>[</span></b>4<b><span
+style='font-family:"Albertus Extra Bold",sans-serif'>]</span></b> <u>5</u><b><sup><span
+style='font-family:"Albertus Extra Bold",sans-serif'>1</span></sup></b> of
+P.L.&nbsp;&nbsp;&nbsp;&nbsp;, c.&nbsp;&nbsp;&nbsp;
+(C.&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;) (pending before the
+Legislature as this bill):  </p>
+
+<p class=MsoNormal style='line-height:150%'>     <b><sup><span
+style='font-family:"Albertus Extra Bold",sans-serif'>1</span></sup></b><b><span
+style='font-family:"Albertus Extra Bold",sans-serif'>[</span></b>“Dealer” means
+a person who is actively engaged in the retail business of buying, selling, or
+exchanging new motor vehicles or used motor vehicles<b><span style='font-family:
+"Albertus Extra Bold",sans-serif'>]</span></b></p>
+
+<p class=MsoNormal style='line-height:150%'>     <u>“Chief administrator” means
+the Chief Administrator of the New Jersey Motor Vehicle Commission.  </u></p>
+
+<p class=MsoNormal style='line-height:150%'>     <u>“Commission” means the New
+Jersey Motor Vehicle Commission established pursuant to section 4 of P.L.2003,
+c.13 (C.39:2A-4)</u><b><sup><span style='font-family:"Albertus Extra Bold",sans-serif'>1</span></sup></b>. 
+</p>
+
+<p class=MsoNormal style='line-height:150%'>     “Do-not-drive notice” means a
+notification issued by a motor vehicle franchisor, or the National Highway
+Traffic Safety Administration, to a motor vehicle franchisee, which notice
+states that certain used motor vehicles in inventory are unsafe to drive and
+shall not be sold or leased, at either retail or wholesale, due to a recall.  </p>
+
+<p class=MsoNormal style='line-height:150%'>     <b><sup><span
+style='font-family:"Albertus Extra Bold",sans-serif'>1</span></sup></b><u>“Manufacturer”
+means an entity engaged in the business of making or assembling new motor
+vehicles that manufactures or assembles at least 10 new motor vehicles per year
+under normal business conditions.</u><b><sup><span style='font-family:"Albertus Extra Bold",sans-serif'>1</span></sup></b> 
+</p>
+
+<p class=MsoNormal style='line-height:150%'>     “Motor vehicle franchisee”
+means the same as that term is defined in section 1 of P.L.1977, c.84
+(C.56:10-13).  </p>
+
+<p class=MsoNormal style='line-height:150%'>     “Motor vehicle franchisor”
+means the same as that term is defined in section 1 of P.L.1977, c.84
+(C.56:10-13).  </p>
+
+<p class=MsoNormal style='line-height:150%'>     “New motor vehicle” means a
+new motor vehicle, as that term is defined in section 1 of P.L.1977, c.84
+(C.56:10-13), that is subject to an open recall, or has been recalled, in
+accordance with federal law.  </p>
+
+<p class=MsoNormal style='line-height:150%'>     <b><sup><span
+style='font-family:"Albertus Extra Bold",sans-serif'>1</span></sup></b><u>“</u><u>New
+motor vehicle dealer” means the same as that term is defined pursuant to
+R.S.39:10-2.</u><b><sup><span style='font-family:"Albertus Extra Bold",sans-serif'>1</span></sup></b> 
+</p>
+
+<p class=MsoNormal style='line-height:150%'>     “Open recall” means a recall
+that has not been corrected or addressed.  </p>
+
+<p class=MsoNormal style='line-height:150%'>     “Recall” means a safety or
+emissions recall on a specific motor vehicle that requires:  (1) manufacturer
+notification pursuant to 49 U.S.C. s.30118, 49 U.S.C. s.30119, or any other
+federal law or regulation; and (2) repairs or modifications to a motor vehicle <b><sup><span
+style='font-family:"Albertus Extra Bold",sans-serif'>1</span></sup></b><u>by an
+authorized new motor vehicle dealer or an authorized used motor vehicle dealer</u><b><sup><span
+style='font-family:"Albertus Extra Bold",sans-serif'>1</span></sup></b>.  </p>
+
+<p class=MsoNormal style='line-height:150%'>     “Retail” does not include
+wholesale sales, sales between <b><sup><span style='font-family:"Albertus Extra Bold",sans-serif'>1</span></sup></b><u>new
+motor vehicle dealers or used motor vehicle</u><b><sup><span style='font-family:
+"Albertus Extra Bold",sans-serif'>1</span></sup></b>dealers, or sales to owners
+or operators of motor vehicle junk businesses or motor vehicle junk yards, as
+those terms are defined in R.S.39:11-2, or any other person engaged in the business
+of dismantling, destroying, or recycling motor vehicles.  </p>
+
+<p class=MsoNormal style='line-height:150%'>     “Stop-sale notice” means a
+notification issued by a motor vehicle franchisor to its motor vehicle
+franchisee stating that certain used motor vehicles in inventory shall not be
+sold or leased, at either retail or wholesale, due to a recall.  </p>
+
+<p class=MsoNormal style='line-height:150%'>     <b><sup><span
+style='font-family:"Albertus Extra Bold",sans-serif'>1</span></sup></b><b><span
+style='font-family:"Albertus Extra Bold",sans-serif'>[</span></b>“Time of sale”
+means the period of time when the buyer executes a retail order form for the
+purchase, or lease agreement for the lease, of a used motor vehicle.<b><span
+style='font-family:"Albertus Extra Bold",sans-serif'>]<sup>1</sup></span></b></p>
+
+<p class=MsoNormal style='line-height:150%'>     “Used motor vehicle” means the
+same as that term is defined in R.S.39:10-2.  </p>
+
+<p class=MsoNormal style='line-height:150%'><b><sup><span style='font-family:
+"Albertus Extra Bold",sans-serif'>      1</span></sup></b><u>“Used motor
+vehicle dealer” means the same as that term is defined pursuant to R.S.39:10-2.</u><b><sup><span
+style='font-family:"Albertus Extra Bold",sans-serif'>1</span></sup></b>  </p>
+
+<p class=MsoNormal style='line-height:150%'><u><span style='text-decoration:
+ none'>&nbsp;</span></u></p>
+
+<p class=MsoNormal style='line-height:150%'>     3.    (New section)  Any
+corporation or association that is primarily owned by or comprised of motor
+vehicle franchisees, which corporation or association primarily represents the
+interests of motor vehicle franchisees, shall have standing to <b><sup><span
+style='font-family:"Albertus Extra Bold",sans-serif'>1</span></sup></b><b><span
+style='font-family:"Albertus Extra Bold",sans-serif'>[</span></b>file an
+administrative petition, or to<b><span style='font-family:"Albertus Extra Bold",sans-serif'>]<sup>1</sup></span></b>
+bring an action before any court of competent jurisdiction, for itself or by,
+for, or on behalf of any motor vehicle franchisee or group of motor vehicle
+franchisees for any violation of the “Franchise Practices Act,” P.L.1971, c.356
+(C.56:10-1 et seq.), as amended and supplemented, which violation was allegedly
+conducted by a motor vehicle franchisor with motor vehicle franchisees, if:  </p>
+
+<p class=MsoNormal style='line-height:150%'>     a.    at least one of the
+corporation’s or association’s members has independent standing to sue;</p>
+
+<p class=MsoNormal style='line-height:150%'>     b.    the interests that the <b><sup><span
+style='font-family:"Albertus Extra Bold",sans-serif'>1</span></sup></b><b><span
+style='font-family:"Albertus Extra Bold",sans-serif'>[</span></b>administrative
+petition or<b><span style='font-family:"Albertus Extra Bold",sans-serif'>]<sup>1</sup></span></b>
+action seeks to protect are germane to the corporation’s or association’s
+purpose; and</p>
+
+<p class=MsoNormal style='line-height:150%'>     c.    neither the claim
+asserted nor the relief requested requires any individual members of the
+corporation or association to participate in the <b><sup><span
+style='font-family:"Albertus Extra Bold",sans-serif'>1</span></sup></b><b><span
+style='font-family:"Albertus Extra Bold",sans-serif'>[</span></b>administrative
+petition or<b><span style='font-family:"Albertus Extra Bold",sans-serif'>]<sup>1</sup></span></b>
+action.  </p>
+
+<p class=MsoNormal style='line-height:150%'>&nbsp;</p>
+
+<p class=MsoNormal style='line-height:150%'>     4.    (New section) a.  If a
+part or the parts necessary to perform a recall service are not reasonably
+available to perform a recall service or repair on a used motor vehicle held
+for sale by a motor vehicle franchisee authorized to sell and service new motor
+vehicles of the same line-make within 30 days of the motor vehicle franchisor
+issuing the initial recall notice, and the motor vehicle franchisor has issued
+a stop-sale notice or do-not-drive notice on the motor vehicle, the motor
+vehicle franchisor shall compensate the motor vehicle franchisee at a prorated
+rate of at least 1.5 percent of the value of the used motor vehicle per month
+beginning 30 days after the motor vehicle franchisor issued the stop-sale
+notice or do-not-drive notice to the motor vehicle franchisee until the earlier
+of either:  </p>
+
+<p class=MsoNormal style='line-height:150%'>     (1) the date that the recall
+parts or parts necessary to perform recall service are made available; or</p>
+
+<p class=MsoNormal style='line-height:150%'>     (2) the date that the motor
+vehicle <b><sup><span style='font-family:"Albertus Extra Bold",sans-serif'>1</span></sup></b><b><span
+style='font-family:"Albertus Extra Bold",sans-serif'>[</span></b>franchisor<b><span
+style='font-family:"Albertus Extra Bold",sans-serif'>]</span></b> <u>franchisee</u><b><sup><span
+style='font-family:"Albertus Extra Bold",sans-serif'>1</span></sup></b> sells,
+trades, or otherwise disposes of a used motor vehicle that is subject to a
+stop-sale notice or do-not-drive notice.  </p>
+
+<p class=MsoNormal style='line-height:150%'>     b.    The value of a used
+motor vehicle shall be the average trade-in value for used motor vehicles as
+indicated in an independent third-party guide for the year, make, and model of
+the recalled motor vehicle.  </p>
+
+<p class=MsoNormal style='line-height:150%'>     c.    Subject to the
+provisions of section 3 of P.L.1977, c.84 (C.56:10-15), it shall be a violation
+of this section for a motor vehicle franchisor to reduce the amount of compensation
+otherwise owed to a motor vehicle franchisee through a chargeback, the removal
+of the motor vehicle franchisee from an incentive program, or a reduction in
+the amount owed under an incentive program because the motor vehicle franchisee
+has submitted a claim for reimbursement pursuant to this section.  Nothing in
+this subsection shall prohibit a motor vehicle franchisor from discontinuing an
+incentive program.  </p>
+
+<p class=MsoNormal style='line-height:150%'>     d.    All reimbursement claims
+made by motor vehicle franchisees pursuant to this section for recall remedies
+or repairs, or for compensation where no part or repair is reasonably available
+and the motor vehicle is subject to a stop-sale notice or do-not-drive notice,
+shall be subject to the same limitations and requirements as a warranty reimbursement
+claim made under section 3 of P.L.1977, c.84 (C.56:10-15).  As an alternative,
+a motor vehicle franchisor may compensate its motor vehicle franchisees under a
+national recall compensation program, provided that:  </p>
+
+<p class=MsoNormal style='line-height:150%'>     (1) compensation under the
+program is equal to or greater than the compensation provided pursuant to this
+section; or</p>
+
+<p class=MsoNormal style='line-height:150%'>     (2) the motor vehicle
+franchisor and motor vehicle franchisee otherwise agree.  </p>
+
+<p class=MsoNormal style='line-height:150%'>     e.    A motor vehicle
+franchisor may direct the manner and method in which a motor vehicle franchisee
+is required to demonstrate the inventory status of an affected used motor
+vehicle to determine eligibility under this section.  However, the manner and
+method shall not be unduly burdensome and shall not require information that is
+unduly burdensome to provide.  </p>
+
+<p class=MsoNormal style='line-height:150%'>     f.     Nothing in this section
+shall require a motor vehicle franchisor to provide total compensation to a
+motor vehicle franchisee, which compensation would exceed the total average
+trade-in value of the affected used motor vehicle as originally determined
+pursuant to subsection b. of this section.  </p>
+
+<p class=MsoNormal style='line-height:150%'>     g.    Any remedy provided to a
+motor vehicle franchisee under this section is exclusive and shall not be
+combined with any other State or federal recall compensation remedy.  </p>
+
+<p class=MsoNormal style='line-height:150%'><u><span style='text-decoration:
+ none'>&nbsp;</span></u></p>
+
+<p class=MsoNormal style='line-height:150%'>     5.    (New section) a.  As
+used in this section <b><sup><span style='font-family:"Albertus Extra Bold",sans-serif'>1</span></sup></b><b><span
+style='font-family:"Albertus Extra Bold",sans-serif'>[</span></b>:  </p>
+
+<p class=MsoNormal style='line-height:150%'>     “Chief administrator” means
+the Chief Administrator of the New Jersey Motor Vehicle Commission.  </p>
+
+<p class=MsoNormal style='line-height:150%'>     “Commission” means the New
+Jersey Motor Vehicle Commission established pursuant to section 4 of P.L.2003,
+c.13 (C.39:2A-4).         “Dealer” means a person who is actively engaged in
+the retail business of buying, selling, or exchanging new motor vehicles or
+used motor vehicles.  </p>
+
+<p class=MsoNormal style='line-height:150%'>     “Manufacturer” means an entity
+engaged in the business of making or assembling new motor vehicles and that
+manufactures or assembles at least 10 new motor vehicles per year under normal
+business conditions.  </p>
+
+<p class=MsoNormal style='text-indent:.2in;line-height:150%'>“Open recall”
+means a safety-related recall that requires:  notification by a manufacturer
+pursuant to 49 U.S.C. s.30118 or 49 U.S.C. s.30119 and a repair or modification
+to a motor vehicle by an authorized dealer<b><span style='font-family:"Albertus Extra Bold",sans-serif'>]</span></b>
+<u>, “chief administrator,” “commission,” “manufacturer,” “new motor vehicle
+dealer,” “open recall,” and “recall” have the same meaning as those terms are
+defined in section 2 of P.L.&nbsp;&nbsp;&nbsp;&nbsp;, c.&nbsp;&nbsp;&nbsp;
+(C.&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;) (pending before the
+Legislature as this bill)</u><b><sup><span style='font-family:"Albertus Extra Bold",sans-serif'>1</span></sup></b>. 
+</p>
+
+<p class=MsoNormal style='line-height:150%'>     b.    When issuing a motor
+vehicle registration or registration renewal notice, the commission shall also
+issue an open recall notice to inform a motor vehicle owner that the National
+Highway Traffic Safety Administration maintains a recall database through which
+motor vehicle owners can determine whether a motor vehicle is subject to an
+open recall.  The open recall notice shall also include:  </p>
+
+<p class=MsoNormal style='line-height:150%'>     (1) a link to the Internet
+website through which a motor vehicle owner can access the National Highway
+Traffic Safety Administration’s recall database; and</p>
+
+<p class=MsoNormal style='line-height:150%'>     (2) a statement indicating
+that each open recall may be repaired by a <b><sup><span style='font-family:
+"Albertus Extra Bold",sans-serif'>1</span></sup></b><u>new motor vehicle</u><b><sup><span
+style='font-family:"Albertus Extra Bold",sans-serif'>1</span></sup></b> dealer
+approved by the manufacturer of the motor vehicle at no cost to the owner of
+the motor vehicle, except as provided pursuant to 49 U.S.C. s.30120.  </p>
+
+<p class=MsoNormal style='line-height:150%'>     c.    (1) The commission may
+apply for any funding that may be available to defray the costs to implement
+the provisions of this section, which may include, but shall not be limited to,
+federal grants.  </p>
+
+<p class=MsoNormal style='line-height:150%'>     (2) A manufacturer that
+conducts business in the State shall assist the commission with its application
+for any funding that may be available to defray the costs of implementing the
+provisions of this section, as provided in paragraph (1) of this subsection.  </p>
+
+<p class=MsoNormal style='line-height:150%'>     d.    In the event that any
+funding sources acquired pursuant to subsection c. of this section do not cover
+the commission’s costs to implement the provisions of this section, the chief
+administrator may require each manufacturer that conducts business in the State
+to pay a fee to the commission, except that the total fees collected shall not
+exceed the actual costs incurred by the commission each year to implement the
+provisions of this section.  The amount of the fee shall be determined by the
+chief administrator each year based on documentation of the actual costs
+incurred by the commission to implement the provisions of this section, which
+documentation shall be published annually on the commission’s Internet website
+and provided directly to each manufacturer that conducts business in the
+State.  </p>
+
+<p class=MsoNormal style='line-height:150%'>     e.    The commission may
+adopt, pursuant to the “Administrative Procedure Act,” P.L.1968, c.410
+(C.52:14B-1 et seq.), rules and regulations that are necessary to implement
+this section, which rules and regulations may include enforcement and penalty
+provisions for violations.  </p>
+
+<p class=MsoNormal style='line-height:150%'>     f.     Nothing in this section
+shall alter the liability under common law of a manufacturer or <b><sup><span
+style='font-family:"Albertus Extra Bold",sans-serif'>1</span></sup></b><u>a new
+motor vehicle</u><b><sup><span style='font-family:"Albertus Extra Bold",sans-serif'>1</span></sup></b>
+dealer approved by the manufacturer to repair an open recall.  </p>
+
+<p class=MsoNormal style='line-height:150%'>     g.    The commission shall not
+be liable to any person for any act or omission related to the open recall
+notice provided pursuant to this section.  </p>
+
+<p class=MsoNormal style='line-height:150%'>&nbsp;</p>
+
+<p class=MsoNormal style='line-height:150%'>     6.    Section 1 of P.L.1989,
+c.24 (C.56:10-7.2) is amended to read as follows:  </p>
+
+<p class=MsoNormal style='line-height:150%'>     1.    The Legislature hereby
+finds and declares the following:  </p>
+
+<p class=MsoNormal style='line-height:150%'>     a.    Notwithstanding the
+enactment of the &quot;Franchise Practices Act,&quot; P.L.1971, c.356
+(C.56:10-1 et seq.), and other legislation dealing with the
+franchisor-franchisee relationship, including, but not limited to<u>,</u>
+P.L.1982, c.156 (C.56:10-17 et seq.), inequality of bargaining power continues
+to exist between motor vehicle franchisors and motor vehicle franchisees.  This
+inequality of bargaining power exists even as to motor vehicle franchisees who
+have had their franchises for many years and who have expended large sums of
+money in the promotion of their franchises.  </p>
+
+<p class=MsoNormal style='line-height:150%'>     b.    This inequality of
+bargaining power enables motor vehicle franchisors to compel motor vehicle
+franchisees to execute franchises and related leases and agreements <b><span
+style='font-family:"Albertus Extra Bold",sans-serif'>[</span></b>which<b><span
+style='font-family:"Albertus Extra Bold",sans-serif'>]</span></b> <u>that</u>
+contain terms and conditions that would not routinely be agreed to by the motor
+vehicle franchisees absent the compulsion and duress <b><span style='font-family:
+"Albertus Extra Bold",sans-serif'>[</span></b>which<b><span style='font-family:
+"Albertus Extra Bold",sans-serif'>]</span></b> <u>that</u> arise out of the
+inequality of bargaining power.  These terms and conditions are detrimental to the
+interests of the motor vehicle franchisees in that they require the motor
+vehicle franchisees to relinquish their rights <b><span style='font-family:
+"Albertus Extra Bold",sans-serif'>[</span></b>which<b><span style='font-family:
+"Albertus Extra Bold",sans-serif'>]</span></b> <u>that</u> have been
+established by the &quot;Franchise Practices Act&quot; and supplemental
+legislation and other statutes and laws of this State.  </p>
+
+<p class=MsoNormal style='line-height:150%'>     c.    As a result, motor
+vehicle franchisees have been denied the opportunity to have disputes with
+their motor vehicle franchisors arising out of the franchisor-franchisee
+relationship heard in an appropriate venue, convenient to both parties, by
+tribunals established by statute for the resolution of these disputes.  It is
+therefore necessary and in the public interest to ensure that motor vehicle
+franchisees voluntarily determine whether to agree to certain terms and
+conditions contained in franchises and related leases and agreements presented
+to them by motor vehicle franchisors and under circumstances unaffected by the
+compulsion <b><span style='font-family:"Albertus Extra Bold",sans-serif'>[</span></b>which<b><span
+style='font-family:"Albertus Extra Bold",sans-serif'>]</span></b> <u>that</u>
+arises from the inequality of bargaining power.  </p>
+
+<p class=MsoNormal style='line-height:150%'>     <u>d.    The distribution,
+sale, and service of new motor vehicles in the State of New Jersey vitally
+affects the general economy of this State, and there is a compelling public
+interest in providing a system of new motor vehicle franchisees to foster
+competition and promote motor vehicle and highway safety by ensuring there are
+qualified facilities to provide independently owned and operated sales,
+warranty, open recall, and routine service for motor vehicles.  </u></p>
+
+<p class=MsoNormal style='line-height:150%'>     <u>e.    The new motor vehicle
+franchise system encourages local investment in motor vehicle dealerships, creates
+jobs and economic activity in virtually every community in this State, and
+advances the public interest by fostering an extensive network of independent
+new motor vehicle franchisees who compete for motor vehicle sales and service
+business, offer ready access to open recall repair service and warranty
+service, when needed, and provide routine maintenance to ensure motor vehicle
+and highway safety.  </u></p>
+
+<p class=MsoNormal style='line-height:150%'>     <u>f.     There remains,
+however, a vast disparity in bargaining power between motor vehicle franchisors
+and their franchisees, which, if left unchecked, will discourage local
+investment in the motor vehicle franchise system and result in fewer new motor
+vehicle franchisees, less competition in the motor vehicle marketplace, and
+diminished consumer access to qualified motor vehicle warranty services, open
+recall repair services, and routine service facilities.  </u></p>
+
+<p class=MsoNormal style='line-height:150%'>     <u>g.    Despite prior
+enactments, many motor vehicle franchisees have found it either too risky to
+oppose their supplier or too burdensome to take on a legal challenge to their
+motor vehicle franchisors, who control the exclusive supply of motor vehicles,
+parts, and special equipment to motor vehicle franchisees.  </u></p>
+
+<p class=MsoNormal style='line-height:150%'>     <u>h.    As a result, it is
+necessary for the Legislature to further revise the laws pertaining to motor
+vehicle franchisees to strengthen and clarify certain provisions of existing
+law intended to protect the public from marketplace behavior that has the
+potential to restrict competition for sales and threaten highway safety by
+limiting consumer access to essential warranty and open recall service provided
+by neighborhood dealers of new motor vehicles.  </u></p>
+
+<p class=MsoNormal style='line-height:150%'>(cf: P.L.1989, c.24, s.1)</p>
+
+<p class=MsoNormal style='line-height:150%'>&nbsp;</p>
+
+<p class=MsoNormal style='line-height:150%'>     7.    Section 3 of P.L.1977,
+c.84 (C.56:10-15) is amended to read as follows:  </p>
+
+<p class=MsoNormal style='line-height:150%'>     3.    If any motor vehicle
+franchise shall require or permit motor vehicle franchisees to perform <u>labor</u>
+services or provide parts in satisfaction of <u>a repair service offered and
+reimbursed by the motor vehicle franchisor, including, but not limited to,</u> a
+warranty <b><span style='font-family:"Albertus Extra Bold",sans-serif'>[</span></b>issued
+by the motor vehicle franchisor<b><span style='font-family:"Albertus Extra Bold",sans-serif'>]</span></b>
+<u>, an extended warranty, a maintenance plan, a service-related plan, or a recall</u>: 
+</p>
+
+<p class=MsoNormal style='line-height:150%'>     a.    <b><span
+style='font-family:"Albertus Extra Bold",sans-serif'>[</span></b>The<b><span
+style='font-family:"Albertus Extra Bold",sans-serif'>]</span></b> <u>the</u>
+motor vehicle franchisor shall reimburse each motor vehicle franchisee for such
+<u>labor</u> services <u>, including diagnostic work,</u> as are rendered and
+for such parts as are supplied, in an amount equal to the prevailing retail
+price <b><span style='font-family:"Albertus Extra Bold",sans-serif'>[</span></b>charged
+by such motor vehicle franchisee for such services and parts in circumstances
+where such services are rendered or such parts supplied other than pursuant to
+warranty; provided that such motor vehicle franchisee's prevailing retail price
+is not unreasonable when compared with that of the holders of motor vehicle
+franchises from the same motor vehicle franchisor for identical merchandise or
+services in the geographic area in which the motor vehicle franchisee is
+engaged in business.<b><span style='font-family:"Albertus Extra Bold",sans-serif'>]</span></b>
+<u>calculated pursuant to subsections d., e., and j. of this section.  The
+average retail labor rate, average retail labor time allowance, and parts
+markup, as declared by the motor vehicle franchisee, shall become effective 30
+days following the declaration</u> <u>subject to audit by the motor vehicle
+franchisor only of the sample submitted by the motor vehicle franchisee.  Any proposed
+adjustment of the average retail labor rate, the average retail labor time allowance,
+or the parts markup made by the motor vehicle franchisor shall be based only on
+an audit of that sample;</u></p>
+
+<p class=MsoNormal style='line-height:150%'>     b.    <b><span
+style='font-family:"Albertus Extra Bold",sans-serif'>[</span></b>The<b><span
+style='font-family:"Albertus Extra Bold",sans-serif'>]</span></b> <u>the</u>
+motor vehicle franchisor shall not by agreement, by restrictions upon
+reimbursement, or otherwise <b><span style='font-family:"Albertus Extra Bold",sans-serif'>[</span></b>,<b><span
+style='font-family:"Albertus Extra Bold",sans-serif'>]</span></b> restrict the
+nature and extent of <u>labor</u> services to be rendered or parts to be
+provided so that such restriction prevents the motor vehicle franchisee from
+satisfying the warranty by rendering <u>labor</u> services in a good and
+workmanlike manner and providing parts <b><span style='font-family:"Albertus Extra Bold",sans-serif'>[</span></b>which<b><span
+style='font-family:"Albertus Extra Bold",sans-serif'>]</span></b> <u>that</u>
+are required in accordance with generally accepted standards.  Any such
+restriction shall constitute a prohibited practice hereunder <b><span
+style='font-family:"Albertus Extra Bold",sans-serif'>[</span></b>.<b><span
+style='font-family:"Albertus Extra Bold",sans-serif'>]</span></b> <u>;</u></p>
+
+<p class=MsoNormal style='line-height:150%'>     c.    <b><span
+style='font-family:"Albertus Extra Bold",sans-serif'>[</span></b>The<b><span
+style='font-family:"Albertus Extra Bold",sans-serif'>]</span></b> <u>the</u>
+motor vehicle franchisor shall reimburse the motor vehicle franchisee pursuant
+to subsection a. of this section, without deduction, for <u>labor</u> services
+performed on, and parts supplied for, a motor vehicle by the motor vehicle
+franchisee in good faith and in accordance with generally accepted standards,
+notwithstanding any requirement that the motor vehicle franchisor accept the
+return of the motor vehicle or make payment to a consumer with respect to the
+motor vehicle pursuant to the provisions of P.L.1988, c.123 (C.56:12-29 et
+seq.) <b><span style='font-family:"Albertus Extra Bold",sans-serif'>[</span></b>.<b><span
+style='font-family:"Albertus Extra Bold",sans-serif'>]</span></b> <u>;</u></p>
+
+<p class=MsoNormal style='line-height:150%'>     d.    <b><span
+style='font-family:"Albertus Extra Bold",sans-serif'>[</span></b>For<b><span
+style='font-family:"Albertus Extra Bold",sans-serif'>]</span></b> <u>for</u>
+the purposes of this section, the &quot;prevailing retail price&quot; charged
+by:  (1) a motor vehicle franchisee for parts means the price paid by the motor
+vehicle franchisee for those parts, including all shipping and other charges,
+multiplied by the sum of 1.0 and the franchisee's average percentage <u>parts</u>
+markup over the price paid by the motor vehicle franchisee for parts purchased
+by the motor vehicle franchisee from the motor vehicle franchisor and sold at
+retail.  The motor vehicle franchisee may establish average percentage <u>parts</u>
+markup under this section by submitting to the motor vehicle franchisor 100
+sequential customer paid service repair orders or 90 days of customer paid
+service repair orders, whichever is less, covering repairs made no more than
+180 days before the submission, and declaring <b><span style='font-family:"Albertus Extra Bold",sans-serif'>[</span></b>what<b><span
+style='font-family:"Albertus Extra Bold",sans-serif'>]</span></b> the average percentage
+<u>parts</u> markup <b><span style='font-family:"Albertus Extra Bold",sans-serif'>[</span></b>is<b><span
+style='font-family:"Albertus Extra Bold",sans-serif'>]</span></b>.  The average
+percentage <u>parts</u> markup so declared shall go into effect 30 days
+following the declaration subject to audit <b><span style='font-family:"Albertus Extra Bold",sans-serif'>[</span></b>of
+the submitted repair orders by the motor vehicle franchisor and adjustment of
+the average percentage markup based on that audit.  Only retail sales not
+involving warranty repairs, parts covered by subsection e. of this section, or
+parts supplied for routine vehicle maintenance, shall be considered in
+calculating average percentage markup.  No motor vehicle franchisor shall
+require a motor vehicle franchisee to establish average percentage markup by a
+methodology, or by requiring information, that is unduly burdensome or time
+consuming to provide, including, but not limited to, part by part or
+transaction by transaction calculations<b><span style='font-family:"Albertus Extra Bold",sans-serif'>]</span></b>
+<u>by the motor vehicle franchisor only of the sample submitted by the motor
+vehicle franchisee.  Any proposed adjustment of the average parts markup by the
+motor vehicle franchisor shall be based only on an audit of that sample</u>.  A
+motor vehicle franchisee shall not request a change in the average percentage <u>parts</u>
+markup more than twice in one calendar year; and (2) a recreational motor
+vehicle franchisee for parts means actual wholesale cost, plus a minimum <b><span
+style='font-family:"Albertus Extra Bold",sans-serif'>[</span></b>30%<b><span
+style='font-family:"Albertus Extra Bold",sans-serif'>]</span></b> <u>30 percent</u>
+handling charge and any freight costs incurred to return the removed parts to
+the motor vehicle franchisor <b><span style='font-family:"Albertus Extra Bold",sans-serif'>[</span></b>.<b><span
+style='font-family:"Albertus Extra Bold",sans-serif'>]</span></b> <u>;</u></p>
+
+<p class=MsoNormal style='line-height:150%'>     e.    <b><span
+style='font-family:"Albertus Extra Bold",sans-serif'>[</span></b>If<b><span
+style='font-family:"Albertus Extra Bold",sans-serif'>]</span></b> <u>(1) if</u>
+a motor vehicle franchisor supplies <u>, or causes to be supplied,</u> a part
+or parts for use in a repair rendered under a warranty <b><span
+style='font-family:"Albertus Extra Bold",sans-serif'>[</span></b>other than by
+sale of that part or parts to the motor vehicle franchisee, the motor vehicle
+franchisee shall be entitled to compensation equivalent to the motor vehicle
+franchisee's average percentage markup on the part or parts, as if the part or
+parts had been sold to the motor vehicle franchisee by the motor vehicle
+franchisor.<b><span style='font-family:"Albertus Extra Bold",sans-serif'>]</span></b>
+<u>, an extended warranty, a maintenance plan, a service-related plan, a
+recall, or other work that is also offered and reimbursed by the motor vehicle
+franchisor, at no cost or at a reduced cost for use in performing the repair
+work, the franchisor shall compensate the motor vehicle franchisee in the same
+manner as the motor vehicle franchisor compensates the motor vehicle franchisee
+under this section by paying the motor vehicle franchisee for the franchisee’s
+cost of the part, if any, plus an amount equal to the franchisee’s parts markup
+multiplied by the wholesale value of the part.  The wholesale value of the part
+shall be the greater of:  </u></p>
+
+<p class=MsoNormal style='line-height:150%'>     <u>(a)   the amount the motor vehicle
+franchisee paid for the part or a substantially identical part;</u></p>
+
+<p class=MsoNormal style='line-height:150%'>     <u>(b)  the cost of the part
+in a current or prior established price schedule issued by the motor vehicle franchisor
+or issued by a third party that has previously supplied the part to the motor
+vehicle franchisee;</u></p>
+
+<p class=MsoNormal style='line-height:150%'>     <u>(c)   the cost of a
+substantially identical part in a current or prior established price schedule
+issued by the motor vehicle</u> <u>franchisor or by a third party; or</u></p>
+
+<p class=MsoNormal style='line-height:150%'>     <u>(d)  the reasonable
+wholesale price for the part.  </u></p>
+
+<p class=MsoNormal style='line-height:150%'>     <u>(2)</u> The requirements of
+this section shall not apply to <u>electric propulsion batteries,</u> entire
+engine assemblies<u>,</u> and entire transmission assemblies.  In the case of
+those <b><span style='font-family:"Albertus Extra Bold",sans-serif'>[</span></b>assemblies<b><span
+style='font-family:"Albertus Extra Bold",sans-serif'>]</span></b> <u>parts</u>,
+the motor vehicle franchisor shall reimburse the motor vehicle franchisee in
+the amount of <b><span style='font-family:"Albertus Extra Bold",sans-serif'>[</span></b>30%<b><span
+style='font-family:"Albertus Extra Bold",sans-serif'>]</span></b> <u>30 percent</u>
+of what the motor vehicle franchisee would have paid the motor vehicle
+franchisor for the <b><span style='font-family:"Albertus Extra Bold",sans-serif'>[</span></b>assembly<b><span
+style='font-family:"Albertus Extra Bold",sans-serif'>]</span></b> <u>part</u>
+if the <b><span style='font-family:"Albertus Extra Bold",sans-serif'>[</span></b>assembly<b><span
+style='font-family:"Albertus Extra Bold",sans-serif'>]</span></b> <u>part</u>
+had not been supplied by the franchisor other than by the sale of that <b><span
+style='font-family:"Albertus Extra Bold",sans-serif'>[</span></b>assembly<b><span
+style='font-family:"Albertus Extra Bold",sans-serif'>]</span></b> <u>part</u> to
+the motor vehicle franchisee <b><span style='font-family:"Albertus Extra Bold",sans-serif'>[</span></b>.<b><span
+style='font-family:"Albertus Extra Bold",sans-serif'>]</span></b> <u>;</u></p>
+
+<p class=MsoNormal style='line-height:150%'>     f.     <b><span
+style='font-family:"Albertus Extra Bold",sans-serif'>[</span></b>The<b><span
+style='font-family:"Albertus Extra Bold",sans-serif'>]</span></b> <u>the</u>
+motor vehicle franchisor shall reimburse the motor vehicle franchisee for parts
+supplied and <u>labor</u> services rendered under a warranty<u>, an extended
+warranty, a maintenance plan, or a service-related plan offered by the motor
+vehicle franchisor</u> within 30 days after approval of a claim for
+reimbursement.  All claims for reimbursement shall be approved or disapproved
+within 30 days after receipt of the claim by the motor vehicle franchisor. 
+When a claim is disapproved, the motor vehicle franchisee shall be notified in
+writing of the grounds for the disapproval.  No claim that has been approved
+and paid shall be charged back to the motor vehicle franchisee unless it can be
+shown that the claim was false or fraudulent, that the <u>labor</u> services
+were not properly performed, that the parts or <u>labor</u> services were
+unnecessary to correct the defective condition, or that the motor vehicle
+franchisee failed to reasonably substantiate the claim in accordance with
+reasonable written requirements of the motor vehicle franchisor, provided that
+the motor vehicle franchisee had been notified of the requirements prior to the
+time the claim arose and the requirements were in effect at the time the claim
+arose.  A motor vehicle franchisor shall not audit a claim after the expiration
+of 12 months following the payment of the claim unless the motor vehicle
+franchisor has reasonable grounds to believe that the claim was fraudulent <b><span
+style='font-family:"Albertus Extra Bold",sans-serif'>[</span></b>.<b><span
+style='font-family:"Albertus Extra Bold",sans-serif'>]</span></b> <u>;</u></p>
+
+<p class=MsoNormal style='line-height:150%'>     g.    <b><span
+style='font-family:"Albertus Extra Bold",sans-serif'>[</span></b>The<b><span
+style='font-family:"Albertus Extra Bold",sans-serif'>]</span></b> <u>the</u>
+obligations imposed on motor vehicle franchisors by this section shall apply to
+any parent, subsidiary, affiliate<u>,</u> or agent of the motor vehicle
+franchisor, any person under common ownership or control, any employee of the
+motor vehicle franchisor and any person holding <b><span style='font-family:
+"Albertus Extra Bold",sans-serif'>[</span></b>1%<b><span style='font-family:
+"Albertus Extra Bold",sans-serif'>]</span></b> <u>one percent</u> or more of
+the shares of any class of securities or other ownership interest in the motor
+vehicle franchisor, if a warranty or service or repair plan is issued by that
+person instead of or in addition to one issued by the motor vehicle franchisor <b><span
+style='font-family:"Albertus Extra Bold",sans-serif'>[</span></b>.<b><span
+style='font-family:"Albertus Extra Bold",sans-serif'>]</span></b> <u>;</u></p>
+
+<p class=MsoNormal style='line-height:150%'>     h.    <b><span
+style='font-family:"Albertus Extra Bold",sans-serif'>[</span></b>The<b><span
+style='font-family:"Albertus Extra Bold",sans-serif'>]</span></b> <u>the</u>
+provisions of this section shall also apply to <u>motor vehicle</u> franchisor
+administered service and repair plans:  </p>
+
+<p class=MsoNormal style='line-height:150%'>     (1)  if the motor vehicle
+franchisee offers for sale only the <u>motor vehicle</u> franchisor
+administered service or repair plan; or</p>
+
+<p class=MsoNormal style='line-height:150%'>     (2)  if the motor vehicle
+franchisee is paid its prevailing retail price for all service or repair plans <u>that</u>
+the motor vehicle franchisee offers for sale to purchasers of new motor
+vehicles; <b><span style='font-family:"Albertus Extra Bold",sans-serif'>[</span></b>or<b><span
+style='font-family:"Albertus Extra Bold",sans-serif'>]</span></b></p>
+
+<p class=MsoNormal style='line-height:150%'>     (3)  for the first 36,000
+miles of coverage under the <u>motor vehicle</u> franchisor administered
+service or repair plan, if the warranty offered by the motor vehicle franchisor
+on the motor vehicle provides coverage for less than 36,000 miles; or</p>
+
+<p class=MsoNormal style='line-height:150%'>     (4)  for motor vehicles
+covered by a <u>motor vehicle</u> franchisor administered service or repair
+plan, if the motor vehicle franchisee does not offer for sale the <u>motor
+vehicle</u> franchisor administered service or repair plan.  </p>
+
+<p class=MsoNormal style='line-height:150%'>     With respect to <u>motor
+vehicle</u> franchisor administered service or repair plans covering only
+routine maintenance service, this section applies only to those plans sold to
+customers on or after the effective date of P.L.1999, c.45 <b><span
+style='font-family:"Albertus Extra Bold",sans-serif'>[</span></b>.<b><span
+style='font-family:"Albertus Extra Bold",sans-serif'>]</span></b> <u>;</u><span
+class=MsoCommentReference><span style='font-size:8.0pt;line-height:150%'> </span></span></p>
+
+<p class=MsoNormal style='line-height:150%'>     i.     <b><span
+style='font-family:"Albertus Extra Bold",sans-serif'>[</span></b>A<b><span
+style='font-family:"Albertus Extra Bold",sans-serif'>]</span></b> <u>a</u>
+motor vehicle franchisor shall make payment to a motor vehicle franchisee
+pursuant to incentive, bonus, sales, performance<u>,</u> or other programs
+within 30 days after receipt of a claim from the motor vehicle franchisee. 
+When a claim is disapproved, the motor vehicle franchisee shall be notified in
+writing of the grounds for disapproval.  No claim shall be disapproved unless
+it can be shown that the claim was false or fraudulent, or that the motor
+vehicle franchisee failed to reasonably substantiate the claim in accordance
+with reasonable written requirements of the motor vehicle franchisor, provided
+that the motor vehicle franchisee had been notified of the requirements prior
+to the time the claim arose and the requirements were in effect at the time the
+claim arose.  A motor vehicle franchisor shall not audit a claim after the
+expiration of 12 months following the payment of the claim <b><span
+style='font-family:"Albertus Extra Bold",sans-serif'>[</span></b>.<b><span
+style='font-family:"Albertus Extra Bold",sans-serif'>]</span></b> <u>;</u></p>
+
+<p class=MsoNormal style='line-height:150%'>     <u>j.     (1) a calculation of
+the retail rate customarily charged by the dealer for parts markup shall not
+include the following:  </u></p>
+
+<p class=MsoNormal style='line-height:150%'>     <u>(a) discounts for retail
+customer repairs or special or promotional events offered by a manufacturer,
+manufacturer branch, distributor, or distributor branch;</u></p>
+
+<p class=MsoNormal style='line-height:150%'>     <u>(b) parts sold or repairs
+performed at wholesale;</u></p>
+
+<p class=MsoNormal style='line-height:150%'>     <u>(c) routine maintenance,
+including, but not limited to, the replacement of brakes, bulbs, fluids, filters,
+batteries, and belts that are not provided in the course of or related to a
+repair;</u></p>
+
+<p class=MsoNormal style='line-height:150%'>     <u>(d) items that do not have
+individual part numbers, including, but not limited to, nuts, bolts, and
+fasteners;</u></p>
+
+<p class=MsoNormal style='line-height:150%'>     <u>(e) vehicle reconditioning;</u></p>
+
+<p class=MsoNormal style='line-height:150%'>     <u>(f) accessories;</u></p>
+
+<p class=MsoNormal style='line-height:150%'>     <u>(g) repairs of conditions
+caused by a collision, a road hazard, natural forces, vandalism, theft, or
+negligent or deliberate damage by an owner, operator, or third party;</u></p>
+
+<p class=MsoNormal style='line-height:150%'>     <u>(h) parts sold or repairs
+performed for insurance carriers;</u></p>
+
+<p class=MsoNormal style='line-height:150%'>     <u>(i) vehicle emission inspections
+required by law;</u></p>
+
+<p class=MsoNormal style='line-height:150%'>     <u>(j) manufacturer-approved
+goodwill or policy repairs or replacements;</u></p>
+
+<p class=MsoNormal style='line-height:150%'>     <u>(k) repairs for a
+government agency or a service contract provider employed as an agent of a
+government agency;</u></p>
+
+<p class=MsoNormal style='line-height:150%'>     <u>(l) repairs with
+aftermarket parts when calculating a retail parts rate, not when calculating a
+retail labor rate;</u></p>
+
+<p class=MsoNormal style='line-height:150%'>     <u>(m) repairs on aftermarket
+parts;</u></p>
+
+<p class=MsoNormal style='line-height:150%'>     <u>(n) replacement of tires or
+work on tires, including wheel alignments or tire rotations; or</u></p>
+
+<p class=MsoNormal style='line-height:150%'>     <u>(o) repairs of motor
+vehicles owned by the franchisee or an employee of a franchisee at the time of
+the repair;</u></p>
+
+<p class=MsoNormal style='line-height:150%'>     <u>(2) a calculation of the
+retail labor time allowance customarily charged by the dealer for customer paid
+repairs shall not include the following:  </u></p>
+
+<p class=MsoNormal style='line-height:150%'>     <u>(a) discounts for retail
+customer repairs or special or promotional events offered by a manufacturer,
+manufacturer branch, distributor,</u> <u>or distributor branch;</u></p>
+
+<p class=MsoNormal style='line-height:150%'>     <u>(b) parts sold or repairs
+performed at wholesale;</u></p>
+
+<p class=MsoNormal style='line-height:150%'>     <u>(c) routine maintenance,
+including, but not limited to, the replacement of brakes, bulbs, fluids, filters,
+batteries, and belts that are not provided in the course of or related to a
+repair;</u></p>
+
+<p class=MsoNormal style='line-height:150%'>     <u>(d) items that do not have
+individual part numbers, including, but not limited to, nuts, bolts, and
+fasteners;</u></p>
+
+<p class=MsoNormal style='line-height:150%'>     <u>(e) vehicle reconditioning;</u></p>
+
+<p class=MsoNormal style='line-height:150%'>     <u>(f) accessories;</u></p>
+
+<p class=MsoNormal style='line-height:150%'>     <u>(g) repairs of conditions
+caused by a collision, a road hazard, natural forces, vandalism, theft, or
+negligent or deliberate damage by an owner, operator, or third party;</u></p>
+
+<p class=MsoNormal style='line-height:150%'>     <u>(h) parts sold or repairs
+performed for insurance carriers;</u></p>
+
+<p class=MsoNormal style='line-height:150%'>     <u>(i) vehicle emission inspections
+required by law;</u></p>
+
+<p class=MsoNormal style='line-height:150%'>     <u>(j) manufacturer-approved
+goodwill or policy repairs or replacements;</u></p>
+
+<p class=MsoNormal style='line-height:150%'>     <u>(k) repairs for a
+government agency or a service contract provider employed as an agent of a
+government agency;</u></p>
+
+<p class=MsoNormal style='line-height:150%'>     <u>(l) repairs with
+aftermarket parts when calculating a retail parts rate, not when calculating a
+retail labor rate;</u></p>
+
+<p class=MsoNormal style='line-height:150%'>     <u>(m) repairs on aftermarket
+parts;</u></p>
+
+<p class=MsoNormal style='line-height:150%'>     <u>(n) replacement of tires or
+work on tires, including wheel alignments or tire rotations; or</u></p>
+
+<p class=MsoNormal style='line-height:150%'>     <u>(o) repairs of motor
+vehicles owned by the franchisee or an employee of a franchisee at the time of
+the repair; and</u></p>
+
+<p class=MsoNormal style='line-height:150%'>     <u>(3) a calculation of the
+retail labor rate customarily charged by the dealer for customer paid repairs
+shall not include the following:  </u></p>
+
+<p class=MsoNormal style='line-height:150%'>     <u>(a) discounts for retail
+customer repairs or special or promotional events offered by a manufacturer,
+manufacturer branch, distributor,</u> <u>or distributor branch;</u></p>
+
+<p class=MsoNormal style='line-height:150%'>     <u>(b) parts sold or repairs
+performed at wholesale;</u></p>
+
+<p class=MsoNormal style='line-height:150%'>     <u>(c) routine maintenance,
+including, but not limited to, the replacement of brakes, bulbs, fluids, filters,
+batteries, and belts that are not provided in the course of or related to a
+repair;</u></p>
+
+<p class=MsoNormal style='line-height:150%'>     <u>(d) items that do not have
+individual part numbers, including, but not limited to, nuts, bolts, and
+fasteners;</u></p>
+
+<p class=MsoNormal style='line-height:150%'>     <u>(e) vehicle reconditioning;</u></p>
+
+<p class=MsoNormal style='line-height:150%'>     <u>(f) accessories;</u></p>
+
+<p class=MsoNormal style='line-height:150%'>     <u>(g) repairs of conditions
+caused by a collision, a road hazard, natural forces, vandalism, theft, or
+negligent or deliberate damage by an owner, operator, or third party;</u></p>
+
+<p class=MsoNormal style='line-height:150%'>     <u>(h) parts sold or repairs
+performed for insurance carriers;</u></p>
+
+<p class=MsoNormal style='line-height:150%'>     <u>(i) vehicle emission
+inspections required by law;</u></p>
+
+<p class=MsoNormal style='line-height:150%'>     <u>(j) manufacturer-approved
+goodwill or policy repairs or replacements;</u></p>
+
+<p class=MsoNormal style='line-height:150%'>     <u>(k) repairs for a
+government agency or a service contract provider employed as an agent of a
+government agency;</u></p>
+
+<p class=MsoNormal style='line-height:150%'>     <u>(l) repairs with
+aftermarket parts when calculating a retail parts rate but not when calculating
+a retail labor rate;</u></p>
+
+<p class=MsoNormal style='line-height:150%'>     <u>(m) repairs on aftermarket
+parts;</u></p>
+
+<p class=MsoNormal style='line-height:150%'>     <u>(n) replacement of tires or
+work on tires, including wheel alignments or tire rotations; or</u></p>
+
+<p class=MsoNormal style='line-height:150%'>     <u>(o) repairs of motor
+vehicles owned by the franchisee or an employee of the franchisee at the time
+of the repair;</u></p>
+
+<p class=MsoNormal style='line-height:150%'>     <u>k.    (1) a motor vehicle franchisor
+shall not:  </u></p>
+
+<p class=MsoNormal style='line-height:150%'>     <u>(a) impose unreasonable
+handling procedures or unreasonable handling charges upon its motor vehicle franchisees
+for return or disposal of any part, including electric propulsion batteries,
+dangerous or unexploded air bag units, or seat belt tensioners;</u></p>
+
+<p class=MsoNormal style='line-height:150%'>     <u>(b) penalize or charge a motor
+vehicle franchisee for the return of a defective electric propulsion battery
+that is returned to the motor vehicle franchisor within 60 days of its removal
+from a vehicle under warranty service, extended warranty service, a maintenance
+plan, a service-related plan, a recall, or other work that is also offered and reimbursed
+by the motor vehicle franchisor; or</u></p>
+
+<p class=MsoNormal style='line-height:150%'>     <u>(c) charge a dealer more
+for a late return than the wholesale price charged to the dealer for the
+electric propulsion battery.</u></p>
+
+<p class=MsoNormal style='line-height:150%'>     <u>(2) A franchisor shall
+compensate a franchisee for labor time to package and return ship an electric
+propulsion battery and shall supply the franchisee with appropriate packaging
+to facilitate the return;</u></p>
+
+<p class=MsoNormal style='line-height:150%'>     <u>l.     for the purposes of
+this section, the prevailing retail price for labor shall be the average hourly
+labor rate charged to retail customers.  A motor vehicle franchisee may
+establish its average labor rate under this section by submitting to the motor
+vehicle franchisor 100 sequential customer paid service repair orders or 90
+days of customer paid service repair orders, whichever is less, covering
+customer paid repairs made no more than180 days before the submission.  The
+average retail labor rate shall be calculated by multiplying the total labor
+charges in the sample by 1.0 and dividing that amount by the total number of
+labor hours in the sample.  The average retail labor rate so declared shall go
+into effect 30 days following the declaration subject to audit by the motor
+vehicle franchisor only of the sample submitted by the motor vehicle franchisee. 
+Any proposed adjustment of the average retail labor rate made by the motor
+vehicle franchisor shall be based solely on an audit of that sample;</u></p>
+
+<p class=MsoNormal style='line-height:150%'>     <u>m.   a motor vehicle
+franchisor shall provide adequate and fair compensation to each motor vehicle
+franchisee for labor services rendered for a repair in an amount not less than
+the amount a retail customer pays for the same labor services with regard to
+labor time.  A motor vehicle franchisee may apply to its motor vehicle franchisor
+to be reimbursed for labor time according to, at the motor vehicle</u> <u>franchisee’s
+discretion, an established average retail labor time allowance, in lieu of the motor
+vehicle franchisor’s labor time guide for franchisor-paid repairs or service,
+by submitting to the motor vehicle franchisor the multiplier established by
+taking the number of hours billed in 100 sequential customer paid service
+repair orders or 90 days of customer paid service repair orders, whichever is
+less, covering repairs made no more than 180 days before the submission, and
+dividing that by the number of hours permitted by the motor vehicle franchisor
+for any such repairs under the motor vehicle</u> <u>franchisor’s labor time
+guide for franchisor-paid repairs or service.  The resulting quotient shall be
+applied to the motor vehicle</u> <u>franchisor’s labor time guide to establish
+the motor vehicle</u> <u>franchisee’s average retail labor time allowance.  The
+average retail labor time allowance so declared shall go into effect 30 days
+following the declaration subject to audit by the motor vehicle franchisor only
+of the sample submitted by the motor vehicle franchisee.  Any proposed adjustment
+of the average labor time allowance made by the motor vehicle franchisor shall
+be based only on an audit of that sample.  </u></p>
+
+<p class=MsoNormal style='line-height:150%'>     <u>Upon payment of a claim for
+labor services under this section by the motor vehicle franchisor to the motor
+vehicle franchisee, the motor vehicle franchisee shall compensate its factory-certified
+flat rate technicians performing work on a warranty, an extended warranty, a maintenance
+plan, a service-related plan, a recall, or other work that is also offered and
+reimbursed by the motor vehicle franchisor;</u></p>
+
+<p class=MsoNormal style='line-height:150%'>     <u>n.    a motor vehicle
+franchisee shall not request a change in the average percentage parts markup, labor
+time allowance<b><i>,</i></b> or retail labor rate more than twice in one
+calendar year;</u></p>
+
+<p class=MsoNormal style='line-height:150%'>     <u>o.    a motor vehicle
+franchisor shall not recover its costs, except as provided in this section,
+from a motor vehicle franchisee within this State, including, but not limited
+to, an increase in the wholesale price of a vehicle or a surcharge imposed on a
+motor vehicle franchisee solely, which increase is intended to recover the cost
+of reimbursing a motor vehicle franchisee for parts and service pursuant to
+this section.  However, a motor vehicle franchisor shall not be prohibited from
+increasing prices for vehicles or parts in the normal course of business;</u></p>
+
+<p class=MsoNormal style='line-height:150%'>     <u>p.    a motor vehicle
+franchisor shall not charge back any claim paid for labor services and parts
+provided in the performance of a warranty, an extended warranty, a maintenance
+plan, a service-related plan, a recall, or other work that is also offered and reimbursed
+by the motor vehicle franchisor for an incentive, bonus, sales, performance, or
+other program without providing written notice to the motor vehicle franchisee
+within 30 days from the audit, which explains in detail the basis for each of
+the proposed chargebacks and the methodology by which the franchisee was
+selected for audit or review.  After all internal dispute resolution processes
+provided through the motor vehicle franchisor have been resolved, the motor
+vehicle franchisor shall provide final notice to the motor vehicle franchisee
+of the final amount of the proposed chargeback.  If the motor vehicle franchisee
+or its representative institutes an administrative or judicial action for a
+violation of the “Franchise Practices Act,” P.L.1971, c.356 (C.56:10-1 et
+seq.),</u> <u>challenging the chargeback within 30 days of the receipt of the
+final notice, the total proposed chargeback amounts shall be stayed, without
+bond, until the final judgment has been rendered in the action.  A motor
+vehicle franchisor shall not deny or charge back a claim paid for labor
+services and parts provided in the performance of an open recall, warranty, or
+other service agreement or for an incentive, bonus, sales, performance, or
+other program unless the motor vehicle franchisor satisfies its burden of proof
+that the motor vehicle franchisee did not make a good faith effort to comply
+with the reasonable written procedures of the motor vehicle franchisor, that
+the motor vehicle franchisee did not actually perform the work, or that the
+claim was materially false or fraudulent.  A motor vehicle franchisor shall not
+deny or charge back a claim due to an administrative or scrivener’s error in
+the submission of the claim; and</u></p>
+
+<p class=MsoNormal style='line-height:150%'>     <u>q.    a motor vehicle
+franchisor shall not unilaterally reduce or otherwise manipulate the price of
+parts required for a warranty, an extended warranty, a maintenance plan, a
+service-related plan, a recall, or other work that is also offered and reimbursed
+by the motor vehicle franchisor in a manner that unfairly and unilaterally
+allows the motor vehicle franchisor to reduce the level of compensation paid to
+motor vehicle franchisees, including changes to price within 60 or fewer days
+preceding an announcement of a recall, any time after a recall, or after a
+warranty claim has arisen.  A motor vehicle franchisor shall not manipulate the
+price of parts required for warranty or open recall services by creating a new
+or additional part number for the same part used in warranty or recall repair
+in a manner that unfairly and unilaterally allows the motor vehicle franchisor
+to reduce the level of compensation paid to motor vehicle franchisees for
+warranty and open recall services that the motor vehicle franchisees provide to
+consumers.  </u></p>
+
+<p class=MsoNormal style='line-height:150%'>(cf: P.L.2011, c.66, s.5)</p>
+
+<p class=MsoNormal style='line-height:150%'>&nbsp;</p>
+
+<p class=MsoNormal style='line-height:150%'>     8.    This act shall take
+effect on the first day of the <b><sup><span style='font-family:"Albertus Extra Bold",sans-serif'>1</span></sup></b><b><span
+style='font-family:"Albertus Extra Bold",sans-serif'>[</span></b>fourth<b><span
+style='font-family:"Albertus Extra Bold",sans-serif'>]</span></b> <u>seventh</u><b><sup><span
+style='font-family:"Albertus Extra Bold",sans-serif'>1</span></sup></b> month
+following enactment and shall apply to motor vehicle franchise agreements in
+effect on or after the effective date of P.L.&nbsp;&nbsp;&nbsp;&nbsp;,
+c.&nbsp;&nbsp;&nbsp; (C.&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;)
+(pending before the Legislature as this bill) but shall not apply retroactively
+to any cause of action that shall have arisen prior to the effective date of
+P.L.&nbsp;&nbsp;&nbsp;&nbsp;, c.&nbsp;&nbsp;&nbsp;
+(C.&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;) (pending before the
+Legislature as this bill). </p>
+
+</div>
+
+</body>
+
+</html>

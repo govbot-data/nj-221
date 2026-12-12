@@ -1,0 +1,628 @@
+<html>
+
+<head>
+<meta http-equiv=Content-Type content="text/html; charset=windows-1252">
+<meta name=Generator content="Microsoft Word 15 (filtered)">
+<title>A105</title>
+<style>
+<!--
+ /* Font Definitions */
+ @font-face
+	{font-family:"Cambria Math";
+	panose-1:2 4 5 3 5 4 6 3 2 4;}
+@font-face
+	{font-family:"Albertus Extra Bold";
+	panose-1:2 14 8 2 4 3 4 2 2 4;}
+@font-face
+	{font-family:Marlett;
+	panose-1:0 0 0 0 0 0 0 0 0 0;}
+@font-face
+	{font-family:Tahoma;
+	panose-1:2 11 6 4 3 5 4 4 2 4;}
+@font-face
+	{font-family:Times;
+	panose-1:2 2 6 3 6 4 5 2 3 4;}
+@font-face
+	{font-family:Albertus;
+	panose-1:0 0 0 0 0 0 0 0 0 0;}
+ /* Style Definitions */
+ p.MsoNormal, li.MsoNormal, div.MsoNormal
+	{margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	line-height:120%;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	letter-spacing:.2pt;}
+p.MsoHeader, li.MsoHeader, div.MsoHeader
+	{margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;}
+p.MsoFooter, li.MsoFooter, div.MsoFooter
+	{margin:0in;
+	margin-bottom:.0001pt;
+	font-size:9.0pt;
+	font-family:"Times New Roman",serif;
+	font-weight:bold;}
+p.MsoDocumentMap, li.MsoDocumentMap, div.MsoDocumentMap
+	{margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	background:navy;
+	font-size:12.0pt;
+	font-family:"Tahoma",sans-serif;}
+p.FronterPage, li.FronterPage, div.FronterPage
+	{mso-style-name:FronterPage;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	font-size:10.0pt;
+	font-family:"Times New Roman",serif;}
+span.Para10pt
+	{mso-style-name:Para10pt;
+	font-family:"Times New Roman",serif;}
+p.PrefileFronterTitle, li.PrefileFronterTitle, div.PrefileFronterTitle
+	{mso-style-name:PrefileFronterTitle;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:center;
+	font-size:17.0pt;
+	font-family:"Times New Roman",serif;
+	letter-spacing:.2pt;}
+p.StylePrefileFronterTitleLeft, li.StylePrefileFronterTitleLeft, div.StylePrefileFronterTitleLeft
+	{mso-style-name:"Style PrefileFronterTitle + Left";
+	margin-top:0in;
+	margin-right:-.2in;
+	margin-bottom:0in;
+	margin-left:0in;
+	margin-bottom:.0001pt;
+	font-size:17.0pt;
+	font-family:"Times New Roman",serif;
+	letter-spacing:.2pt;}
+span.BillHead
+	{mso-style-name:BillHead;
+	font-family:"Times New Roman",serif;
+	font-variant:small-caps;
+	font-weight:bold;}
+span.BillHeading2
+	{mso-style-name:BillHeading2;
+	font-family:"Times New Roman",serif;
+	font-variant:small-caps;
+	font-weight:bold;}
+span.BillLanguage
+	{mso-style-name:BillLanguage;
+	font-family:"Times New Roman",serif;
+	font-style:italic;}
+p.HangingAnAct, li.HangingAnAct, div.HangingAnAct
+	{mso-style-name:HangingAnAct;
+	mso-style-link:"HangingAnAct Char";
+	margin-top:0in;
+	margin-right:0in;
+	margin-bottom:0in;
+	margin-left:.2in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	text-indent:-.2in;
+	line-height:120%;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	letter-spacing:.2pt;}
+span.HangingAnActChar
+	{mso-style-name:"HangingAnAct Char";
+	mso-style-link:HangingAnAct;
+	letter-spacing:.2pt;}
+span.11ptChar
+	{mso-style-name:11ptChar;
+	font-family:"Times New Roman",serif;}
+span.BillHeadUnBold
+	{mso-style-name:BillHeadUnBold;
+	font-family:"Times New Roman",serif;
+	font-variant:small-caps;}
+p.bpuBill, li.bpuBill, div.bpuBill
+	{mso-style-name:bpuBill;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:center;
+	line-height:120%;
+	font-size:26.0pt;
+	font-family:"Times New Roman",serif;
+	font-weight:bold;}
+p.bpuHeadSpon, li.bpuHeadSpon, div.bpuHeadSpon
+	{mso-style-name:bpuHeadSpon;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:center;
+	line-height:120%;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;}
+span.bpuHeadSponChar
+	{mso-style-name:bpuHeadSponChar;
+	font-family:"Times New Roman",serif;
+	font-weight:bold;}
+p.bpuIntro, li.bpuIntro, div.bpuIntro
+	{mso-style-name:bpuIntro;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:center;
+	line-height:120%;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;}
+p.bpuLegislature, li.bpuLegislature, div.bpuLegislature
+	{mso-style-name:bpuLegislature;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:center;
+	line-height:120%;
+	font-size:24.0pt;
+	font-family:"Times New Roman",serif;
+	font-weight:bold;}
+p.bpuNormText, li.bpuNormText, div.bpuNormText
+	{mso-style-name:bpuNormText;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	line-height:120%;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;}
+p.bpuReprint, li.bpuReprint, div.bpuReprint
+	{mso-style-name:bpuReprint;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:center;
+	line-height:120%;
+	font-size:22.0pt;
+	font-family:"Times New Roman",serif;
+	letter-spacing:.2pt;}
+p.bpuSponsor, li.bpuSponsor, div.bpuSponsor
+	{mso-style-name:bpuSponsor;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	line-height:120%;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	font-weight:bold;}
+p.bpuState, li.bpuState, div.bpuState
+	{mso-style-name:bpuState;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:center;
+	line-height:120%;
+	font-size:32.0pt;
+	font-family:"Arial",sans-serif;
+	font-weight:bold;}
+span.charMarlett
+	{mso-style-name:charMarlett;
+	font-family:Marlett;}
+p.ElevenPt, li.ElevenPt, div.ElevenPt
+	{mso-style-name:ElevenPt;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	font-size:11.0pt;
+	font-family:"Times New Roman",serif;}
+p.FronterPage12pt, li.FronterPage12pt, div.FronterPage12pt
+	{mso-style-name:FronterPage12pt;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;}
+p.FronterPageBillHeading, li.FronterPageBillHeading, div.FronterPageBillHeading
+	{mso-style-name:FronterPageBillHeading;
+	margin-top:0in;
+	margin-right:0in;
+	margin-bottom:0in;
+	margin-left:.2in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	text-indent:-.2in;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	font-variant:small-caps;}
+p.FronterPageNOCAPS, li.FronterPageNOCAPS, div.FronterPageNOCAPS
+	{mso-style-name:FronterPageNOCAPS;
+	margin-top:0in;
+	margin-right:0in;
+	margin-bottom:0in;
+	margin-left:.2in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	text-indent:-.2in;
+	font-size:12.0pt;
+	font-family:"Times",serif;}
+p.FronterPageTBox2, li.FronterPageTBox2, div.FronterPageTBox2
+	{mso-style-name:FronterPageTBox2;
+	margin:0in;
+	margin-bottom:.0001pt;
+	font-size:10.0pt;
+	font-family:"Times New Roman",serif;}
+p.FronterPageTextBox, li.FronterPageTextBox, div.FronterPageTextBox
+	{mso-style-name:FronterPageTextBox;
+	margin:0in;
+	margin-bottom:.0001pt;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	font-weight:bold;}
+p.FronterSameAs, li.FronterSameAs, div.FronterSameAs
+	{mso-style-name:FronterSameAs;
+	margin:0in;
+	margin-bottom:.0001pt;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;}
+p.Pg2Footer, li.Pg2Footer, div.Pg2Footer
+	{mso-style-name:Pg2Footer;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	font-size:8.0pt;
+	font-family:"Times New Roman",serif;
+	font-weight:bold;}
+span.Style10pt
+	{mso-style-name:"Style 10 pt";
+	font-family:"Times New Roman",serif;}
+p.StyleFronterPage11pt, li.StyleFronterPage11pt, div.StyleFronterPage11pt
+	{mso-style-name:"Style FronterPage + 11 pt";
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;}
+p.StyleFronterPageLoweredby3pt, li.StyleFronterPageLoweredby3pt, div.StyleFronterPageLoweredby3pt
+	{mso-style-name:"Style FronterPage + Lowered by  3 pt";
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	font-size:10.0pt;
+	font-family:"Times New Roman",serif;
+	position:relative;
+	top:3.0pt;}
+p.StyleFronterSameAsPatternSolid100White, li.StyleFronterSameAsPatternSolid100White, div.StyleFronterSameAsPatternSolid100White
+	{mso-style-name:"Style FronterSameAs + Pattern\: Solid \(100%\) \(White\)";
+	margin:0in;
+	margin-bottom:.0001pt;
+	background:white;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;}
+p.Style1, li.Style1, div.Style1
+	{mso-style-name:Style1;
+	margin-top:0in;
+	margin-right:0in;
+	margin-bottom:0in;
+	margin-left:.5in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	font-size:10.0pt;
+	font-family:"Times New Roman",serif;}
+span.Whereas
+	{mso-style-name:Whereas;
+	font-family:"Times New Roman",serif;
+	font-variant:small-caps;
+	font-weight:bold;}
+p.bpuWpGraphic, li.bpuWpGraphic, div.bpuWpGraphic
+	{mso-style-name:bpuWpGraphic;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:center;
+	line-height:120%;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	letter-spacing:.2pt;}
+span.LeftBrackt
+	{mso-style-name:LeftBrackt;
+	font-family:"Albertus Extra Bold",sans-serif;
+	font-weight:bold;}
+span.RightBrackt
+	{mso-style-name:RightBrackt;
+	font-family:"Albertus Extra Bold",sans-serif;
+	font-weight:bold;}
+span.Superscript
+	{mso-style-name:Superscript;
+	font-family:"Albertus",sans-serif;
+	font-weight:bold;
+	vertical-align:super;}
+p.sponUdate, li.sponUdate, div.sponUdate
+	{mso-style-name:sponUdate;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:center;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	font-weight:bold;}
+span.BoldItal
+	{mso-style-name:BoldItal;
+	font-weight:bold;
+	font-style:italic;}
+p.amendfooter, li.amendfooter, div.amendfooter
+	{mso-style-name:amendfooter;
+	margin:0in;
+	margin-bottom:.0001pt;
+	font-size:9.0pt;
+	font-family:"Times New Roman",serif;
+	font-weight:bold;}
+p.HangingSup, li.HangingSup, div.HangingSup
+	{mso-style-name:HangingSup;
+	margin-top:0in;
+	margin-right:0in;
+	margin-bottom:0in;
+	margin-left:.2in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	text-indent:-.2in;
+	line-height:120%;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	letter-spacing:.2pt;}
+p.HangingTableBottom, li.HangingTableBottom, div.HangingTableBottom
+	{mso-style-name:HangingTableBottom;
+	margin-top:0in;
+	margin-right:1.0in;
+	margin-bottom:0in;
+	margin-left:.8in;
+	margin-bottom:.0001pt;
+	text-indent:-.8in;
+	line-height:120%;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	letter-spacing:.2pt;}
+p.HangingTableTop, li.HangingTableTop, div.HangingTableTop
+	{mso-style-name:HangingTableTop;
+	margin-top:0in;
+	margin-right:.5in;
+	margin-bottom:0in;
+	margin-left:.8in;
+	margin-bottom:.0001pt;
+	text-indent:-.8in;
+	line-height:120%;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	letter-spacing:.2pt;}
+.MsoChpDefault
+	{font-size:10.0pt;}
+ /* Page Definitions */
+ @page WordSection1
+	{size:8.5in 14.0in;
+	margin:1.5in 1.0in 1.0in 1.0in;}
+div.WordSection1
+	{page:WordSection1;}
+@page WordSection2
+	{size:8.5in 14.0in;
+	margin:1.5in 113.75pt 1.0in 113.75pt;}
+div.WordSection2
+	{page:WordSection2;}
+@page WordSection3
+	{size:8.5in 14.0in;
+	margin:1.0in 1.75in 112.5pt 2.0in;}
+div.WordSection3
+	{page:WordSection3;}
+-->
+</style>
+
+</head>
+
+<body lang=EN-US>
+
+<div class=WordSection1>
+
+<p class=bpuBill><a name=bpuFrontPg></a>ASSEMBLY, No. 105 </p>
+
+<p class=bpuWpGraphic></p>
+
+<p class=bpuState>STATE OF NEW JERSEY</p>
+
+<p class=bpuLegislature>221st LEGISLATURE</p>
+
+<p class=bpuWpGraphic>  </p>
+
+<p class=bpuIntro>PRE-FILED FOR INTRODUCTION IN THE 2024 SESSION</p>
+
+<p class=bpuIntro>&nbsp;</p>
+
+</div>
+
+<span style='font-size:12.0pt;line-height:120%;font-family:"Times New Roman",serif'><br
+clear=all style='page-break-before:auto'>
+</span>
+
+<div class=WordSection2>
+
+<p class=bpuIntro>&nbsp;</p>
+
+<p class=bpuSponsor>Sponsored by:</p>
+
+<p class=bpuSponsor>Assemblyman  DONALD A. GUARDIAN</p>
+
+<p class=bpuSponsor>District 2 (Atlantic)</p>
+
+<p class=bpuSponsor>&nbsp;</p>
+
+<p class=bpuSponsor>Co-Sponsored by:</p>
+
+<p class=bpuSponsor>Assemblywoman Swift</p>
+
+<p class=bpuSponsor>&nbsp;</p>
+
+<p class=bpuSponsor>&nbsp;</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=bpuSponsor>SYNOPSIS</p>
+
+<p class=bpuNormText>     Authorizes Class Three special law enforcement
+officers to provide security at public and private colleges. </p>
+
+<p class=bpuNormText>&nbsp;</p>
+
+<p class=bpuSponsor>CURRENT VERSION OF TEXT </p>
+
+<p class=bpuNormText>     Introduced Pending Technical Review by Legislative
+Counsel.</p>
+
+<p class=bpuNormText>   </p>
+
+</div>
+
+<span style='font-size:10.0pt;font-family:"Times New Roman",serif'><br
+clear=all style='page-break-before:always'>
+</span>
+
+<div class=WordSection3>
+
+<p class=HangingAnAct style='line-height:150%'><span class=BillHead>An Act</span><span
+class=HangingAnActChar> </span>authorizing Class Three special law enforcement
+officers to provide security at public and private colleges and amending
+P.L.1985, c.439.  </p>
+
+<p class=MsoNormal style='line-height:150%'>&nbsp;</p>
+
+<p class=MsoNormal style='line-height:150%'>     <span class=BillHeading2>Be It
+Enacted </span><span class=BillLanguage>by the Senate and General Assembly of
+the State of New Jersey:</span></p>
+
+<p class=MsoNormal style='line-height:150%'>&nbsp;</p>
+
+<p class=MsoNormal style='line-height:150%'>     1.    Section 4 of P.L.1985,
+c.439 (C.40A:14-146.11) is amended to read as follows:  </p>
+
+<p class=MsoNormal style='line-height:150%'>     4.    a.  A person shall not
+commence the duties of a special law enforcement officer unless the person has
+successfully completed a training course approved by the commission and a
+special law enforcement officer shall not be issued a firearm unless the
+officer has successfully completed the basic firearms course approved by the
+commission for permanent, regularly appointed police and annual requalification
+examinations as required by subsection b. of section 7 of P.L.1985, c.439
+(C.40A:14-146.14).  There shall be three classifications for special police
+officers.  The commission shall prescribe by rule or regulation the training
+standards to be established for each classification.  Training may be in a
+commission approved academy or in any other training program which the
+commission may determine appropriate.  The classifications shall be based upon
+the duties to be performed by the special law enforcement officer as follows:</p>
+
+<p class=MsoNormal style='line-height:150%'>     (1)   Class One.  Officers of
+this class shall be authorized to perform routine traffic detail, spectator
+control, and similar duties. If authorized by ordinance or resolution, as
+appropriate, Class One officers shall have the power to issue summonses for
+disorderly persons and petty disorderly persons offenses, violations of
+municipal ordinances, and violations of Title 39 of the Revised Statutes. The
+use of a firearm by an officer of this class shall be strictly prohibited and a
+Class One officer shall not be assigned any duties which may require the
+carrying or use of a firearm.</p>
+
+<p class=MsoNormal style='line-height:150%'>     (2)   Class Two.  Officers of
+this class shall be authorized to exercise full powers and duties similar to
+those of a permanent, regularly appointed full-time police officer.  The use of
+a firearm by an officer of this class may be authorized only after the officer
+has been fully certified as successfully completing training as prescribed by
+the commission.</p>
+
+<p class=MsoNormal style='line-height:150%'>     (3)   Class Three.  Officers
+of this class shall be authorized to exercise full powers and duties similar to
+those of a permanent, regularly appointed full-time police officer while
+providing security at a public or nonpublic school <b><span style='font-family:
+"Albertus Extra Bold",sans-serif'>[</span></b>or a<b><span style='font-family:
+"Albertus Extra Bold",sans-serif'>]</span></b><u>,</u> county college<u>, or
+four-year public or independent institution of higher education</u> on the
+school <b><span style='font-family:"Albertus Extra Bold",sans-serif'>[</span></b>or<b><span
+style='font-family:"Albertus Extra Bold",sans-serif'>]</span></b><u>, county</u>
+college<u>, or four-year institution of higher education</u> premises during
+hours when the <b><span style='font-family:"Albertus Extra Bold",sans-serif'>[</span></b>public
+or nonpublic<b><span style='font-family:"Albertus Extra Bold",sans-serif'>]</span></b>
+school <b><span style='font-family:"Albertus Extra Bold",sans-serif'>[</span></b>or<b><span
+style='font-family:"Albertus Extra Bold",sans-serif'>]</span></b><u>,</u>
+county college<u>, or four-year institution of higher education</u> is normally
+in session or when it is occupied by <b><span style='font-family:"Albertus Extra Bold",sans-serif'>[</span></b>public
+or nonpublic<b><span style='font-family:"Albertus Extra Bold",sans-serif'>]</span></b>
+school  <b><span style='font-family:"Albertus Extra Bold",sans-serif'>[</span></b>or<b><span
+style='font-family:"Albertus Extra Bold",sans-serif'>]</span></b><u>,</u><b><span
+style='font-family:"Albertus Extra Bold",sans-serif'> </span></b>county college<u>,
+or four-year institution of higher education</u> students or their teachers or
+professors.  While on duty in the jurisdiction of employment, an officer may
+respond to offenses or emergencies off school <b><span style='font-family:"Albertus Extra Bold",sans-serif'>[</span></b>or<b><span
+style='font-family:"Albertus Extra Bold",sans-serif'>]</span></b><u>, county</u>
+college<u>, or four-year institution of higher education</u> grounds if they
+occur in the officer's presence while traveling to a school facility <b><span
+style='font-family:"Albertus Extra Bold",sans-serif'>[</span></b>or<b><span
+style='font-family:"Albertus Extra Bold",sans-serif'>]</span></b><u>,</u>
+county<b><span style='font-family:"Albertus Extra Bold",sans-serif'> </span></b>college,
+<u>or four-year institution of higher education,</u> but an officer shall not
+otherwise be dispatched or dedicated to any assignment off school <b><span
+style='font-family:"Albertus Extra Bold",sans-serif'>[</span></b>or<b><span
+style='font-family:"Albertus Extra Bold",sans-serif'>]</span></b><u>, county</u>
+college<u>, or four-year institution of higher education</u> property.</p>
+
+<p class=MsoNormal style='line-height:150%'>     The use of a firearm by an
+officer of this class shall be authorized pursuant to the provisions of
+subsection b. of section 7 of P.L.1985, c.439 (C.40A:14-146.14).  An officer of
+this class shall not be authorized to carry a firearm while off duty unless the
+officer complies with the requirements set forth in subsection l. of N.J.S.2C:39-6
+authorizing a retired law enforcement officer to carry a handgun.   </p>
+
+<p class=MsoNormal style='line-height:150%'>     b.    The commission may, in
+its discretion, except from the requirements of this section any person who
+demonstrates to the commission's satisfaction that the person has successfully completed
+a police training course conducted by any federal, state<u>,</u> or other
+public or private agency, the requirements of which are substantially
+equivalent to the requirements of <b><span style='font-family:"Albertus Extra Bold",sans-serif'>[</span></b>this
+act<b><span style='font-family:"Albertus Extra Bold",sans-serif'>]</span></b> <u>P.L.1985,
+c.439 (C.40A:14-146.8 et al.)</u>.  </p>
+
+<p class=MsoNormal style='line-height:150%'>     c.     The commission shall
+certify officers who have satisfactorily completed training programs and issue
+appropriate certificates to those officers.  The certificate shall clearly
+state the category of certification for which the officer has been certified by
+the commission.  </p>
+
+<p class=MsoNormal style='line-height:150%'>     d.    <b><span
+style='font-family:"Albertus Extra Bold",sans-serif'>[</span></b>All special
+law enforcement officers appointed and in service on the effective date of this
+act may continue in service if within 24 months of the effective date of this
+act they will have completed all training and certification requirements of
+this act<b><span style='font-family:"Albertus Extra Bold",sans-serif'>]</span></b> 
+<u>(Deleted by amendment, P.L.    , c.         ) (pending before the
+Legislature as this bill)</u>   </p>
+
+<p class=MsoNormal style='line-height:150%'>(cf: P.L.2016, c.68, s.2)</p>
+
+<p class=MsoNormal style='line-height:150%'>&nbsp;</p>
+
+<p class=MsoNormal style='line-height:150%'>     2.    This act shall take
+effect on the first day of the seventh<b><span style='font-size:7.0pt;
+line-height:150%;font-family:"Albertus Extra Bold",sans-serif'> </span></b>month
+next following enactment, but the Police Training Commission and the Secretary
+of Higher Education may take any anticipatory action prior to the effective
+date needed for the timely implemation of this act.</p>
+
+<p class=MsoNormal align=center style='text-align:center;line-height:150%'>STATEMENT</p>
+
+<p class=MsoNormal align=center style='text-align:center;line-height:150%'>&nbsp;</p>
+
+<p class=MsoNormal style='line-height:150%'>     This bill authorizes Class
+Three special law enforcement officers to provide security at four-year public
+and private colleges in this State.  </p>
+
+<p class=MsoNormal style='line-height:150%'>     P.L.2016, c.68 established an
+additional category of “Class Three” special law enforcement officers under the
+Special Law Enforcement Officers’ Act.  The law currently authorizes these
+part-time officers to provide security in this State’s public and nonpublic
+schools and county colleges.  A person is eligible to be appointed as a Class
+Three special law enforcement officer if he or she is a retired police officer,
+less than 65 years old, and has served as duly qualified, fully-trained,
+full-time municipal or county police officer or was regularly employed as a
+full-time member of the State Police.  The person also has to be physically
+capable of performing the job and have the appropriate law enforcement and safe
+schools resource officer training.</p>
+
+<p class=MsoNormal style='line-height:150%'>     The bill expands the scope of
+those locations where Class Three special law enforcement officers are
+authorized to provide security to also include four-year public and independent
+institutions of higher education.</p>
+
+</div>
+
+</body>
+
+</html>

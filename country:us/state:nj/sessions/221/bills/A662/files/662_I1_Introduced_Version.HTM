@@ -1,0 +1,857 @@
+<html>
+
+<head>
+<meta http-equiv=Content-Type content="text/html; charset=windows-1252">
+<meta name=Generator content="Microsoft Word 15 (filtered)">
+<title>A662</title>
+
+<style>
+<!--
+ /* Font Definitions */
+ @font-face
+	{font-family:Wingdings;
+	panose-1:5 0 0 0 0 0 0 0 0 0;}
+@font-face
+	{font-family:"Cambria Math";
+	panose-1:2 4 5 3 5 4 6 3 2 4;}
+@font-face
+	{font-family:"Albertus Extra Bold";
+	panose-1:2 14 8 2 4 3 4 2 2 4;}
+@font-face
+	{font-family:Marlett;
+	panose-1:0 0 0 0 0 0 0 0 0 0;}
+@font-face
+	{font-family:Tahoma;
+	panose-1:2 11 6 4 3 5 4 4 2 4;}
+@font-face
+	{font-family:Times;
+	panose-1:2 2 6 3 6 4 5 2 3 4;}
+@font-face
+	{font-family:Albertus;
+	panose-1:0 0 0 0 0 0 0 0 0 0;}
+ /* Style Definitions */
+ p.MsoNormal, li.MsoNormal, div.MsoNormal
+	{margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	line-height:120%;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	letter-spacing:.2pt;}
+p.MsoHeader, li.MsoHeader, div.MsoHeader
+	{margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;}
+p.MsoFooter, li.MsoFooter, div.MsoFooter
+	{margin:0in;
+	margin-bottom:.0001pt;
+	font-size:9.0pt;
+	font-family:"Times New Roman",serif;
+	font-weight:bold;}
+p.MsoDocumentMap, li.MsoDocumentMap, div.MsoDocumentMap
+	{margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	background:navy;
+	font-size:12.0pt;
+	font-family:"Tahoma",sans-serif;}
+p.FronterPage, li.FronterPage, div.FronterPage
+	{mso-style-name:FronterPage;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	font-size:10.0pt;
+	font-family:"Times New Roman",serif;}
+span.Para10pt
+	{mso-style-name:Para10pt;
+	font-family:"Times New Roman",serif;}
+p.PrefileFronterTitle, li.PrefileFronterTitle, div.PrefileFronterTitle
+	{mso-style-name:PrefileFronterTitle;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:center;
+	font-size:17.0pt;
+	font-family:"Times New Roman",serif;
+	letter-spacing:.2pt;}
+p.StylePrefileFronterTitleLeft, li.StylePrefileFronterTitleLeft, div.StylePrefileFronterTitleLeft
+	{mso-style-name:"Style PrefileFronterTitle + Left";
+	margin-top:0in;
+	margin-right:-.2in;
+	margin-bottom:0in;
+	margin-left:0in;
+	margin-bottom:.0001pt;
+	font-size:17.0pt;
+	font-family:"Times New Roman",serif;
+	letter-spacing:.2pt;}
+span.BillHead
+	{mso-style-name:BillHead;
+	font-family:"Times New Roman",serif;
+	font-variant:small-caps;
+	font-weight:bold;}
+span.BillHeading2
+	{mso-style-name:BillHeading2;
+	font-family:"Times New Roman",serif;
+	font-variant:small-caps;
+	font-weight:bold;}
+span.BillLanguage
+	{mso-style-name:BillLanguage;
+	font-family:"Times New Roman",serif;
+	font-style:italic;}
+p.HangingAnAct, li.HangingAnAct, div.HangingAnAct
+	{mso-style-name:HangingAnAct;
+	mso-style-link:"HangingAnAct Char";
+	margin-top:0in;
+	margin-right:0in;
+	margin-bottom:0in;
+	margin-left:.2in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	text-indent:-.2in;
+	line-height:120%;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	letter-spacing:.2pt;}
+span.HangingAnActChar
+	{mso-style-name:"HangingAnAct Char";
+	mso-style-link:HangingAnAct;
+	letter-spacing:.2pt;}
+span.11ptChar
+	{mso-style-name:11ptChar;
+	font-family:"Times New Roman",serif;}
+span.BillHeadUnBold
+	{mso-style-name:BillHeadUnBold;
+	font-family:"Times New Roman",serif;
+	font-variant:small-caps;}
+p.bpuBill, li.bpuBill, div.bpuBill
+	{mso-style-name:bpuBill;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:center;
+	line-height:120%;
+	font-size:26.0pt;
+	font-family:"Times New Roman",serif;
+	font-weight:bold;}
+p.bpuHeadSpon, li.bpuHeadSpon, div.bpuHeadSpon
+	{mso-style-name:bpuHeadSpon;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:center;
+	line-height:120%;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;}
+span.bpuHeadSponChar
+	{mso-style-name:bpuHeadSponChar;
+	font-family:"Times New Roman",serif;
+	font-weight:bold;}
+p.bpuIntro, li.bpuIntro, div.bpuIntro
+	{mso-style-name:bpuIntro;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:center;
+	line-height:120%;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;}
+p.bpuLegislature, li.bpuLegislature, div.bpuLegislature
+	{mso-style-name:bpuLegislature;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:center;
+	line-height:120%;
+	font-size:24.0pt;
+	font-family:"Times New Roman",serif;
+	font-weight:bold;}
+p.bpuNormText, li.bpuNormText, div.bpuNormText
+	{mso-style-name:bpuNormText;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	line-height:120%;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;}
+p.bpuReprint, li.bpuReprint, div.bpuReprint
+	{mso-style-name:bpuReprint;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:center;
+	line-height:120%;
+	font-size:22.0pt;
+	font-family:"Times New Roman",serif;
+	letter-spacing:.2pt;}
+p.bpuSponsor, li.bpuSponsor, div.bpuSponsor
+	{mso-style-name:bpuSponsor;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	line-height:120%;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	font-weight:bold;}
+p.bpuState, li.bpuState, div.bpuState
+	{mso-style-name:bpuState;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:center;
+	line-height:120%;
+	font-size:32.0pt;
+	font-family:"Arial",sans-serif;
+	font-weight:bold;}
+span.charMarlett
+	{mso-style-name:charMarlett;
+	font-family:Marlett;}
+p.ElevenPt, li.ElevenPt, div.ElevenPt
+	{mso-style-name:ElevenPt;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	font-size:11.0pt;
+	font-family:"Times New Roman",serif;}
+p.FronterPage12pt, li.FronterPage12pt, div.FronterPage12pt
+	{mso-style-name:FronterPage12pt;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;}
+p.FronterPageBillHeading, li.FronterPageBillHeading, div.FronterPageBillHeading
+	{mso-style-name:FronterPageBillHeading;
+	margin-top:0in;
+	margin-right:0in;
+	margin-bottom:0in;
+	margin-left:.2in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	text-indent:-.2in;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	font-variant:small-caps;}
+p.FronterPageNOCAPS, li.FronterPageNOCAPS, div.FronterPageNOCAPS
+	{mso-style-name:FronterPageNOCAPS;
+	margin-top:0in;
+	margin-right:0in;
+	margin-bottom:0in;
+	margin-left:.2in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	text-indent:-.2in;
+	font-size:12.0pt;
+	font-family:"Times",serif;}
+p.FronterPageTBox2, li.FronterPageTBox2, div.FronterPageTBox2
+	{mso-style-name:FronterPageTBox2;
+	margin:0in;
+	margin-bottom:.0001pt;
+	font-size:10.0pt;
+	font-family:"Times New Roman",serif;}
+p.FronterPageTextBox, li.FronterPageTextBox, div.FronterPageTextBox
+	{mso-style-name:FronterPageTextBox;
+	margin:0in;
+	margin-bottom:.0001pt;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	font-weight:bold;}
+p.FronterSameAs, li.FronterSameAs, div.FronterSameAs
+	{mso-style-name:FronterSameAs;
+	margin:0in;
+	margin-bottom:.0001pt;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;}
+p.Pg2Footer, li.Pg2Footer, div.Pg2Footer
+	{mso-style-name:Pg2Footer;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	font-size:8.0pt;
+	font-family:"Times New Roman",serif;
+	font-weight:bold;}
+span.Style10pt
+	{mso-style-name:"Style 10 pt";
+	font-family:"Times New Roman",serif;}
+p.StyleFronterPage11pt, li.StyleFronterPage11pt, div.StyleFronterPage11pt
+	{mso-style-name:"Style FronterPage + 11 pt";
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;}
+p.StyleFronterPageLoweredby3pt, li.StyleFronterPageLoweredby3pt, div.StyleFronterPageLoweredby3pt
+	{mso-style-name:"Style FronterPage + Lowered by  3 pt";
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	font-size:10.0pt;
+	font-family:"Times New Roman",serif;
+	position:relative;
+	top:3.0pt;}
+p.StyleFronterSameAsPatternSolid100White, li.StyleFronterSameAsPatternSolid100White, div.StyleFronterSameAsPatternSolid100White
+	{mso-style-name:"Style FronterSameAs + Pattern\: Solid \(100%\) \(White\)";
+	margin:0in;
+	margin-bottom:.0001pt;
+	background:white;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;}
+p.Style1, li.Style1, div.Style1
+	{mso-style-name:Style1;
+	margin-top:0in;
+	margin-right:0in;
+	margin-bottom:0in;
+	margin-left:.5in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	font-size:10.0pt;
+	font-family:"Times New Roman",serif;}
+span.Whereas
+	{mso-style-name:Whereas;
+	font-family:"Times New Roman",serif;
+	font-variant:small-caps;
+	font-weight:bold;}
+p.bpuWpGraphic, li.bpuWpGraphic, div.bpuWpGraphic
+	{mso-style-name:bpuWpGraphic;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:center;
+	line-height:120%;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	letter-spacing:.2pt;}
+span.LeftBrackt
+	{mso-style-name:LeftBrackt;
+	font-family:"Albertus Extra Bold",sans-serif;
+	font-weight:bold;}
+span.RightBrackt
+	{mso-style-name:RightBrackt;
+	font-family:"Albertus Extra Bold",sans-serif;
+	font-weight:bold;}
+span.Superscript
+	{mso-style-name:Superscript;
+	font-family:"Albertus",sans-serif;
+	font-weight:bold;
+	vertical-align:super;}
+p.sponUdate, li.sponUdate, div.sponUdate
+	{mso-style-name:sponUdate;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:center;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	font-weight:bold;}
+span.BoldItal
+	{mso-style-name:BoldItal;
+	font-weight:bold;
+	font-style:italic;}
+p.amendfooter, li.amendfooter, div.amendfooter
+	{mso-style-name:amendfooter;
+	margin:0in;
+	margin-bottom:.0001pt;
+	font-size:9.0pt;
+	font-family:"Times New Roman",serif;
+	font-weight:bold;}
+p.HangingSup, li.HangingSup, div.HangingSup
+	{mso-style-name:HangingSup;
+	margin-top:0in;
+	margin-right:0in;
+	margin-bottom:0in;
+	margin-left:.2in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	text-indent:-.2in;
+	line-height:120%;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	letter-spacing:.2pt;}
+p.HangingTableBottom, li.HangingTableBottom, div.HangingTableBottom
+	{mso-style-name:HangingTableBottom;
+	margin-top:0in;
+	margin-right:1.0in;
+	margin-bottom:0in;
+	margin-left:.8in;
+	margin-bottom:.0001pt;
+	text-indent:-.8in;
+	line-height:120%;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	letter-spacing:.2pt;}
+p.HangingTableTop, li.HangingTableTop, div.HangingTableTop
+	{mso-style-name:HangingTableTop;
+	margin-top:0in;
+	margin-right:.5in;
+	margin-bottom:0in;
+	margin-left:.8in;
+	margin-bottom:.0001pt;
+	text-indent:-.8in;
+	line-height:120%;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	letter-spacing:.2pt;}
+.MsoChpDefault
+	{font-size:10.0pt;}
+ /* Page Definitions */
+ @page WordSection1
+	{size:8.5in 14.0in;
+	margin:1.5in 1.0in 1.0in 1.0in;}
+div.WordSection1
+	{page:WordSection1;}
+@page WordSection2
+	{size:8.5in 14.0in;
+	margin:1.5in 113.75pt 1.0in 113.75pt;}
+div.WordSection2
+	{page:WordSection2;}
+@page WordSection3
+	{size:8.5in 14.0in;
+	margin:1.0in 1.75in 1.2in 2.0in;}
+div.WordSection3
+	{page:WordSection3;}
+ /* List Definitions */
+ ol
+	{margin-bottom:0in;}
+ul
+	{margin-bottom:0in;}
+-->
+</style>
+
+</head>
+
+<body lang=EN-US>
+
+<div class=WordSection1>
+
+<p class=bpuBill><a name=bpuFrontPg></a>ASSEMBLY, No. 662 </p>
+
+<p class=bpuWpGraphic></p>
+
+<p class=bpuState>STATE OF NEW JERSEY</p>
+
+<p class=bpuLegislature>221st LEGISLATURE</p>
+
+<p class=bpuWpGraphic>  </p>
+
+<p class=bpuIntro>PRE-FILED FOR INTRODUCTION IN THE 2024 SESSION</p>
+
+<p class=bpuIntro>&nbsp;</p>
+
+</div>
+
+<span style='font-size:12.0pt;line-height:120%;font-family:"Times New Roman",serif'><br
+clear=all style='page-break-before:auto'>
+</span>
+
+<div class=WordSection2>
+
+<p class=bpuIntro>&nbsp;</p>
+
+<p class=bpuSponsor>Sponsored by:</p>
+
+<p class=bpuSponsor>Assemblyman  SEAN T. KEAN</p>
+
+<p class=bpuSponsor>District 30 (Monmouth and Ocean)</p>
+
+<p class=bpuSponsor>&nbsp;</p>
+
+<p class=bpuSponsor>&nbsp;</p>
+
+<p class=bpuSponsor>&nbsp;</p>
+
+<p class=bpuSponsor>&nbsp;</p>
+
+<p class=bpuSponsor>SYNOPSIS</p>
+
+<p class=bpuNormText>     Concerns occupational safety and health for public
+employees of certain interstate authorities. </p>
+
+<p class=bpuNormText>&nbsp;</p>
+
+<p class=bpuSponsor>CURRENT VERSION OF TEXT </p>
+
+<p class=bpuNormText>     Introduced Pending Technical Review by Legislative Counsel.</p>
+
+<p class=bpuNormText>   </p>
+
+</div>
+
+<span style='font-size:10.0pt;font-family:"Times New Roman",serif'><br
+clear=all style='page-break-before:always'>
+</span>
+
+<div class=WordSection3>
+
+<p class=HangingAnAct style='line-height:150%'><span class=BillHead>An Act</span><span
+class=HangingAnActChar> concerning occupational safety and health for certain
+public employees</span>, amending P.L.1983, c.516, and supplementing various
+parts of the statutory law to amend the compacts and agreements concerning
+certain interstate authorities.</p>
+
+<p class=MsoNormal style='line-height:150%'>&nbsp;</p>
+
+<p class=MsoNormal style='line-height:150%'>     <span class=BillHeading2>Be It
+Enacted </span><span class=BillLanguage>by the Senate and General Assembly of
+the State of New Jersey:</span></p>
+
+<p class=MsoNormal style='line-height:150%'>&nbsp;</p>
+
+<p class=MsoNormal style='line-height:150%'>     1.    Section 3 of P.L.1983,
+c.<b><span style='font-family:"Albertus Extra Bold",sans-serif'>[</span></b>561<b><span
+style='font-family:"Albertus Extra Bold",sans-serif'>]</span></b> <u>516</u>
+(C.34:6A-27) is amended to read as follows:</p>
+
+<p class=MsoNormal style='line-height:150%'>     3.    As used in <b><span
+style='font-family:"Albertus Extra Bold",sans-serif'>[</span></b>this act<b><span
+style='font-family:"Albertus Extra Bold",sans-serif'>]</span></b> <u>P.L.1983,
+c.516 (C.34:6A-25 et seq.)</u>:</p>
+
+<p class=MsoNormal style='line-height:150%'>     <b><span style='font-family:
+"Albertus Extra Bold",sans-serif'>[</span></b>a.<b><span style='font-family:
+"Albertus Extra Bold",sans-serif'>]</span></b> “Advisory board&quot; means the
+Public Employees' Occupational Safety and Health Advisory Board created by
+section 4 of <b><span style='font-family:"Albertus Extra Bold",sans-serif'>[</span></b>this
+act;<b><span style='font-family:"Albertus Extra Bold",sans-serif'>]</span></b> <u>P.L.1983,
+c.516 (C.34:6A-28).</u></p>
+
+<p class=MsoNormal style='line-height:150%'>     <b><span style='font-family:
+"Albertus Extra Bold",sans-serif'>[</span></b>b.<b><span style='font-family:
+"Albertus Extra Bold",sans-serif'>]</span></b> &quot;Commissioner&quot; means
+the Commissioner of Labor <u>and Workforce Development</u> or <b><span
+style='font-family:"Albertus Extra Bold",sans-serif'>[</span></b>his<b><span
+style='font-family:"Albertus Extra Bold",sans-serif'>]</span></b> <u>the commissioner’s</u>
+designee<b><span style='font-family:"Albertus Extra Bold",sans-serif'>[</span></b>;<b><span
+style='font-family:"Albertus Extra Bold",sans-serif'>]</span></b><u>.</u></p>
+
+<p class=MsoNormal style='line-height:150%'>     <b><span style='font-family:
+"Albertus Extra Bold",sans-serif'>[</span></b>c.<b><span style='font-family:
+"Albertus Extra Bold",sans-serif'>]</span></b>  &quot;Employer&quot; means
+public employer and shall include any person acting directly on behalf of, or
+with the knowledge and ratification of: (1) the State, or any department,
+division, bureau, board, council, agency<u>,</u> or authority of the State <b><span
+style='font-family:"Albertus Extra Bold",sans-serif'>[</span></b>, except any
+bi-state agency; or<b><span style='font-family:"Albertus Extra Bold",sans-serif'>]</span></b>
+<u>;</u> (2) any county, municipality, or any department, division, bureau,
+board, council, agency<u>,</u> or authority of any county or municipality, or
+of any school district or special purpose district created pursuant to law; <u>or
+(3) any interstate authority utilizing its own police officers or firefighters.</u></p>
+
+<p class=MsoNormal style='line-height:150%'>     <b><span style='font-family:
+"Albertus Extra Bold",sans-serif'>[</span></b>d.<b><span style='font-family:
+"Albertus Extra Bold",sans-serif'>]</span></b> &quot;Employee&quot; means any
+public employee, any person holding a position by appointment or employment in
+the service of an &quot;employer&quot; as that term is used in <b><span
+style='font-family:"Albertus Extra Bold",sans-serif'>[</span></b>this act<b><span
+style='font-family:"Albertus Extra Bold",sans-serif'>]</span></b> <u>P.L.1983,
+c.516 (C.34:6A-25 et seq.)</u> and shall include any individual whose work has
+ceased as a consequence of, or in connection with, any administrative or
+judicial action instituted under <b><span style='font-family:"Albertus Extra Bold",sans-serif'>[</span></b>this
+act<b><span style='font-family:"Albertus Extra Bold",sans-serif'>]</span></b> <u>P.L.1983,
+c.516 (C.34:6A-25 et seq.)</u>; provided, however, that elected officials,
+members of boards and commissions, and managerial executives as defined in the
+&quot;New Jersey Employer-Employee Relations Act,&quot; P.L.1941, c.100
+(C.34:13A-1 et seq.) shall be excluded from the coverage of <b><span
+style='font-family:"Albertus Extra Bold",sans-serif'>[</span></b>this act;<b><span
+style='font-family:"Albertus Extra Bold",sans-serif'>]</span></b> <u>P.L.1983,
+c.516 (C.34:6A-25 et seq.).</u></p>
+
+<p class=MsoNormal style='line-height:150%'>     <b><span style='font-family:
+"Albertus Extra Bold",sans-serif'>[</span></b>e.<b><span style='font-family:
+"Albertus Extra Bold",sans-serif'>]</span></b>  &quot;Employee
+representative&quot; means a &quot;representative&quot; as that term is defined
+in the &quot;New Jersey Employer-Employee Relations Act,&quot; P.L.1941, c.100
+(C.34:13A-1 et seq.)<b><span style='font-family:"Albertus Extra Bold",sans-serif'>[</span></b>;<b><span
+style='font-family:"Albertus Extra Bold",sans-serif'>]</span></b><u>.</u></p>
+
+<p class=MsoNormal style='line-height:150%'>     <b><span style='font-family:
+"Albertus Extra Bold",sans-serif'>[</span></b>f.<b><span style='font-family:
+"Albertus Extra Bold",sans-serif'>]</span></b> <u>“Interstate authority” means
+a public bi-state or multi-state authority, commission, or corporation, created
+by compact or agreement between the State of New Jersey and another state,
+whether or not the existence of that interstate authority required the approval
+of Congress, including, but not limited to: the Port Authority of New York and
+New Jersey; the Delaware River Joint Commission, known as the Delaware River
+Port Authority; the Delaware River and Bay Authority; the Delaware River Joint
+Toll Bridge Commission; the Palisades Interstate Park Commission; and the
+Waterfront Commission of New York Harbor.</u></p>
+
+<p class=MsoNormal style='line-height:150%'>     &quot;Review commission&quot;
+means the Occupational Safety and Health Review Commission created by section
+18 of <b><span style='font-family:"Albertus Extra Bold",sans-serif'>[</span></b>this
+act;<b><span style='font-family:"Albertus Extra Bold",sans-serif'>]</span></b> <u>P.L.1983,
+c.516 (C.34:6A-42).</u></p>
+
+<p class=MsoNormal style='line-height:150%'>     <b><span style='font-family:
+"Albertus Extra Bold",sans-serif'>[</span></b>g.<b><span style='font-family:
+"Albertus Extra Bold",sans-serif'>]</span></b> &quot;Secretary&quot; means the
+Secretary of the United States Department of Labor<b><span style='font-family:
+"Albertus Extra Bold",sans-serif'>[</span></b>;<b><span style='font-family:
+"Albertus Extra Bold",sans-serif'>]</span></b><u>.</u></p>
+
+<p class=MsoNormal style='line-height:150%'>     <b><span style='font-family:
+"Albertus Extra Bold",sans-serif'>[</span></b>h.<b><span style='font-family:
+"Albertus Extra Bold",sans-serif'>]</span></b> &quot;Workplace&quot; means a
+place where public employees are assigned to work.</p>
+
+<p class=MsoNormal style='line-height:150%'>(cf: P.L.1983, c.516, s.3)</p>
+
+<p class=MsoNormal style='line-height:150%'>&nbsp;</p>
+
+<p class=MsoNormal style='line-height:150%'>     2.    (New section)  a.  The
+Governor is authorized to enter into a supplemental compact or agreement, on
+behalf of the State of New Jersey, with the State of New York amending the
+compact of April 30, 1921, between the states of New York and New Jersey, as
+amended and supplemented, creating the Port Authority of New York and New
+Jersey to effectuate the provisions of P.L.   , c.  (C.  ) (pending before the
+Legislature as this bill).</p>
+
+<p class=MsoNormal style='line-height:150%'>     b.    The Governor is
+authorized to apply, on behalf of the State of New Jersey, to the Congress of
+the United States for its consent and approval to that supplemental compact or
+agreement, but in the absence of consent and approval, the Port Authority of
+New York and New Jersey referred to in the supplemental compact or agreement
+shall have all of the powers which the State of New York and the State of New
+Jersey may confer upon it without the consent and approval of Congress.</p>
+
+<p class=MsoNormal style='line-height:150%'>     c.     The compact of April
+ 30, 1921, between the states of New York and New Jersey, as amended and
+supplemented,<span style='color:#333333'> </span>creating the Port Authority of
+New York and New Jersey <span style='color:#333333'>as heretofore amended and
+supplemented, is amended and supplemented by adding thereto, as a part thereof,
+a new provision reading as follows:</span></p>
+
+<p class=MsoNormal style='line-height:150%'>     The Port Authority of New York
+and New Jersey is an employer as defined under section 3 of P.L.1983, c.516
+(C.34:6A-27) and its employees shall be subject to the provisions of the
+&quot;New Jersey Public Employees' Occupational Safety and Health Act,&quot; 
+P.L.1983, c.516 (C.34:6A-25 et seq.) or a substantially similar law of the
+State of New York, as appropriate.</p>
+
+<p class=MsoNormal style='line-height:150%'>&nbsp;</p>
+
+<p class=MsoNormal style='line-height:150%'>     3.    (New section)  a.  The
+Governor is authorized to enter into a supplemental compact or agreement, on
+behalf of the State of New Jersey, with the Commonwealth of Pennsylvania
+supplementing the compact or agreement between the Commonwealth of Pennsylvania
+and the State of New Jersey entitled “Agreement Between the Commonwealth of
+Pennsylvania and the State of New Jersey creating the Delaware River Joint
+Commission as a body corporate and politic and defining its powers and duties,”
+to effectuate the purposes of P.L.    , c.    (C.     ) (pending before the
+Legislature as this bill).</p>
+
+<p class=MsoNormal style='line-height:150%'>     b.    The Governor is
+authorized to apply, on behalf of the State of New Jersey, to the Congress of
+the United States for its consent and approval to that supplemental compact or
+agreement, but in the absence of consent and approval, the commission referred
+to in the supplemental compact or agreement shall have all of the powers which
+the Commonwealth of Pennsylvania and the State of New Jersey may confer upon it
+without the consent and approval of Congress.</p>
+
+<p class=MsoNormal style='line-height:150%'>     c.     The &quot;Agreement
+between the Commonwealth of Pennsylvania and the State of New Jersey creating
+the Delaware River Joint Commission as a body corporate and politic and
+defining its powers and duties,” as heretofore amended and supplemented is
+amended and supplemented by adding thereto, as a part thereof, a new provision
+reading as follows:</p>
+
+<p class=MsoNormal style='line-height:150%'>     The Delaware River Joint
+Commission is an employer as defined under section 3 of P.L.1983, c.516
+(C.34:6A-27) and its employees shall be subject to the provisions of the
+&quot;New Jersey Public Employees' Occupational Safety and Health Act,&quot; 
+P.L.1983, c.516 (C.34:6A-25 et seq.) or a substantially similar law of the Commonwealth  of Pennsylvania, as appropriate.</p>
+
+<p class=MsoNormal style='line-height:150%'>&nbsp;</p>
+
+<p class=MsoNormal style='line-height:150%'>     4.    (New section)  a.  The
+Governor is authorized to enter into a supplemental compact or agreement, on behalf
+of the State of New Jersey, with the Commonwealth of Pennsylvania amending the
+compact or agreement between the Commonwealth of Pennsylvania and the State of
+New Jersey entitled “Agreement between the State of New Jersey and the
+Commonwealth of Pennsylvania creating the Delaware River Joint Toll Bridge
+Commission as a body corporate and politic and defining its powers and duties,”
+to effectuate of purposes of P.L.    , c.   (C.     ) (pending before the
+Legislature as this bill).</p>
+
+<p class=MsoNormal style='line-height:150%'>     b.    The Governor is authorized
+to apply, on behalf of the State of New Jersey, to the Congress of the United
+States for its consent and approval to that supplemental compact or agreement,
+but in the absence of consent and approval, the commission referred to in the
+supplemental compact or agreement shall have all of the powers which the
+Commonwealth of Pennsylvania and the State of New Jersey may confer upon it
+without the consent and approval of Congress.</p>
+
+<p class=MsoNormal style='line-height:150%'>     c.     The &quot;Agreement
+between the Commonwealth of Pennsylvania and the State of New Jersey creating
+the Delaware River Joint Toll Bridge Commission as a body corporate and politic
+and defining its powers and duties,” as heretofore amended and supplemented, is
+amended and supplemented by adding thereto, as a part thereof, a new provision
+reading as follows:</p>
+
+<p class=MsoNormal style='line-height:150%'>     The Delaware River Joint Toll
+Bridge Commission is an employer as defined under section 3 of P.L.1983, c.516
+(C.34:6A-27) and its employees shall be subject to the provisions of the
+&quot;New Jersey Public Employees' Occupational Safety and Health Act,&quot;
+P.L.1983, c.516 (C.34:6A-25 et seq.) or a substantially similar law of the
+Commonwealth of Pennsylvania, as appropriate.</p>
+
+<p class=MsoNormal style='line-height:150%'>&nbsp;</p>
+
+<p class=MsoNormal style='line-height:150%'>     5.    (New section)  a.  The
+Governor is authorized to enter into a supplemental compact or agreement, on
+behalf of the State of New Jersey, with the State of Delaware amending the
+compact or agreement between the State of Delaware and the State of New
+  Jersey known as the &quot;Delaware-New Jersey Compact,” to effectuate the
+provisions of P.L.    , c.    (C.     ) (pending before the Legislature as this
+bill).</p>
+
+<p class=MsoNormal style='line-height:150%'>     b.    The Governor is
+authorized to apply, on behalf of the State of New Jersey, to the Congress of
+the United States for its consent and approval to that supplemental compact or
+agreement, but in the absence of consent and approval, the Delaware River and
+Bay Authority referred to in the supplemental compact or agreement shall have
+all of the powers which the State of Delaware and the State of New Jersey may
+confer upon it without the consent and approval of Congress.</p>
+
+<p class=MsoNormal style='line-height:150%'>     c.     The &quot;Delaware-New
+Jersey Compact” as heretofore amended and supplemented, is amended and
+supplemented by adding thereto, as a part thereof, a new provision reading as
+follows:</p>
+
+<p class=MsoNormal style='line-height:150%'>     The Delaware River and Bay
+Authority is an employer as defined under section 3 of P.L.1983, c.516
+(C.34:6A-27) and its employees shall be subject to the provisions of the
+&quot;New Jersey Public Employees' Occupational Safety and Health Act,&quot; 
+P.L.1983, c.516 (C.34:6A-25 et seq.) or a substantially similar law of the
+State of Delaware, as appropriate.</p>
+
+<p class=MsoNormal style='line-height:150%'>&nbsp;</p>
+
+<p class=MsoNormal style='line-height:150%'>     6.    (New section)  The
+compact of June 2, 1937, creating the Palisades Interstate Park Commission, as
+heretofor amended and supplemented, is amended and supplemented by adding
+thereto, as a part thereof, a new provision reading as follows:</p>
+
+<p class=MsoNormal style='line-height:150%'>     The Palisades Interstate Park
+Commission, with respect to its jurisdiction within those portions of the
+Palisades Interstate Park within the State of New Jersey, is an employer as
+defined under section 3 of P.L.1983, c.516 (C.34:6A-27) and its employees,
+employed with respect to the commission’s jurisdiction within those portions of
+the Palisades Interstate Park within the State of New Jersey, shall be subject
+to the provisions of the &quot;New Jersey Public Employees' Occupational Safety
+and Health Act,&quot;  P.L.1983, c.516 (C.34:6A-25 et seq.), as appropriate.</p>
+
+<p class=MsoNormal style='line-height:150%'>     7.    (New section)  a.  The
+Governor is authorized to enter into a supplemental compact or agreement, on
+behalf of the State of New Jersey, with the State of New York amending the
+Waterfront Commission Compact, as heretofor amended and supplemented, to
+effectuate the provisions of P.L.    , c.    (C.     ) (pending before the
+Legislature as this bill).</p>
+
+<p class=MsoNormal style='line-height:150%'>     b.    The Governor is
+authorized to apply, on behalf of the State of New Jersey, to the Congress of
+the United States for its consent and approval to that supplemental compact or
+agreement, but in the absence of consent and approval, the commission referred
+to in the supplemental compact or agreement shall have all of the powers which
+the State of New York and the State of New Jersey may confer upon it without
+the consent and approval of Congress.</p>
+
+<p class=MsoNormal style='line-height:150%'>     c.     The Waterfront
+Commission Compact, as heretofor amended and supplemented, is amended <span
+style='color:#333333'>and supplemented by adding thereto, as a part thereof, a
+new provision reading as follows:</span></p>
+
+<p class=MsoNormal style='line-height:150%'><span style='letter-spacing:0pt'>     The
+Waterfront Commission of New York Harbor </span>is an employer as defined under
+section 3 of P.L.1983, c.516 (C.34:6A-27) and its employees shall be subject to
+the provisions of the &quot;New Jersey Public Employees' Occupational Safety
+and Health Act,&quot;  P.L.1983, c.516 (C.34:6A-25 et seq.) or a substantially
+similar law of the State of New York, as appropriate.</p>
+
+<p class=MsoNormal style='line-height:150%'>&nbsp;</p>
+
+<p class=MsoNormal style='line-height:150%'>     8.    (New section)  The
+provisions of P.L.    , c.    (C.     ) (pending before the Legislature as this
+bill) shall not be construed to impair any vested right or obligation under any
+contract or collective bargaining agreement in effect on or before the date of
+enactment, in which contract or agreement an interstate authority is an
+employer as defined in section 3 of P.L.1983, c.516 (C.34:6A-27).</p>
+
+<p class=MsoNormal style='line-height:150%'>&nbsp;</p>
+
+<p class=MsoNormal style='line-height:150%'>     9.    This act shall take
+effect immediately, but sections 2 through 5 of this act shall remain
+inoperative until the enactment into law of concurrent legislation by the State
+of New York, the Commonwealth of Pennsylvania, or the State of Delaware, as
+appropriate, but in the absence of concurrent legislation, the provisions of
+this act shall apply to the extent the Governor of the State of New Jersey and
+the New Jersey commissioners of each interstate authority may confer its
+application without the enactment of concurrent legislation.</p>
+
+<p class=MsoNormal style='line-height:150%'>&nbsp;</p>
+
+<p class=MsoNormal style='line-height:150%'>&nbsp;</p>
+
+<p class=MsoNormal align=center style='text-align:center;line-height:150%'>STATEMENT</p>
+
+<p class=MsoNormal style='line-height:150%'>&nbsp;</p>
+
+<p class=MsoNormal style='line-height:150%'>     This bill amends the “New
+Jersey Public Employees’ Occupational Safety and Health Act,”) to provide that,
+for purposes of that act, the definition of “employer” includes any interstate
+authority that utilizes its own police officers or firefighters.</p>
+
+<p class=MsoNormal style='line-height:150%'>     The bill also adds a
+definition of “interstate authority” for the purposes of the “New Jersey Public
+Employees’ Occupational Safety and Health Act.”  The bill defines “interstate
+authority” as a public bi-state or multi-state authority, commission, or
+corporation, created by compact or agreement between the State of New
+  Jersey and another state.</p>
+
+<p class=MsoNormal style='line-height:150%'>     Currently, the definition of
+“employer” in the “New Jersey Public Employees’ Occupational Safety and Health
+Act” specifically excludes any bi-state agency; this bill removes the exclusion
+of bi-state agencies from the definition and adds any interstate authority
+utilizing its own police or firefighters to the definition. This bill provides
+that workers employed by an interstate authority that utilizes its own police
+officers and firefighters will be subject to the protections afforded under the
+“New Jersey Public Employees’ Occupational Safety and Health Act.”</p>
+
+<p class=MsoNormal style='line-height:150%'>     The bill also authorizes the
+Governor to enter into supplemental compacts or agreements, on behalf of the
+State of New Jersey, with the States of New York, and Delaware, and the
+Commonwealth of Pennsylvania, as necessary, to amend the compacts formed with
+those states, which govern the interstate authorities which New Jersey and
+those states compacted to form, to provide that those entities shall be subject
+to the provisions of the “New Jersey Public Employees’ Occupational Safety and
+Health Act.” The authorities include:</p>
+
+<p class=MsoNormal style='margin-left:.5in;text-indent:-.25in;line-height:150%'><span
+style='font-family:Symbol'>·<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</span></span>Port Authority of New York and New Jersey;</p>
+
+<p class=MsoNormal style='margin-left:.5in;text-indent:-.25in;line-height:150%'><span
+style='font-family:Symbol'>·<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</span></span>Delaware River Port Authority;</p>
+
+<p class=MsoNormal style='margin-left:.5in;text-indent:-.25in;line-height:150%'><span
+style='font-family:Symbol'>·<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</span></span>Delaware River Joint Toll Bridge Commission;</p>
+
+<p class=MsoNormal style='margin-left:.5in;text-indent:-.25in;line-height:150%'><span
+style='font-family:Symbol'>·<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</span></span>Delaware River and Bay Authority; and</p>
+
+<p class=MsoNormal style='margin-left:.5in;text-indent:-.25in;line-height:150%'><span
+style='font-family:Symbol'>·<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</span></span>Waterfront Commission of New York Harbor.</p>
+
+<p class=MsoNormal style='line-height:150%'>     With respect to the interstate
+authorities, the bill’s provisions are inoperative until the passage of
+concurrent legislation by the other compacting states, and approval of
+Congress, except that in the absence of concurrent legislation, the authority
+may confer the application of the bill’s provisions to the extent the Governors
+and commissioners are able to do so.</p>
+
+<p class=MsoNormal style='line-height:150%'>     The bill also amends the
+compact which formed the Palisades Interstate Park Commission to provide that
+those employees serving the New Jersey portion of the Palisades Interstate Park
+are subject to the provisions of the “New Jersey Public Employees’ Occupational
+Safety and Health Act.”</p>
+
+</div>
+
+</body>
+
+</html>

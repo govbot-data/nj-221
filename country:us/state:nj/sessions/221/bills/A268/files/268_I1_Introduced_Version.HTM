@@ -1,0 +1,725 @@
+<html>
+
+<head>
+<meta http-equiv=Content-Type content="text/html; charset=windows-1252">
+<meta name=Generator content="Microsoft Word 15 (filtered)">
+<title>A268</title>
+<style>
+<!--
+ /* Font Definitions */
+ @font-face
+	{font-family:"Cambria Math";
+	panose-1:2 4 5 3 5 4 6 3 2 4;}
+@font-face
+	{font-family:"Albertus Extra Bold";
+	panose-1:2 14 8 2 4 3 4 2 2 4;}
+@font-face
+	{font-family:Marlett;
+	panose-1:0 0 0 0 0 0 0 0 0 0;}
+@font-face
+	{font-family:Tahoma;
+	panose-1:2 11 6 4 3 5 4 4 2 4;}
+@font-face
+	{font-family:Times;
+	panose-1:2 2 6 3 6 4 5 2 3 4;}
+@font-face
+	{font-family:Albertus;
+	panose-1:0 0 0 0 0 0 0 0 0 0;}
+@font-face
+	{font-family:"Segoe UI";
+	panose-1:2 11 5 2 4 2 4 2 2 3;}
+ /* Style Definitions */
+ p.MsoNormal, li.MsoNormal, div.MsoNormal
+	{margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	line-height:120%;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	letter-spacing:.2pt;}
+p.MsoHeader, li.MsoHeader, div.MsoHeader
+	{margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;}
+p.MsoFooter, li.MsoFooter, div.MsoFooter
+	{margin:0in;
+	margin-bottom:.0001pt;
+	font-size:9.0pt;
+	font-family:"Times New Roman",serif;
+	font-weight:bold;}
+p.MsoDocumentMap, li.MsoDocumentMap, div.MsoDocumentMap
+	{margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	background:navy;
+	font-size:12.0pt;
+	font-family:"Tahoma",sans-serif;}
+p.MsoAcetate, li.MsoAcetate, div.MsoAcetate
+	{mso-style-link:"Balloon Text Char";
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	font-size:9.0pt;
+	font-family:"Segoe UI",sans-serif;
+	letter-spacing:.2pt;}
+p.FronterPage, li.FronterPage, div.FronterPage
+	{mso-style-name:FronterPage;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	font-size:10.0pt;
+	font-family:"Times New Roman",serif;}
+span.Para10pt
+	{mso-style-name:Para10pt;
+	font-family:"Times New Roman",serif;}
+p.PrefileFronterTitle, li.PrefileFronterTitle, div.PrefileFronterTitle
+	{mso-style-name:PrefileFronterTitle;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:center;
+	font-size:17.0pt;
+	font-family:"Times New Roman",serif;
+	letter-spacing:.2pt;}
+p.StylePrefileFronterTitleLeft, li.StylePrefileFronterTitleLeft, div.StylePrefileFronterTitleLeft
+	{mso-style-name:"Style PrefileFronterTitle + Left";
+	margin-top:0in;
+	margin-right:-.2in;
+	margin-bottom:0in;
+	margin-left:0in;
+	margin-bottom:.0001pt;
+	font-size:17.0pt;
+	font-family:"Times New Roman",serif;
+	letter-spacing:.2pt;}
+span.BillHead
+	{mso-style-name:BillHead;
+	font-family:"Times New Roman",serif;
+	font-variant:small-caps;
+	font-weight:bold;}
+span.BillHeading2
+	{mso-style-name:BillHeading2;
+	font-family:"Times New Roman",serif;
+	font-variant:small-caps;
+	font-weight:bold;}
+span.BillLanguage
+	{mso-style-name:BillLanguage;
+	font-family:"Times New Roman",serif;
+	font-style:italic;}
+p.HangingAnAct, li.HangingAnAct, div.HangingAnAct
+	{mso-style-name:HangingAnAct;
+	mso-style-link:"HangingAnAct Char";
+	margin-top:0in;
+	margin-right:0in;
+	margin-bottom:0in;
+	margin-left:.2in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	text-indent:-.2in;
+	line-height:120%;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	letter-spacing:.2pt;}
+span.HangingAnActChar
+	{mso-style-name:"HangingAnAct Char";
+	mso-style-link:HangingAnAct;
+	letter-spacing:.2pt;}
+span.11ptChar
+	{mso-style-name:11ptChar;
+	font-family:"Times New Roman",serif;}
+span.BillHeadUnBold
+	{mso-style-name:BillHeadUnBold;
+	font-family:"Times New Roman",serif;
+	font-variant:small-caps;}
+p.bpuBill, li.bpuBill, div.bpuBill
+	{mso-style-name:bpuBill;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:center;
+	line-height:120%;
+	font-size:26.0pt;
+	font-family:"Times New Roman",serif;
+	font-weight:bold;}
+p.bpuHeadSpon, li.bpuHeadSpon, div.bpuHeadSpon
+	{mso-style-name:bpuHeadSpon;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:center;
+	line-height:120%;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;}
+span.bpuHeadSponChar
+	{mso-style-name:bpuHeadSponChar;
+	font-family:"Times New Roman",serif;
+	font-weight:bold;}
+p.bpuIntro, li.bpuIntro, div.bpuIntro
+	{mso-style-name:bpuIntro;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:center;
+	line-height:120%;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;}
+p.bpuLegislature, li.bpuLegislature, div.bpuLegislature
+	{mso-style-name:bpuLegislature;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:center;
+	line-height:120%;
+	font-size:24.0pt;
+	font-family:"Times New Roman",serif;
+	font-weight:bold;}
+p.bpuNormText, li.bpuNormText, div.bpuNormText
+	{mso-style-name:bpuNormText;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	line-height:120%;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;}
+p.bpuReprint, li.bpuReprint, div.bpuReprint
+	{mso-style-name:bpuReprint;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:center;
+	line-height:120%;
+	font-size:22.0pt;
+	font-family:"Times New Roman",serif;
+	letter-spacing:.2pt;}
+p.bpuSponsor, li.bpuSponsor, div.bpuSponsor
+	{mso-style-name:bpuSponsor;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	line-height:120%;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	font-weight:bold;}
+p.bpuState, li.bpuState, div.bpuState
+	{mso-style-name:bpuState;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:center;
+	line-height:120%;
+	font-size:32.0pt;
+	font-family:"Arial",sans-serif;
+	font-weight:bold;}
+span.charMarlett
+	{mso-style-name:charMarlett;
+	font-family:Marlett;}
+p.ElevenPt, li.ElevenPt, div.ElevenPt
+	{mso-style-name:ElevenPt;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	font-size:11.0pt;
+	font-family:"Times New Roman",serif;}
+p.FronterPage12pt, li.FronterPage12pt, div.FronterPage12pt
+	{mso-style-name:FronterPage12pt;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;}
+p.FronterPageBillHeading, li.FronterPageBillHeading, div.FronterPageBillHeading
+	{mso-style-name:FronterPageBillHeading;
+	margin-top:0in;
+	margin-right:0in;
+	margin-bottom:0in;
+	margin-left:.2in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	text-indent:-.2in;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	font-variant:small-caps;}
+p.FronterPageNOCAPS, li.FronterPageNOCAPS, div.FronterPageNOCAPS
+	{mso-style-name:FronterPageNOCAPS;
+	margin-top:0in;
+	margin-right:0in;
+	margin-bottom:0in;
+	margin-left:.2in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	text-indent:-.2in;
+	font-size:12.0pt;
+	font-family:"Times",serif;}
+p.FronterPageTBox2, li.FronterPageTBox2, div.FronterPageTBox2
+	{mso-style-name:FronterPageTBox2;
+	margin:0in;
+	margin-bottom:.0001pt;
+	font-size:10.0pt;
+	font-family:"Times New Roman",serif;}
+p.FronterPageTextBox, li.FronterPageTextBox, div.FronterPageTextBox
+	{mso-style-name:FronterPageTextBox;
+	margin:0in;
+	margin-bottom:.0001pt;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	font-weight:bold;}
+p.FronterSameAs, li.FronterSameAs, div.FronterSameAs
+	{mso-style-name:FronterSameAs;
+	margin:0in;
+	margin-bottom:.0001pt;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;}
+p.Pg2Footer, li.Pg2Footer, div.Pg2Footer
+	{mso-style-name:Pg2Footer;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	font-size:8.0pt;
+	font-family:"Times New Roman",serif;
+	font-weight:bold;}
+span.Style10pt
+	{mso-style-name:"Style 10 pt";
+	font-family:"Times New Roman",serif;}
+p.StyleFronterPage11pt, li.StyleFronterPage11pt, div.StyleFronterPage11pt
+	{mso-style-name:"Style FronterPage + 11 pt";
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;}
+p.StyleFronterPageLoweredby3pt, li.StyleFronterPageLoweredby3pt, div.StyleFronterPageLoweredby3pt
+	{mso-style-name:"Style FronterPage + Lowered by  3 pt";
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	font-size:10.0pt;
+	font-family:"Times New Roman",serif;
+	position:relative;
+	top:3.0pt;}
+p.StyleFronterSameAsPatternSolid100White, li.StyleFronterSameAsPatternSolid100White, div.StyleFronterSameAsPatternSolid100White
+	{mso-style-name:"Style FronterSameAs + Pattern\: Solid \(100%\) \(White\)";
+	margin:0in;
+	margin-bottom:.0001pt;
+	background:white;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;}
+p.Style1, li.Style1, div.Style1
+	{mso-style-name:Style1;
+	margin-top:0in;
+	margin-right:0in;
+	margin-bottom:0in;
+	margin-left:.5in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	font-size:10.0pt;
+	font-family:"Times New Roman",serif;}
+span.Whereas
+	{mso-style-name:Whereas;
+	font-family:"Times New Roman",serif;
+	font-variant:small-caps;
+	font-weight:bold;}
+p.bpuWpGraphic, li.bpuWpGraphic, div.bpuWpGraphic
+	{mso-style-name:bpuWpGraphic;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:center;
+	line-height:120%;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	letter-spacing:.2pt;}
+span.LeftBrackt
+	{mso-style-name:LeftBrackt;
+	font-family:"Albertus Extra Bold",sans-serif;
+	font-weight:bold;}
+span.RightBrackt
+	{mso-style-name:RightBrackt;
+	font-family:"Albertus Extra Bold",sans-serif;
+	font-weight:bold;}
+span.Superscript
+	{mso-style-name:Superscript;
+	font-family:"Albertus",sans-serif;
+	font-weight:bold;
+	vertical-align:super;}
+p.sponUdate, li.sponUdate, div.sponUdate
+	{mso-style-name:sponUdate;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:center;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	font-weight:bold;}
+span.BoldItal
+	{mso-style-name:BoldItal;
+	font-weight:bold;
+	font-style:italic;}
+p.amendfooter, li.amendfooter, div.amendfooter
+	{mso-style-name:amendfooter;
+	margin:0in;
+	margin-bottom:.0001pt;
+	font-size:9.0pt;
+	font-family:"Times New Roman",serif;
+	font-weight:bold;}
+p.HangingSup, li.HangingSup, div.HangingSup
+	{mso-style-name:HangingSup;
+	margin-top:0in;
+	margin-right:0in;
+	margin-bottom:0in;
+	margin-left:.2in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	text-indent:-.2in;
+	line-height:120%;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	letter-spacing:.2pt;}
+p.HangingTableBottom, li.HangingTableBottom, div.HangingTableBottom
+	{mso-style-name:HangingTableBottom;
+	margin-top:0in;
+	margin-right:1.0in;
+	margin-bottom:0in;
+	margin-left:.8in;
+	margin-bottom:.0001pt;
+	text-indent:-.8in;
+	line-height:120%;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	letter-spacing:.2pt;}
+p.HangingTableTop, li.HangingTableTop, div.HangingTableTop
+	{mso-style-name:HangingTableTop;
+	margin-top:0in;
+	margin-right:.5in;
+	margin-bottom:0in;
+	margin-left:.8in;
+	margin-bottom:.0001pt;
+	text-indent:-.8in;
+	line-height:120%;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	letter-spacing:.2pt;}
+span.BalloonTextChar
+	{mso-style-name:"Balloon Text Char";
+	mso-style-link:"Balloon Text";
+	font-family:"Segoe UI",sans-serif;
+	letter-spacing:.2pt;}
+.MsoChpDefault
+	{font-size:10.0pt;}
+ /* Page Definitions */
+ @page WordSection1
+	{size:8.5in 14.0in;
+	margin:1.5in 1.0in 1.0in 1.0in;}
+div.WordSection1
+	{page:WordSection1;}
+@page WordSection2
+	{size:8.5in 14.0in;
+	margin:1.5in 113.75pt 1.0in 113.75pt;}
+div.WordSection2
+	{page:WordSection2;}
+@page WordSection3
+	{size:8.5in 14.0in;
+	margin:1.0in 1.75in 1.2in 2.0in;}
+div.WordSection3
+	{page:WordSection3;}
+-->
+</style>
+
+</head>
+
+<body lang=EN-US>
+
+<div class=WordSection1>
+
+<p class=bpuBill><a name=bpuFrontPg></a>ASSEMBLY, No. 268 </p>
+
+<p class=bpuWpGraphic></p>
+
+<p class=bpuState>STATE OF NEW JERSEY</p>
+
+<p class=bpuLegislature>221st LEGISLATURE</p>
+
+<p class=bpuWpGraphic>  </p>
+
+<p class=bpuIntro>PRE-FILED FOR INTRODUCTION IN THE 2024 SESSION</p>
+
+<p class=bpuIntro>&nbsp;</p>
+
+</div>
+
+<span style='font-size:12.0pt;line-height:120%;font-family:"Times New Roman",serif'><br
+clear=all style='page-break-before:auto'>
+</span>
+
+<div class=WordSection2>
+
+<p class=bpuIntro>&nbsp;</p>
+
+<p class=bpuSponsor>Sponsored by:</p>
+
+<p class=bpuSponsor>Assemblywoman  MICHELE MATSIKOUDIS</p>
+
+<p class=bpuSponsor>District 21 (Morris, Somerset and Union)</p>
+
+<p class=bpuSponsor>&nbsp;</p>
+
+<p class=bpuSponsor>Co-Sponsored by:</p>
+
+<p class=bpuSponsor>Assemblywoman Flynn</p>
+
+<p class=bpuSponsor>&nbsp;</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=bpuSponsor>SYNOPSIS</p>
+
+<p class=bpuNormText>     Requires applicants of commercial driver license to
+complete training course on handling and responding to suspected human
+trafficking. </p>
+
+<p class=bpuNormText>&nbsp;</p>
+
+<p class=bpuSponsor>CURRENT VERSION OF TEXT </p>
+
+<p class=bpuNormText>     Introduced Pending Technical Review by Legislative
+Counsel.</p>
+
+<p class=bpuNormText>   </p>
+
+</div>
+
+<span style='font-size:10.0pt;font-family:"Times New Roman",serif'><br
+clear=all style='page-break-before:always'>
+</span>
+
+<div class=WordSection3>
+
+<p class=HangingAnAct style='line-height:150%'><span class=BillHead>An Act</span><span
+class=HangingAnActChar> concerning certain licenses and certain training and
+amending P.L.2013, c.51.</span></p>
+
+<p class=MsoNormal style='line-height:150%'>&nbsp;</p>
+
+<p class=MsoNormal style='line-height:150%'>     <span class=BillHeading2>Be It
+Enacted </span><span class=BillLanguage>by the Senate and General Assembly of
+the State of New Jersey:</span></p>
+
+<p class=MsoNormal style='line-height:150%'>&nbsp;</p>
+
+<p class=MsoNormal style='line-height:150%'>     1.    Section 19 of P.L.2013,
+c.51 (C.2C:13-12) is amended to read as follows:  </p>
+
+<p class=MsoNormal style='line-height:150%'>     19.   a.  The Police Training
+Commission, in consultation with the Attorney General and the Director of the
+Division of Criminal Justice in the Department of Law and Public Safety, shall
+develop and approve, as part of the police training courses required pursuant to
+P.L.1961, c.56 (C.52:17B-66 et seq.), courses of study on the handling,
+response procedures, investigation, and prosecution of human trafficking cases.
+These courses shall be reviewed at least every two years and modified from time
+to time as need may require. </p>
+
+<p class=MsoNormal style='line-height:150%'>     b.    (1) The Department of
+Community Affairs, in consultation with the Commission on Human Trafficking
+established by section 1 of P.L.2013, c.51 (C.52:17B-237), shall develop,
+approve, and provide for a one-time training course on the handling and response
+procedures of suspected human trafficking activities for owners, operators, and
+staff of hotels and motels as defined in the &quot;Hotel and Multiple Dwelling
+Law,&quot; P.L.1967, c.76 (C.55:13A-1 et seq.); or alternatively, the
+department, in consultation with the commission, shall approve a substantially
+similar one-time training course for use by hotels and motels in providing
+training to owners, operators, and staff.  The department, in consultation with
+the commission, shall define by regulation which staff positions are required,
+as a condition of employment, to attend the one-time training course. 
+Verifiable completion of the training course by required staff shall be a
+condition of issuance, maintenance, or renewal of any license, permit,
+certificate, or approval required, permitted to be granted, or issued to owners
+or operators under the provisions of the &quot;Hotel and Multiple Dwelling
+Law,&quot; P.L.1967, c.76 (C.55:13A-1 et seq.).  The training course shall be
+reviewed at least every two years and modified by the department, in
+consultation with the commission, from time to time as need may require.</p>
+
+<p class=MsoNormal style='line-height:150%'>     (2)   The Department of
+Community Affairs, through its oversight and enforcement authority provided
+under the &quot;Hotel and Multiple Dwelling Law,&quot; P.L.1967, c.76 (C.55:13A-1
+et seq.), shall be responsible for ensuring that all hotel and motel owners,
+operators, and required staff attend the one-time training course within one
+year of the enactment of this section in the case of all current owners,
+operators, and required staff engaging in their respective profession on the
+effective date of this section, and within six months of the first day of
+ownership, operation, or employment for all new owners, operators, and required
+staff who initially engage in their respective profession on a date that
+follows the effective date.  </p>
+
+<p class=MsoNormal style='line-height:150%'>     (3)   The Department of
+Community Affairs shall make available the training materials for the one-time
+training course to hotel and motel owners, operators, and required staff in
+order for the owners, operators, and required staff to fulfill the one-time
+training requirement set forth in this subsection.</p>
+
+<p class=MsoNormal style='line-height:150%'>     c.     (1) The Department of
+Health, in consultation with the Commission on Human Trafficking established by
+section 1 of P.L.2013, c.51 (C.52:17B-237), shall develop, approve, and provide
+for a one-time training course on the handling and response procedures of
+suspected human trafficking activities for employees of every licensed health
+care facility as defined in section 2 of P.L.1971, c.136 (C.26:2H-2), including
+those professionals whose professional practice is regulated pursuant to Title
+45 of the Revised Statutes; or alternatively, the department, in consultation
+with the commission, shall approve for use a substantially similar one-time
+training course provided by a recognized Statewide nonprofit healthcare trade
+association with demonstrated experience in providing course offerings to
+health care facility employees on similar workplace matters.  The department,
+in consultation with the commission and the approved nonprofit course provider,
+if any, shall define by regulation which employees are required, as a condition
+of their employment, to attend the one-time training course. Verifiable
+completion of the training course by required employees shall be a condition of
+issuance, maintenance, or renewal of any license, permit, certificate, or
+approval required, permitted to be granted, or issued to licensed health care
+facilities under the provisions of P.L.1971, c.136 (C.26:2H-1 et al.).  The
+training course shall be reviewed at least every two years and modified by the
+department, in consultation with the commission and the approved nonprofit
+course provider, if any, from time to time as need may require. </p>
+
+<p class=MsoNormal style='line-height:150%'>     (2)   The Department of
+Health, through its oversight and enforcement authority provided under
+P.L.1971, c.136 (C.26:2H-1 et al.), shall be responsible for ensuring that all
+required employees of licensed health care facilities attend the one-time
+training course within one year of the enactment of this section in the case of
+all current employees engaging in their respective profession on the effective
+date of this section, and within six months of the first day of employment for
+all new employees who initially engage in their respective profession on a date
+that follows the effective date.  If an approved nonprofit course provider is
+involved in providing the one-time training course to new employees who
+initially engage in their respective profession on a date that follows the
+effective date of this section, then the nonprofit course provider shall
+provide the training course at least once every six months in order for these
+employees to meet the six-month training deadline established by this
+paragraph. </p>
+
+<p class=MsoNormal style='line-height:150%'>     (3)   The Department of Health
+shall make available the training materials for the one-time training course to
+required employees, or to the approved nonprofit course provider, if any, in
+order for the required employees to fulfill the one-time training requirement
+set forth in this subsection.</p>
+
+<p class=MsoNormal style='line-height:150%'>     d.    (1) The Administrative
+Office of the Courts shall develop and approve a training course and a
+curriculum to raise awareness of judges and judicial personnel on the
+seriousness of the crime of human trafficking, its impact on human rights and
+the need to adequately implement anti-trafficking laws, including not only the
+prosecution and sentencing of defendants charged with human trafficking, but
+the need to respect and restore rights and needs of victims of human
+trafficking.  This training course shall be reviewed at least every two years
+and modified by the Administrative Office of the Courts from time to time as
+need may require.</p>
+
+<p class=MsoNormal style='line-height:150%'>     (2)   The Administrative
+Office of the Courts shall make the training course, curriculum, and supporting
+materials available to appropriate judges and judicial personnel who may be
+involved with the court-related aspects of human trafficking prosecutions
+through annual in-service judicial training programs or other means.  </p>
+
+<p class=MsoNormal style='line-height:150%'>     e.     <u>(1) The chief
+administrator, in consultation with the Commission on Human Trafficking
+established by section 1 of P.L.2013, c.51 (C.52:17B-237), shall develop,
+approve, and provide for a one-time training course on the handling and
+response procedures of suspected human trafficking activities for any applicant
+for a commercial driver license as defined in P.L.1990, c.103 (C.39:3-10.9 et
+seq.); or alternatively, the chief administrator, in consultation with the
+commission, shall approve a substantially similar one-time training course for
+use by a recognized Statewide nonprofit human trafficking association with
+demonstrated experience in providing course offerings to drivers of commercial
+motor vehicles on similar matters.  Verifiable completion of the training
+course shall be a condition of issuance of any commercial driver license in
+addition to any other licensure requirements set forth in P.L.1990, c.103
+(C.39:3-10.9 et seq.), but not a condition of renewal or reissuance of a
+commercial driver license.  The training course shall be reviewed at least
+every two years and modified by the chief administrator, in consultation with
+the commission and the approved nonprofit course provider, if any, from time to
+time as need may require. </u></p>
+
+<p class=MsoNormal style='line-height:150%'>     <u>(2)   The chief
+administrator, through his oversight and enforcement authority provided under
+P.L.1990, c.103 (C.39:3-10.9 et seq.), shall be responsible for ensuring that
+all applicants, prior to being issued a commercial driver license, receive the
+one-time training course.  If an approved nonprofit course provider is involved
+in providing the one-time training course to applicants for a commercial driver
+license, then the nonprofit course provider shall ensure that all applicants
+have an opportunity to receive the training course. </u></p>
+
+<p class=MsoNormal style='line-height:150%'>     <u>(3)   The chief administrator
+shall make available the training materials for the one-time training course to
+applicants for commercial driver license, or to the approved nonprofit course
+provider, if any, in order for those individuals to fulfill the one-time
+training requirement set forth in this subsection.</u></p>
+
+<p class=MsoNormal style='line-height:150%'>     <u>f.</u>     Pursuant to
+section 2 of P.L.2013, c.51 (C.52:17B-238), the Attorney General, in
+consultation with the Commission on Human Trafficking established by section 1
+of P.L.2013, c.51 (C.52:17B-237), may provide for the expenditures of monies
+from the &quot;Human Trafficking Survivor's Assistance Fund&quot; to assist
+with the development, maintenance, revision, and distribution of training
+course materials for the courses developed in accordance with this section, and
+the operation of these training courses.</p>
+
+<p class=MsoNormal style='line-height:150%'>(cf: P.L.2013, c.51, s.19)</p>
+
+<p class=MsoNormal style='line-height:150%'> </p>
+
+<p class=MsoNormal style='line-height:150%'>     2.    This act shall take
+effect 60 days after enactment.  </p>
+
+<p class=MsoNormal style='line-height:150%'>&nbsp;</p>
+
+<p class=MsoNormal style='line-height:150%'>&nbsp;</p>
+
+<p class=MsoNormal align=center style='text-align:center;line-height:150%'>STATEMENT</p>
+
+<p class=MsoNormal style='line-height:150%'>&nbsp;</p>
+
+<p class=MsoNormal style='line-height:150%'>     This bill would require the
+applicants for a commercial driver license to have completed a one-time
+training course on the handling and response procedures of suspected human
+trafficking activities.  </p>
+
+<p class=MsoNormal style='line-height:150%'>     The chief administrator, in
+consultation with the Commission on Human Trafficking as established by section
+1 of P.L.2013, c.51 (C.52:17B-237), will develop, approve, and provide for a
+one-time training course on the handling and response procedures of suspected
+human trafficking activities for any applicant for a commercial driver license
+as defined in P.L.1990, c.103 (C.39:3-10.9 et seq.).  Alternatively, the chief
+administrator, in consultation with the commission, will approve a
+substantially similar one-time training course for use by provided by a
+recognized Statewide nonprofit human trafficking association with demonstrated
+experience in providing course offerings.  </p>
+
+<p class=MsoNormal style='line-height:150%'>     An applicant seeking to be
+issued a commercial driver license will be required to provide verifiable
+completion of the training course license in addition to any other licensure
+requirements set forth in P.L.1990, c.103 (C.39:3-10.9 et seq.).  Those seeking
+renewal or reissuance of a commercial driver license will not be required to
+complete the training.  The training requirement will apply to all new
+applicants when this bill takes effect.  </p>
+
+<p class=MsoNormal style='line-height:150%'>     The training course will be
+reviewed at least every two years and modified by the chief administrator, in
+consultation with the commission and the approved nonprofit course provider, if
+any, from time to time as need may require. </p>
+
+<p class=MsoNormal style='line-height:150%'>     The chief administrator,
+through its oversight and enforcement authority provided under P.L.1990, c.103
+(C.39:3-10.9 et seq.), will be responsible for ensuring that all applicants,
+prior to being issued a commercial driver license, receive the one-time
+training course.  If an approved nonprofit course provider is involved in
+providing the one-time training course to applicants of a commercial drive
+license, then the nonprofit course provider will be responsible for ensuring
+that all applicants have an opportunity to receive the training course. </p>
+
+<p class=MsoNormal style='line-height:150%'>     The chief administrator will
+make available the training materials for the one-time training course to
+applicants for commercial driver license, or to the approved nonprofit course
+provider, if any, for the required individuals to fulfill the one-time training
+requirement set forth in this subsection.</p>
+
+<p class=MsoNormal style='line-height:150%'>     This bill will take effect 60
+days after enactment.</p>
+
+</div>
+
+</body>
+
+</html>

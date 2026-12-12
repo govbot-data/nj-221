@@ -1,0 +1,941 @@
+<html>
+
+<head>
+<meta http-equiv=Content-Type content="text/html; charset=windows-1252">
+<meta name=Generator content="Microsoft Word 15 (filtered)">
+<title>S2034</title>
+<style>
+<!--
+ /* Font Definitions */
+ @font-face
+	{font-family:"Cambria Math";
+	panose-1:2 4 5 3 5 4 6 3 2 4;}
+@font-face
+	{font-family:"Albertus Extra Bold";
+	panose-1:2 14 8 2 4 3 4 2 2 4;}
+@font-face
+	{font-family:Marlett;
+	panose-1:0 0 0 0 0 0 0 0 0 0;}
+@font-face
+	{font-family:Tahoma;
+	panose-1:2 11 6 4 3 5 4 4 2 4;}
+@font-face
+	{font-family:Times;
+	panose-1:2 2 6 3 6 4 5 2 3 4;}
+@font-face
+	{font-family:Albertus;
+	panose-1:0 0 0 0 0 0 0 0 0 0;}
+ /* Style Definitions */
+ p.MsoNormal, li.MsoNormal, div.MsoNormal
+	{margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	line-height:120%;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	letter-spacing:.2pt;}
+p.MsoHeader, li.MsoHeader, div.MsoHeader
+	{margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;}
+p.MsoFooter, li.MsoFooter, div.MsoFooter
+	{margin:0in;
+	margin-bottom:.0001pt;
+	font-size:9.0pt;
+	font-family:"Times New Roman",serif;
+	font-weight:bold;}
+p.MsoDocumentMap, li.MsoDocumentMap, div.MsoDocumentMap
+	{margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	background:navy;
+	font-size:12.0pt;
+	font-family:"Tahoma",sans-serif;}
+p.FronterPage, li.FronterPage, div.FronterPage
+	{mso-style-name:FronterPage;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	font-size:10.0pt;
+	font-family:"Times New Roman",serif;}
+span.Para10pt
+	{mso-style-name:Para10pt;
+	font-family:"Times New Roman",serif;}
+p.PrefileFronterTitle, li.PrefileFronterTitle, div.PrefileFronterTitle
+	{mso-style-name:PrefileFronterTitle;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:center;
+	font-size:17.0pt;
+	font-family:"Times New Roman",serif;
+	letter-spacing:.2pt;}
+p.StylePrefileFronterTitleLeft, li.StylePrefileFronterTitleLeft, div.StylePrefileFronterTitleLeft
+	{mso-style-name:"Style PrefileFronterTitle + Left";
+	margin-top:0in;
+	margin-right:-.2in;
+	margin-bottom:0in;
+	margin-left:0in;
+	margin-bottom:.0001pt;
+	font-size:17.0pt;
+	font-family:"Times New Roman",serif;
+	letter-spacing:.2pt;}
+span.BillHead
+	{mso-style-name:BillHead;
+	font-family:"Times New Roman",serif;
+	font-variant:small-caps;
+	font-weight:bold;}
+span.BillHeading2
+	{mso-style-name:BillHeading2;
+	font-family:"Times New Roman",serif;
+	font-variant:small-caps;
+	font-weight:bold;}
+span.BillLanguage
+	{mso-style-name:BillLanguage;
+	font-family:"Times New Roman",serif;
+	font-style:italic;}
+p.HangingAnAct, li.HangingAnAct, div.HangingAnAct
+	{mso-style-name:HangingAnAct;
+	mso-style-link:"HangingAnAct Char";
+	margin-top:0in;
+	margin-right:0in;
+	margin-bottom:0in;
+	margin-left:.2in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	text-indent:-.2in;
+	line-height:120%;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	letter-spacing:.2pt;}
+span.HangingAnActChar
+	{mso-style-name:"HangingAnAct Char";
+	mso-style-link:HangingAnAct;
+	letter-spacing:.2pt;}
+span.11ptChar
+	{mso-style-name:11ptChar;
+	font-family:"Times New Roman",serif;}
+span.BillHeadUnBold
+	{mso-style-name:BillHeadUnBold;
+	font-family:"Times New Roman",serif;
+	font-variant:small-caps;}
+p.bpuBill, li.bpuBill, div.bpuBill
+	{mso-style-name:bpuBill;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:center;
+	line-height:120%;
+	font-size:26.0pt;
+	font-family:"Times New Roman",serif;
+	font-weight:bold;}
+p.bpuHeadSpon, li.bpuHeadSpon, div.bpuHeadSpon
+	{mso-style-name:bpuHeadSpon;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:center;
+	line-height:120%;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;}
+span.bpuHeadSponChar
+	{mso-style-name:bpuHeadSponChar;
+	font-family:"Times New Roman",serif;
+	font-weight:bold;}
+p.bpuIntro, li.bpuIntro, div.bpuIntro
+	{mso-style-name:bpuIntro;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:center;
+	line-height:120%;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;}
+p.bpuLegislature, li.bpuLegislature, div.bpuLegislature
+	{mso-style-name:bpuLegislature;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:center;
+	line-height:120%;
+	font-size:24.0pt;
+	font-family:"Times New Roman",serif;
+	font-weight:bold;}
+p.bpuNormText, li.bpuNormText, div.bpuNormText
+	{mso-style-name:bpuNormText;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	line-height:120%;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;}
+p.bpuReprint, li.bpuReprint, div.bpuReprint
+	{mso-style-name:bpuReprint;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:center;
+	line-height:120%;
+	font-size:22.0pt;
+	font-family:"Times New Roman",serif;
+	letter-spacing:.2pt;}
+p.bpuSponsor, li.bpuSponsor, div.bpuSponsor
+	{mso-style-name:bpuSponsor;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	line-height:120%;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	font-weight:bold;}
+p.bpuState, li.bpuState, div.bpuState
+	{mso-style-name:bpuState;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:center;
+	line-height:120%;
+	font-size:32.0pt;
+	font-family:"Arial",sans-serif;
+	font-weight:bold;}
+span.charMarlett
+	{mso-style-name:charMarlett;
+	font-family:Marlett;}
+p.ElevenPt, li.ElevenPt, div.ElevenPt
+	{mso-style-name:ElevenPt;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	font-size:11.0pt;
+	font-family:"Times New Roman",serif;}
+p.FronterPage12pt, li.FronterPage12pt, div.FronterPage12pt
+	{mso-style-name:FronterPage12pt;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;}
+p.FronterPageBillHeading, li.FronterPageBillHeading, div.FronterPageBillHeading
+	{mso-style-name:FronterPageBillHeading;
+	margin-top:0in;
+	margin-right:0in;
+	margin-bottom:0in;
+	margin-left:.2in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	text-indent:-.2in;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	font-variant:small-caps;}
+p.FronterPageNOCAPS, li.FronterPageNOCAPS, div.FronterPageNOCAPS
+	{mso-style-name:FronterPageNOCAPS;
+	margin-top:0in;
+	margin-right:0in;
+	margin-bottom:0in;
+	margin-left:.2in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	text-indent:-.2in;
+	font-size:12.0pt;
+	font-family:"Times",serif;}
+p.FronterPageTBox2, li.FronterPageTBox2, div.FronterPageTBox2
+	{mso-style-name:FronterPageTBox2;
+	margin:0in;
+	margin-bottom:.0001pt;
+	font-size:10.0pt;
+	font-family:"Times New Roman",serif;}
+p.FronterPageTextBox, li.FronterPageTextBox, div.FronterPageTextBox
+	{mso-style-name:FronterPageTextBox;
+	margin:0in;
+	margin-bottom:.0001pt;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	font-weight:bold;}
+p.FronterSameAs, li.FronterSameAs, div.FronterSameAs
+	{mso-style-name:FronterSameAs;
+	margin:0in;
+	margin-bottom:.0001pt;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;}
+p.Pg2Footer, li.Pg2Footer, div.Pg2Footer
+	{mso-style-name:Pg2Footer;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	font-size:8.0pt;
+	font-family:"Times New Roman",serif;
+	font-weight:bold;}
+span.Style10pt
+	{mso-style-name:"Style 10 pt";
+	font-family:"Times New Roman",serif;}
+p.StyleFronterPage11pt, li.StyleFronterPage11pt, div.StyleFronterPage11pt
+	{mso-style-name:"Style FronterPage + 11 pt";
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;}
+p.StyleFronterPageLoweredby3pt, li.StyleFronterPageLoweredby3pt, div.StyleFronterPageLoweredby3pt
+	{mso-style-name:"Style FronterPage + Lowered by  3 pt";
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	font-size:10.0pt;
+	font-family:"Times New Roman",serif;
+	position:relative;
+	top:3.0pt;}
+p.StyleFronterSameAsPatternSolid100White, li.StyleFronterSameAsPatternSolid100White, div.StyleFronterSameAsPatternSolid100White
+	{mso-style-name:"Style FronterSameAs + Pattern\: Solid \(100%\) \(White\)";
+	margin:0in;
+	margin-bottom:.0001pt;
+	background:white;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;}
+p.Style1, li.Style1, div.Style1
+	{mso-style-name:Style1;
+	margin-top:0in;
+	margin-right:0in;
+	margin-bottom:0in;
+	margin-left:.5in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	font-size:10.0pt;
+	font-family:"Times New Roman",serif;}
+span.Whereas
+	{mso-style-name:Whereas;
+	font-family:"Times New Roman",serif;
+	font-variant:small-caps;
+	font-weight:bold;}
+p.bpuWpGraphic, li.bpuWpGraphic, div.bpuWpGraphic
+	{mso-style-name:bpuWpGraphic;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:center;
+	line-height:120%;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	letter-spacing:.2pt;}
+span.LeftBrackt
+	{mso-style-name:LeftBrackt;
+	font-family:"Albertus Extra Bold",sans-serif;
+	font-weight:bold;}
+span.RightBrackt
+	{mso-style-name:RightBrackt;
+	font-family:"Albertus Extra Bold",sans-serif;
+	font-weight:bold;}
+span.Superscript
+	{mso-style-name:Superscript;
+	font-family:"Albertus",sans-serif;
+	font-weight:bold;
+	vertical-align:super;}
+p.sponUdate, li.sponUdate, div.sponUdate
+	{mso-style-name:sponUdate;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:center;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	font-weight:bold;}
+span.BoldItal
+	{mso-style-name:BoldItal;
+	font-weight:bold;
+	font-style:italic;}
+p.amendfooter, li.amendfooter, div.amendfooter
+	{mso-style-name:amendfooter;
+	margin:0in;
+	margin-bottom:.0001pt;
+	font-size:9.0pt;
+	font-family:"Times New Roman",serif;
+	font-weight:bold;}
+p.HangingSup, li.HangingSup, div.HangingSup
+	{mso-style-name:HangingSup;
+	margin-top:0in;
+	margin-right:0in;
+	margin-bottom:0in;
+	margin-left:.2in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	text-indent:-.2in;
+	line-height:120%;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	letter-spacing:.2pt;}
+p.HangingTableBottom, li.HangingTableBottom, div.HangingTableBottom
+	{mso-style-name:HangingTableBottom;
+	margin-top:0in;
+	margin-right:1.0in;
+	margin-bottom:0in;
+	margin-left:.8in;
+	margin-bottom:.0001pt;
+	text-indent:-.8in;
+	line-height:120%;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	letter-spacing:.2pt;}
+p.HangingTableTop, li.HangingTableTop, div.HangingTableTop
+	{mso-style-name:HangingTableTop;
+	margin-top:0in;
+	margin-right:.5in;
+	margin-bottom:0in;
+	margin-left:.8in;
+	margin-bottom:.0001pt;
+	text-indent:-.8in;
+	line-height:120%;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	letter-spacing:.2pt;}
+.MsoChpDefault
+	{font-size:10.0pt;}
+ /* Page Definitions */
+ @page WordSection1
+	{size:8.5in 14.0in;
+	margin:1.5in 1.0in 1.0in 1.0in;}
+div.WordSection1
+	{page:WordSection1;}
+@page WordSection2
+	{size:8.5in 14.0in;
+	margin:1.5in 113.75pt 1.0in 113.75pt;}
+div.WordSection2
+	{page:WordSection2;}
+@page WordSection3
+	{size:8.5in 14.0in;
+	margin:1.0in 1.75in 1.2in 2.0in;}
+div.WordSection3
+	{page:WordSection3;}
+-->
+</style>
+
+</head>
+
+<body lang=EN-US>
+
+<div class=WordSection1>
+
+<p class=bpuBill><a name=bpuFrontPg></a>SENATE, No. 2034 </p>
+
+<p class=bpuWpGraphic></p>
+
+<p class=bpuState>STATE OF NEW JERSEY</p>
+
+<p class=bpuLegislature>221st LEGISLATURE</p>
+
+<p class=bpuWpGraphic>  </p>
+
+<p class=bpuIntro>PRE-FILED FOR INTRODUCTION IN THE 2024 SESSION</p>
+
+<p class=bpuIntro>&nbsp;</p>
+
+</div>
+
+<span style='font-size:12.0pt;line-height:120%;font-family:"Times New Roman",serif'><br
+clear=all style='page-break-before:auto'>
+</span>
+
+<div class=WordSection2>
+
+<p class=bpuIntro>&nbsp;</p>
+
+<p class=bpuSponsor>Sponsored by:</p>
+
+<p class=bpuSponsor>Senator  VIN GOPAL</p>
+
+<p class=bpuSponsor>District 11 (Monmouth)</p>
+
+<p class=bpuSponsor>Senator  JOSEPH P. CRYAN</p>
+
+<p class=bpuSponsor>District 20 (Union)</p>
+
+<p class=bpuSponsor>&nbsp;</p>
+
+<p class=bpuSponsor>&nbsp;</p>
+
+<p class=bpuSponsor>&nbsp;</p>
+
+<p class=bpuSponsor>&nbsp;</p>
+
+<p class=bpuSponsor>SYNOPSIS</p>
+
+<p class=bpuNormText>     “Pet Insurance Act.” </p>
+
+<p class=bpuNormText>&nbsp;</p>
+
+<p class=bpuSponsor>CURRENT VERSION OF TEXT </p>
+
+<p class=bpuNormText>     Introduced Pending Technical Review by Legislative
+Counsel.</p>
+
+<p class=bpuNormText>   </p>
+
+</div>
+
+<span style='font-size:10.0pt;font-family:"Times New Roman",serif'><br
+clear=all style='page-break-before:always'>
+</span>
+
+<div class=WordSection3>
+
+<p class=HangingAnAct style='line-height:150%'><span class=BillHead>An Act</span><span
+class=HangingAnActChar> concerning pet insurance and supplementing P.L.1987,
+c.377 (C.17:46D-1 et seq.).</span></p>
+
+<p class=MsoNormal style='line-height:150%'>&nbsp;</p>
+
+<p class=MsoNormal style='line-height:150%'>     <span class=BillHeading2>Be It
+Enacted </span><span class=BillLanguage>by the Senate and General Assembly of
+the State of New Jersey:</span></p>
+
+<p class=MsoNormal style='line-height:150%'>&nbsp;</p>
+
+<p class=MsoNormal style='line-height:150%'>     1.    This act shall be known
+and may be cited as the “Pet Insurance Act.”</p>
+
+<p class=MsoNormal style='line-height:150%'>&nbsp;</p>
+
+<p class=MsoNormal style='line-height:150%'>     2.    The Legislature finds
+and declares that: </p>
+
+<p class=MsoNormal style='line-height:150%'>     a.     The purpose of this act
+is to promote the public welfare by creating a comprehensive legal framework
+within which pet insurance may be sold in this State. </p>
+
+<p class=MsoNormal style='line-height:150%'>     b.    The requirements of this
+act shall apply to pet insurance policies that are issued to any resident of
+this State, and are sold, solicited, negotiated, or offered in this State, and
+policies or certificates that are delivered or issued for delivery in this
+State. </p>
+
+<p class=MsoNormal style='line-height:150%'>     c.     All other applicable
+provisions of this State’s insurance laws shall continue to apply to pet
+insurance except that the specific provisions of this act shall supersede any
+general provisions of law that would otherwise be applicable to pet insurance.</p>
+
+<p class=MsoNormal style='line-height:150%'>&nbsp;</p>
+
+<p class=MsoNormal style='line-height:150%'>     3.    As used in this act:</p>
+
+<p class=MsoNormal style='line-height:150%'>     “Chronic condition” means a
+condition that can be treated or managed, but not cured. </p>
+
+<p class=MsoNormal style='line-height:150%'>     “Congenital anomaly or
+disorder” means a condition that is present from birth, whether inherited or
+caused by the environment, which may cause or contribute to illness or disease.
+</p>
+
+<p class=MsoNormal style='line-height:150%'>     “Department” means the
+Department of Banking and Insurance.</p>
+
+<p class=MsoNormal style='line-height:150%'>     “Hereditary disorder” means an
+abnormality that is genetically transmitted from parent to offspring and may
+cause illness or disease. </p>
+
+<p class=MsoNormal style='line-height:150%'>     “Insured” means the owner of
+the pet listed in the policy.</p>
+
+<p class=MsoNormal style='line-height:150%'>     “Orthopedic” refers to
+conditions affecting the bones, skeletal muscle, cartilage, tendons, ligaments,
+and joints. It includes, but is not limited to, elbow dysplasia, hip dysplasia,
+intervertebral disc degeneration, patellar luxation, and ruptured cranial cruciate
+ligaments. It does not include cancers or metabolic, hemopoietic, or autoimmune
+diseases. </p>
+
+<p class=MsoNormal style='line-height:150%'>     &quot;Pet&quot; means a member
+of the kingdom of living beings, commonly known as a domestic animal, that has
+the capacity for spontaneous movement and rapid motor response to stimulation,
+yet is not human, and which has been adapted or tamed to live in intimate
+association with, and for the pleasure or advantage of, the human species.</p>
+
+<p class=MsoNormal style='line-height:150%'>     “Pet insurance” means a
+property insurance policy that provides coverage for accidents and illnesses of
+pets.</p>
+
+<p class=MsoNormal style='line-height:150%'>     “Preexisting condition” means
+any condition for which any of the following are true prior to the effective
+date of a pet insurance policy or during any waiting period: </p>
+
+<p class=MsoNormal style='line-height:150%'>     (1)   A veterinarian provided
+medical advice; </p>
+
+<p class=MsoNormal style='line-height:150%'>     (2)   The pet received
+previous treatment; or </p>
+
+<p class=MsoNormal style='line-height:150%'>     (3)   Based on information
+from verifiable sources, the pet had signs or symptoms directly related to the
+condition for which a claim is being made. </p>
+
+<p class=MsoNormal style='line-height:150%'>     A condition for which coverage
+is afforded on a policy cannot be considered a preexisting condition on any
+renewal of the policy. </p>
+
+<p class=MsoNormal style='line-height:150%'>     “Renewal” means to issue and
+deliver at the end of an insurance policy period a policy which supersedes a
+policy previously issued and delivered by the same pet insurer or affiliated
+pet insurer and which provides types and limits of coverage substantially
+similar to those contained in the policy being superseded. </p>
+
+<p class=MsoNormal style='line-height:150%'>     “Veterinarian” means an
+individual who holds a valid license to practice veterinary medicine pursuant
+to P.L.1938, c.277 (C.45:16-1 et seq.). </p>
+
+<p class=MsoNormal style='line-height:150%'>     “Veterinary expenses” means
+the costs associated with medical advice, diagnosis, care, or treatment
+provided by a veterinarian, including, but not limited to, the cost of drugs
+prescribed by a veterinarian. </p>
+
+<p class=MsoNormal style='line-height:150%'>     “Waiting period” means the
+period of time specified in a pet insurance policy that is required to
+transpire before some or all of the coverage in the policy can begin. Waiting
+periods shall not be applied to renewals of existing coverage. </p>
+
+<p class=MsoNormal style='line-height:150%'>     “Wellness program” means a
+subscription or reimbursement-based program that is separate from an insurance
+policy that provides goods and services to promote the general health, safety,
+or well-being of the pet.  If any wellness program undertakes to indemnify
+another, or provides coverage for a fortuitous event, it is transacting in the
+business of insurance and is subject to the insurance code. This definition is
+not intended to classify a contract directly between a service provider and a
+pet owner that only involves the two parties as being “the business of
+insurance,” unless other indications of insurance also exist.</p>
+
+<p class=MsoNormal style='line-height:150%'>&nbsp;</p>
+
+<p class=MsoNormal style='line-height:150%'>     4.    a.  If a pet insurer
+uses any of the terms in section 3 of this act in a policy of pet insurance,
+the pet insurer shall use the definition of each of those terms as set forth
+herein and include the definition of the term in the policy. The pet insurer
+shall also make the definition available through a clear and conspicuous link
+on the main page of the internet website of the pet insurer or pet insurer’s
+program administrator. </p>
+
+<p class=MsoNormal style='line-height:150%'>     b.    Nothing in this act
+shall in any way prohibit or limit the types of exclusions pet insurers may use
+in their policies or require pet insurers to have any of the limitations or
+exclusions defined in section 3 of this act.</p>
+
+<p class=MsoNormal style='line-height:150%'>     5.    a.  A pet insurer
+transacting pet insurance shall disclose to insureds:</p>
+
+<p class=MsoNormal style='line-height:150%'>     (1)   if the policy excludes
+coverage due to:</p>
+
+<p class=MsoNormal style='line-height:150%'>     (a)   a preexisting condition;</p>
+
+<p class=MsoNormal style='line-height:150%'>     (b)   a hereditary disorder; </p>
+
+<p class=MsoNormal style='line-height:150%'>     (c)   a congenital anomaly or
+disorder; or </p>
+
+<p class=MsoNormal style='line-height:150%'>     (d)   a chronic condition; </p>
+
+<p class=MsoNormal style='line-height:150%'>     (2)   if the policy includes
+any other exclusions, using the following statement: “Other exclusions may
+apply. Please refer to the exclusions section of the policy for more
+information”; </p>
+
+<p class=MsoNormal style='line-height:150%'>     (3)   any policy provision
+that limits coverage through a waiting or affiliation period, a deductible,
+coinsurance, or an annual or lifetime policy limit;</p>
+
+<p class=MsoNormal style='line-height:150%'>     (4)   whether the pet insurer
+reduces coverage or increases premiums based on the insured’s claim history,
+the age of the covered pet or a change in the geographic location of the
+insured; and</p>
+
+<p class=MsoNormal style='line-height:150%'>     (5)   if the underwriting company
+differs from the brand name used to market and sell the product.</p>
+
+<p class=MsoNormal style='line-height:150%'>     b.    (1)  Unless the insured
+has filed a claim under the pet insurance policy, the insured shall have the
+right to examine and return the policy, certificate or rider to the company or
+an agent or insurance producer of the company within 30 days of its receipt and
+to have the premium refunded if, after examination of the policy, certificate
+or rider, the insured is not satisfied for any reason. </p>
+
+<p class=MsoNormal style='line-height:150%'>     (2)   Pet insurance policies,
+certificates and riders shall have a notice prominently printed on the first
+page, or attached thereto, including specific instructions to accomplish a
+return. The following free look statement or language substantially similar
+shall be included: </p>
+
+<p class=MsoNormal style='line-height:150%'>     “YOU HAVE <span
+style='text-transform:uppercase'>30</span> DAYS FROM THE DAY YOU RECEIVE THIS
+POLICY, CERTIFICATE OR RIDER TO REVIEW IT AND RETURN IT TO THE COMPANY IF YOU
+DECIDE NOT TO KEEP IT. YOU DO NOT HAVE TO TELL THE COMPANY WHY YOU ARE
+RETURNING IT. IF YOU DECIDE NOT TO KEEP IT, SIMPLY RETURN IT TO THE COMPANY AT ITS
+ADMINISTRATIVE OFFICE OR YOU MAY RETURN IT TO THE AGENT OR INSURANCE PRODUCER
+THAT YOU BOUGHT IT FROM AS LONG AS YOU HAVE NOT FILED A CLAIM. YOU MUST RETURN
+IT WITHIN <span style='text-transform:uppercase'>30</span> DAYS OF THE DAY YOU
+FIRST RECEIVED IT. THE COMPANY WILL REFUND THE FULL AMOUNT OF ANY PREMIUM PAID
+WITHIN 30 DAYS AFTER IT RECEIVES THE RETURNED POLICY, CERTIFICATE, OR RIDER.
+THE PREMIUM REFUND WILL BE SENT DIRECTLY TO THE PERSON WHO PAID IT. THE POLICY,
+CERTIFICATE OR RIDER WILL BE VOID AS IF IT HAD NEVER BEEN ISSUED.”</p>
+
+<p class=MsoNormal style='line-height:150%'>     c.     A pet insurer shall
+clearly disclose a summary description of the basis or formula on which the pet
+insurer determines claim payments under a pet insurance policy within the
+policy, prior to policy issuance and through a clear and conspicuous link on
+the main page of the internet website of the pet insurer or pet insurer’s program
+administrator.</p>
+
+<p class=MsoNormal style='line-height:150%'>     d.    A pet insurer that uses
+a benefit schedule to determine claim payment under a pet insurance policy
+shall:</p>
+
+<p class=MsoNormal style='line-height:150%'>     (1)   clearly disclose the
+applicable benefit schedule in the policy; and </p>
+
+<p class=MsoNormal style='line-height:150%'>     (2)   disclose all benefit
+schedules used by the pet insurer under its pet insurance policies through a
+clear and conspicuous link on the main page of the internet website of the pet
+insurer or pet insurer’s program administrator. </p>
+
+<p class=MsoNormal style='line-height:150%'>     e.     A pet insurer that
+determines claim payments under a pet insurance policy based on usual and
+customary fees, or any other reimbursement limitation based on prevailing
+veterinary service provider charges, shall: </p>
+
+<p class=MsoNormal style='line-height:150%'>     (1)   include a usual and
+customary fee limitation provision in the policy that clearly describes the pet
+insurer’s basis for determining usual and customary fees and how that basis is
+applied in calculating claim payments; and </p>
+
+<p class=MsoNormal style='line-height:150%'>     (2)   disclose the pet
+insurer’s basis for determining usual and customary fees through a clear and
+conspicuous link on the main page of the internet website of the pet insurer or
+pet insurer’s program administrator. </p>
+
+<p class=MsoNormal style='line-height:150%'>     f.     If any medical
+examination by a licensed veterinarian is required to effectuate coverage, the
+pet insurer shall clearly and conspicuously disclose the required aspects of
+the examination prior to purchase and disclose that examination documentation
+may result in a preexisting condition exclusion. </p>
+
+<p class=MsoNormal style='line-height:150%'>     g.    Waiting periods and the requirements
+applicable to them shall be clearly and prominently disclosed to consumers
+prior to the policy purchase. </p>
+
+<p class=MsoNormal style='line-height:150%'>     h.    (1)  The pet insurer
+shall include a summary of all policy provisions required in subsections a.
+through g. of this section in a separate document titled “Insurer Disclosure of
+Important Policy Provisions.”</p>
+
+<p class=MsoNormal style='line-height:150%'>     (2)   The “Insurer Disclosure
+of Important Policy Provisions” document shall be made available through a
+clear and conspicuous link on the main page of the internet website of the pet
+insurer or pet insurer’s program administrator. </p>
+
+<p class=MsoNormal style='line-height:150%'>     (3)   In connection with the
+issuance of a new pet insurance policy, the pet insurer shall provide the
+consumer with a copy of the “Insurer Disclosure of Important Policy Provisions”
+document in at least 12-point type when it delivers the policy. </p>
+
+<p class=MsoNormal style='line-height:150%'>     i.     At the time a pet
+insurance policy is issued or delivered to a policyholder, the pet insurer
+shall include the following information, printed in 12-point boldface type: </p>
+
+<p class=MsoNormal style='line-height:150%'>     (1)   the department’s mailing
+address, toll-free telephone number and website address;</p>
+
+<p class=MsoNormal style='line-height:150%'>     (2)   the address and customer
+service telephone number of the pet insurer or the agent or broker of record;
+and </p>
+
+<p class=MsoNormal style='line-height:150%'>     (3)   if the policy was issued
+or delivered by an agent or broker, a statement advising the policyholder to
+contact the broker or agent for assistance. </p>
+
+<p class=MsoNormal style='line-height:150%'>     j.     The disclosures
+required pursuant to this section shall be in addition to any other disclosure
+requirements required by law or regulation.</p>
+
+<p class=MsoNormal style='line-height:150%'>&nbsp;</p>
+
+<p class=MsoNormal style='line-height:150%'>     6.    a.  A pet insurer may
+issue policies that exclude coverage on the basis of one or more preexisting conditions
+with appropriate disclosure to the consumer.  The pet insurer has the burden of
+proving that the preexisting condition exclusion applies to the condition for
+which a claim is being made. </p>
+
+<p class=MsoNormal style='line-height:150%'>     b.    A pet insurer may issue
+policies that impose waiting periods upon effectuation of the policy that do
+not exceed 30 days for illnesses or orthopedic conditions not resulting from an
+accident. Waiting periods for accidents are prohibited. </p>
+
+<p class=MsoNormal style='line-height:150%'>     (1)   A pet insurer utilizing
+a waiting period permitted pursuant to this subsection shall include a
+provision in its contract that allows the waiting periods to be waived upon
+completion of a medical examination.  Pet insurers may require the examination
+to be conducted by a veterinarian after the purchase of the policy.</p>
+
+<p class=MsoNormal style='line-height:150%'>     (a)   A medical examination
+under paragraph (1) of this subsection shall be paid for by the insured, unless
+the policy specifies that the pet insurer will pay for the examination.</p>
+
+<p class=MsoNormal style='line-height:150%'>     (b)   A pet insurer can specify
+elements to be included as part of the examination and require documentation
+thereof, provided the specifications do not unreasonably restrict an insured’s
+ability to waive the waiting periods in this subsection. </p>
+
+<p class=MsoNormal style='line-height:150%'>     (2)   Waiting periods, and the
+requirements applicable to them, shall be clearly and prominently disclosed to consumers
+prior to the policy purchase. </p>
+
+<p class=MsoNormal style='line-height:150%'>     c.     A pet insurer shall not
+require a veterinary examination of the covered pet for the insured to have
+their policy renewed. </p>
+
+<p class=MsoNormal style='line-height:150%'>     d.    If a pet insurer
+includes any prescriptive, wellness, or non-insurance benefits in the policy
+form, then it shall be made part of the policy contract and shall follow all
+applicable laws and regulations. </p>
+
+<p class=MsoNormal style='line-height:150%'>     e.     An insured’s
+eligibility to purchase a pet insurance policy shall not be based on
+participation, or lack of participation, in a separate wellness program.</p>
+
+<p class=MsoNormal style='line-height:150%'>     7.    a.  A pet insurer or
+insurance producer shall not market a wellness program as pet insurance. </p>
+
+<p class=MsoNormal style='line-height:150%'>     b.    If a wellness program is
+sold by a pet insurer or insurance producer:</p>
+
+<p class=MsoNormal style='line-height:150%'>     (1)   the purchase of the
+wellness program shall not be a requirement to the purchase of pet insurance;</p>
+
+<p class=MsoNormal style='line-height:150%'>     (2)   the costs of the
+wellness program shall be separate and identifiable from any pet insurance
+policy sold by a pet insurer or insurance producer;</p>
+
+<p class=MsoNormal style='line-height:150%'>     (3)   the terms and conditions
+for the wellness program shall be separate from any pet insurance policy sold
+by a pet insurer or insurance producer;</p>
+
+<p class=MsoNormal style='line-height:150%'>     (4)   the products or
+coverages available through the wellness program shall not duplicate products
+or coverages available through the pet insurance policy; and</p>
+
+<p class=MsoNormal style='line-height:150%'>     (5)   the advertising of the
+wellness program shall not be misleading and shall be in accordance with this subsection.</p>
+
+<p class=MsoNormal style='line-height:150%'>     c.     A pet insurer or
+insurance producer shall clearly disclose to consumers, printed in 12-point
+boldface type:</p>
+
+<p class=MsoNormal style='line-height:150%'>     (1)   that wellness programs
+are not insurance;</p>
+
+<p class=MsoNormal style='line-height:150%'>     (2)   the address and customer
+service telephone number of the pet insurer or insurance producer, or broker of
+record; and</p>
+
+<p class=MsoNormal style='line-height:150%'>     (3)   the department’s mailing
+address, toll-free telephone number, and website address. </p>
+
+<p class=MsoNormal style='line-height:150%'>     d.    Coverages included in
+the pet insurance policy contract described as “wellness” benefits are
+insurance.</p>
+
+<p class=MsoNormal style='line-height:150%'>&nbsp;</p>
+
+<p class=MsoNormal style='line-height:150%'>     8.    a.  An insurance
+producer shall not sell, solicit, or negotiate a pet insurance product until
+after the producer is appropriately licensed and has completed the required training
+pursuant to subsection c. of this section. </p>
+
+<p class=MsoNormal style='line-height:150%'>     b.    Insurers shall ensure
+that its producers are trained pursuant to subsection c. of this section and
+that its producers have been appropriately trained on the coverages and
+conditions of its pet insurance products. </p>
+
+<p class=MsoNormal style='line-height:150%'>     c.     The training required pursuant
+to this subsection shall include information on:</p>
+
+<p class=MsoNormal style='line-height:150%'>     (1)   preexisting conditions
+and waiting periods; </p>
+
+<p class=MsoNormal style='line-height:150%'>     (2)   the differences between
+pet insurance and noninsurance wellness programs; </p>
+
+<p class=MsoNormal style='line-height:150%'>     (3)   hereditary disorders,
+congenital anomalies or disorders and chronic conditions and how pet insurance
+policies interact with those conditions or disorders; and </p>
+
+<p class=MsoNormal style='line-height:150%'>     (4)   rating, underwriting, renewal
+and other related administrative topics. </p>
+
+<p class=MsoNormal style='line-height:150%'>     d.    The satisfaction of the
+training requirements of another state that are substantially similar to the
+provisions of subsection c. of this section shall be deemed to satisfy the
+training requirements in this State.</p>
+
+<p class=MsoNormal style='line-height:150%'>     e.     Notwithstanding the
+requirements contained in this section, an insurance producer shall only be
+licensed to sell pet insurance if the producer holds an active life, health, or
+property and casualty license and is in good standing at the time the producer
+submits an application for licensure.</p>
+
+<p class=MsoNormal style='line-height:150%'>&nbsp;</p>
+
+<p class=MsoNormal style='line-height:150%'>     9.    The commissioner of the
+department shall be authorized to establish and enforce penalties for
+violations of this act, pursuant to section 6 of P.L.1996, c.45 (C.17:1-15).</p>
+
+<p class=MsoNormal style='line-height:150%'>&nbsp;</p>
+
+<p class=MsoNormal style='line-height:150%'>     10.   The department may adopt
+rules and regulations pursuant to the “Administrative Procedure Act,” P.L.1968,
+c.410 (C.52:14B-1 et seq.), to effectuate the purposes of this act.</p>
+
+<p class=MsoNormal style='line-height:150%'>&nbsp;</p>
+
+<p class=MsoNormal style='line-height:150%'>     11.   This act shall take
+effect on the first day of the 12th month next following the date of enactment.</p>
+
+<p class=MsoNormal style='line-height:150%'>&nbsp;</p>
+
+<p class=MsoNormal style='line-height:150%'>&nbsp;</p>
+
+<p class=MsoNormal align=center style='text-align:center;line-height:150%'>STATEMENT</p>
+
+<p class=MsoNormal align=center style='text-align:center;line-height:150%'>&nbsp;</p>
+
+<p class=MsoNormal style='line-height:150%'>     This bill establishes the “Pet
+Insurance Act,” which creates a comprehensive legal framework within which pet
+insurance may be sold in the State.</p>
+
+<p class=MsoNormal style='line-height:150%'>     Under the bill, several
+consumer protections related to policy renewals, waiting periods, policy
+limits, conditions, and benefit schedules are included, including disclosures a
+pet insurer transacting pet insurance must disclose to consumers, such as:</p>
+
+<p class=MsoNormal style='line-height:150%'>     (1)   if the policy excludes
+coverage due to:</p>
+
+<p class=MsoNormal style='line-height:150%'>     (a)   a preexisting condition;
+</p>
+
+<p class=MsoNormal style='line-height:150%'>     (b)   a hereditary disorder; </p>
+
+<p class=MsoNormal style='line-height:150%'>     (c)   a congenital anomaly or
+disorder; or </p>
+
+<p class=MsoNormal style='line-height:150%'>     (d)   a chronic condition; and</p>
+
+<p class=MsoNormal style='line-height:150%'>     (2)   if the policy includes
+any other exclusions, using the following statement: “Other exclusions may
+apply.  Please refer to the exclusions section of the policy for more
+information.” </p>
+
+<p class=MsoNormal style='line-height:150%'>     The bill provides limits on
+how insurers can deny pet insurance claims related to preexisting conditions of
+covered pets, and requires the insurer to prove a preexisting condition
+limitation applies.</p>
+
+<p class=MsoNormal style='line-height:150%'>     The bill additionally provides
+requirements to insurers and insurance producers to clearly differentiate pet
+wellness programs from insurance policies to eliminate consumer confusion
+between what services are covered by insurance.</p>
+
+<p class=MsoNormal style='line-height:150%'>     Finally, the bill provides
+training requirements for insurance producers to ensure that producers are
+appropriately prepared to present information to consumers.</p>
+
+</div>
+
+</body>
+
+</html>

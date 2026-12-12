@@ -1,0 +1,709 @@
+<html>
+
+<head>
+<meta http-equiv=Content-Type content="text/html; charset=windows-1252">
+<meta name=Generator content="Microsoft Word 15 (filtered)">
+<title>A484</title>
+
+<style>
+<!--
+ /* Font Definitions */
+ @font-face
+	{font-family:"Cambria Math";
+	panose-1:2 4 5 3 5 4 6 3 2 4;}
+@font-face
+	{font-family:"Albertus Extra Bold";
+	panose-1:2 14 8 2 4 3 4 2 2 4;}
+@font-face
+	{font-family:Marlett;
+	panose-1:0 0 0 0 0 0 0 0 0 0;}
+@font-face
+	{font-family:Tahoma;
+	panose-1:2 11 6 4 3 5 4 4 2 4;}
+@font-face
+	{font-family:Times;
+	panose-1:2 2 6 3 6 4 5 2 3 4;}
+@font-face
+	{font-family:Albertus;
+	panose-1:0 0 0 0 0 0 0 0 0 0;}
+ /* Style Definitions */
+ p.MsoNormal, li.MsoNormal, div.MsoNormal
+	{margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	line-height:120%;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	letter-spacing:.2pt;}
+p.MsoHeader, li.MsoHeader, div.MsoHeader
+	{margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;}
+p.MsoFooter, li.MsoFooter, div.MsoFooter
+	{margin:0in;
+	margin-bottom:.0001pt;
+	font-size:9.0pt;
+	font-family:"Times New Roman",serif;
+	font-weight:bold;}
+p.MsoDocumentMap, li.MsoDocumentMap, div.MsoDocumentMap
+	{margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	background:navy;
+	font-size:12.0pt;
+	font-family:"Tahoma",sans-serif;}
+p.FronterPage, li.FronterPage, div.FronterPage
+	{mso-style-name:FronterPage;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	font-size:10.0pt;
+	font-family:"Times New Roman",serif;}
+span.Para10pt
+	{mso-style-name:Para10pt;
+	font-family:"Times New Roman",serif;}
+p.PrefileFronterTitle, li.PrefileFronterTitle, div.PrefileFronterTitle
+	{mso-style-name:PrefileFronterTitle;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:center;
+	font-size:17.0pt;
+	font-family:"Times New Roman",serif;
+	letter-spacing:.2pt;}
+p.StylePrefileFronterTitleLeft, li.StylePrefileFronterTitleLeft, div.StylePrefileFronterTitleLeft
+	{mso-style-name:"Style PrefileFronterTitle + Left";
+	margin-top:0in;
+	margin-right:-.2in;
+	margin-bottom:0in;
+	margin-left:0in;
+	margin-bottom:.0001pt;
+	font-size:17.0pt;
+	font-family:"Times New Roman",serif;
+	letter-spacing:.2pt;}
+span.BillHead
+	{mso-style-name:BillHead;
+	font-family:"Times New Roman",serif;
+	font-variant:small-caps;
+	font-weight:bold;}
+span.BillHeading2
+	{mso-style-name:BillHeading2;
+	font-family:"Times New Roman",serif;
+	font-variant:small-caps;
+	font-weight:bold;}
+span.BillLanguage
+	{mso-style-name:BillLanguage;
+	font-family:"Times New Roman",serif;
+	font-style:italic;}
+p.HangingAnAct, li.HangingAnAct, div.HangingAnAct
+	{mso-style-name:HangingAnAct;
+	mso-style-link:"HangingAnAct Char";
+	margin-top:0in;
+	margin-right:0in;
+	margin-bottom:0in;
+	margin-left:.2in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	text-indent:-.2in;
+	line-height:120%;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	letter-spacing:.2pt;}
+span.HangingAnActChar
+	{mso-style-name:"HangingAnAct Char";
+	mso-style-link:HangingAnAct;
+	letter-spacing:.2pt;}
+span.11ptChar
+	{mso-style-name:11ptChar;
+	font-family:"Times New Roman",serif;}
+span.BillHeadUnBold
+	{mso-style-name:BillHeadUnBold;
+	font-family:"Times New Roman",serif;
+	font-variant:small-caps;}
+p.bpuBill, li.bpuBill, div.bpuBill
+	{mso-style-name:bpuBill;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:center;
+	line-height:120%;
+	font-size:26.0pt;
+	font-family:"Times New Roman",serif;
+	font-weight:bold;}
+p.bpuHeadSpon, li.bpuHeadSpon, div.bpuHeadSpon
+	{mso-style-name:bpuHeadSpon;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:center;
+	line-height:120%;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;}
+span.bpuHeadSponChar
+	{mso-style-name:bpuHeadSponChar;
+	font-family:"Times New Roman",serif;
+	font-weight:bold;}
+p.bpuIntro, li.bpuIntro, div.bpuIntro
+	{mso-style-name:bpuIntro;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:center;
+	line-height:120%;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;}
+p.bpuLegislature, li.bpuLegislature, div.bpuLegislature
+	{mso-style-name:bpuLegislature;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:center;
+	line-height:120%;
+	font-size:24.0pt;
+	font-family:"Times New Roman",serif;
+	font-weight:bold;}
+p.bpuNormText, li.bpuNormText, div.bpuNormText
+	{mso-style-name:bpuNormText;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	line-height:120%;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;}
+p.bpuReprint, li.bpuReprint, div.bpuReprint
+	{mso-style-name:bpuReprint;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:center;
+	line-height:120%;
+	font-size:22.0pt;
+	font-family:"Times New Roman",serif;
+	letter-spacing:.2pt;}
+p.bpuSponsor, li.bpuSponsor, div.bpuSponsor
+	{mso-style-name:bpuSponsor;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	line-height:120%;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	font-weight:bold;}
+p.bpuState, li.bpuState, div.bpuState
+	{mso-style-name:bpuState;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:center;
+	line-height:120%;
+	font-size:32.0pt;
+	font-family:"Arial",sans-serif;
+	font-weight:bold;}
+span.charMarlett
+	{mso-style-name:charMarlett;
+	font-family:Marlett;}
+p.ElevenPt, li.ElevenPt, div.ElevenPt
+	{mso-style-name:ElevenPt;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	font-size:11.0pt;
+	font-family:"Times New Roman",serif;}
+p.FronterPage12pt, li.FronterPage12pt, div.FronterPage12pt
+	{mso-style-name:FronterPage12pt;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;}
+p.FronterPageBillHeading, li.FronterPageBillHeading, div.FronterPageBillHeading
+	{mso-style-name:FronterPageBillHeading;
+	margin-top:0in;
+	margin-right:0in;
+	margin-bottom:0in;
+	margin-left:.2in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	text-indent:-.2in;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	font-variant:small-caps;}
+p.FronterPageNOCAPS, li.FronterPageNOCAPS, div.FronterPageNOCAPS
+	{mso-style-name:FronterPageNOCAPS;
+	margin-top:0in;
+	margin-right:0in;
+	margin-bottom:0in;
+	margin-left:.2in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	text-indent:-.2in;
+	font-size:12.0pt;
+	font-family:"Times",serif;}
+p.FronterPageTBox2, li.FronterPageTBox2, div.FronterPageTBox2
+	{mso-style-name:FronterPageTBox2;
+	margin:0in;
+	margin-bottom:.0001pt;
+	font-size:10.0pt;
+	font-family:"Times New Roman",serif;}
+p.FronterPageTextBox, li.FronterPageTextBox, div.FronterPageTextBox
+	{mso-style-name:FronterPageTextBox;
+	margin:0in;
+	margin-bottom:.0001pt;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	font-weight:bold;}
+p.FronterSameAs, li.FronterSameAs, div.FronterSameAs
+	{mso-style-name:FronterSameAs;
+	margin:0in;
+	margin-bottom:.0001pt;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;}
+p.Pg2Footer, li.Pg2Footer, div.Pg2Footer
+	{mso-style-name:Pg2Footer;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	font-size:8.0pt;
+	font-family:"Times New Roman",serif;
+	font-weight:bold;}
+span.Style10pt
+	{mso-style-name:"Style 10 pt";
+	font-family:"Times New Roman",serif;}
+p.StyleFronterPage11pt, li.StyleFronterPage11pt, div.StyleFronterPage11pt
+	{mso-style-name:"Style FronterPage + 11 pt";
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;}
+p.StyleFronterPageLoweredby3pt, li.StyleFronterPageLoweredby3pt, div.StyleFronterPageLoweredby3pt
+	{mso-style-name:"Style FronterPage + Lowered by  3 pt";
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	font-size:10.0pt;
+	font-family:"Times New Roman",serif;
+	position:relative;
+	top:3.0pt;}
+p.StyleFronterSameAsPatternSolid100White, li.StyleFronterSameAsPatternSolid100White, div.StyleFronterSameAsPatternSolid100White
+	{mso-style-name:"Style FronterSameAs + Pattern\: Solid \(100%\) \(White\)";
+	margin:0in;
+	margin-bottom:.0001pt;
+	background:white;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;}
+p.Style1, li.Style1, div.Style1
+	{mso-style-name:Style1;
+	margin-top:0in;
+	margin-right:0in;
+	margin-bottom:0in;
+	margin-left:.5in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	font-size:10.0pt;
+	font-family:"Times New Roman",serif;}
+span.Whereas
+	{mso-style-name:Whereas;
+	font-family:"Times New Roman",serif;
+	font-variant:small-caps;
+	font-weight:bold;}
+p.bpuWpGraphic, li.bpuWpGraphic, div.bpuWpGraphic
+	{mso-style-name:bpuWpGraphic;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:center;
+	line-height:120%;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	letter-spacing:.2pt;}
+span.LeftBrackt
+	{mso-style-name:LeftBrackt;
+	font-family:"Albertus Extra Bold",sans-serif;
+	font-weight:bold;}
+span.RightBrackt
+	{mso-style-name:RightBrackt;
+	font-family:"Albertus Extra Bold",sans-serif;
+	font-weight:bold;}
+span.Superscript
+	{mso-style-name:Superscript;
+	font-family:"Albertus",sans-serif;
+	font-weight:bold;
+	vertical-align:super;}
+p.sponUdate, li.sponUdate, div.sponUdate
+	{mso-style-name:sponUdate;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:center;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	font-weight:bold;}
+span.BoldItal
+	{mso-style-name:BoldItal;
+	font-weight:bold;
+	font-style:italic;}
+p.amendfooter, li.amendfooter, div.amendfooter
+	{mso-style-name:amendfooter;
+	margin:0in;
+	margin-bottom:.0001pt;
+	font-size:9.0pt;
+	font-family:"Times New Roman",serif;
+	font-weight:bold;}
+p.HangingSup, li.HangingSup, div.HangingSup
+	{mso-style-name:HangingSup;
+	margin-top:0in;
+	margin-right:0in;
+	margin-bottom:0in;
+	margin-left:.2in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	text-indent:-.2in;
+	line-height:120%;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	letter-spacing:.2pt;}
+p.HangingTableBottom, li.HangingTableBottom, div.HangingTableBottom
+	{mso-style-name:HangingTableBottom;
+	margin-top:0in;
+	margin-right:1.0in;
+	margin-bottom:0in;
+	margin-left:.8in;
+	margin-bottom:.0001pt;
+	text-indent:-.8in;
+	line-height:120%;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	letter-spacing:.2pt;}
+p.HangingTableTop, li.HangingTableTop, div.HangingTableTop
+	{mso-style-name:HangingTableTop;
+	margin-top:0in;
+	margin-right:.5in;
+	margin-bottom:0in;
+	margin-left:.8in;
+	margin-bottom:.0001pt;
+	text-indent:-.8in;
+	line-height:120%;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	letter-spacing:.2pt;}
+.MsoChpDefault
+	{font-size:10.0pt;}
+ /* Page Definitions */
+ @page WordSection1
+	{size:8.5in 14.0in;
+	margin:1.5in 1.0in 1.0in 1.0in;}
+div.WordSection1
+	{page:WordSection1;}
+@page WordSection2
+	{size:8.5in 14.0in;
+	margin:1.5in 113.75pt 1.0in 113.75pt;}
+div.WordSection2
+	{page:WordSection2;}
+@page WordSection3
+	{size:8.5in 14.0in;
+	margin:1.0in 1.75in 1.2in 2.0in;}
+div.WordSection3
+	{page:WordSection3;}
+-->
+</style>
+
+</head>
+
+<body lang=EN-US>
+
+<div class=WordSection1>
+
+<p class=bpuBill><a name=bpuFrontPg></a>ASSEMBLY, No. 484 </p>
+
+<p class=bpuWpGraphic></p>
+
+<p class=bpuState>STATE OF NEW JERSEY</p>
+
+<p class=bpuLegislature>221st LEGISLATURE</p>
+
+<p class=bpuWpGraphic>  </p>
+
+<p class=bpuIntro>PRE-FILED FOR INTRODUCTION IN THE 2024 SESSION</p>
+
+<p class=bpuIntro>&nbsp;</p>
+
+</div>
+
+<span style='font-size:12.0pt;line-height:120%;font-family:"Times New Roman",serif'><br
+clear=all style='page-break-before:auto'>
+</span>
+
+<div class=WordSection2>
+
+<p class=bpuIntro>&nbsp;</p>
+
+<p class=bpuSponsor>Sponsored by:</p>
+
+<p class=bpuSponsor>Assemblyman  ROBERT D. CLIFTON</p>
+
+<p class=bpuSponsor>District 12 (Burlington, Middlesex, Monmouth and Ocean)</p>
+
+<p class=bpuSponsor>&nbsp;</p>
+
+<p class=bpuSponsor>&nbsp;</p>
+
+<p class=bpuSponsor>&nbsp;</p>
+
+<p class=bpuSponsor>&nbsp;</p>
+
+<p class=bpuSponsor>SYNOPSIS</p>
+
+<p class=bpuNormText>     Authorizes NJ Historical Commission to establish
+program to promote developing historic projects on website and collect
+donations for projects on behalf of historic site or organization. </p>
+
+<p class=bpuNormText>&nbsp;</p>
+
+<p class=bpuSponsor>CURRENT VERSION OF TEXT </p>
+
+<p class=bpuNormText>     Introduced Pending Technical Review by Legislative
+Counsel.</p>
+
+<p class=bpuNormText>   </p>
+
+</div>
+
+<span style='font-size:10.0pt;font-family:"Times New Roman",serif'><br
+clear=all style='page-break-before:always'>
+</span>
+
+<div class=WordSection3>
+
+<p class=HangingAnAct style='line-height:150%'><span class=BillHead>An Act</span><span
+class=HangingAnActChar> </span>concerning the New Jersey Historical Commission
+and historic projects, and amending and supplementing P.L.1999, c.131.</p>
+
+<p class=MsoNormal style='line-height:150%'>&nbsp;</p>
+
+<p class=MsoNormal style='line-height:150%'>     <span class=BillHeading2>Be It
+Enacted </span><span class=BillLanguage>by the Senate and General Assembly of
+the State of New Jersey:</span></p>
+
+<p class=MsoNormal style='line-height:150%'>&nbsp;</p>
+
+<p class=MsoNormal style='line-height:150%'>     1.    Section 3 of P.L.1999,
+c.131 (C.18A:73-22.3) is amended to read as follows:</p>
+
+<p class=MsoNormal style='line-height:150%'>     3.    a.  The New Jersey
+Historical Commission within the Department of State shall establish: </p>
+
+<p class=MsoNormal style='line-height:150%'>     (1)   A program  for the
+purpose of awarding grants from the fund established pursuant to subsection a.
+of section 4 of this act for general operating support to public or private
+historical libraries, history museums, historical societies, historic sites,
+historical agencies of county or local governments, or any related agency or organization;
+and</p>
+
+<p class=MsoNormal style='line-height:150%'>     (2)   A program for the
+purpose of awarding grants from the fund established pursuant to subsection a.
+of section 4 of this act to organizations, entities or individuals in support
+of research and publication on New Jersey history.</p>
+
+<p class=MsoNormal style='line-height:150%'>     b.    (1)  The commission
+shall develop guidelines and criteria for each program established pursuant to
+subsection a. of this section.  The guidelines and criteria shall include, but
+not be limited to:  eligibility requirements for applicants; conditions under
+which applications will be approved; conditions which may be required to be met
+by approved applicants; forms for applications; application contents; an
+application acceptance and review process; the manner of awarding of monies to
+approved applicants; and oversight or accountability for the expenditure of
+monies awarded to approved applicants.  The commission shall establish program
+guidelines and criteria and advertise the programs in such a way as to develop
+a pool of applicants that reflects the racial, ethnic, and geographical
+diversity of the State.</p>
+
+<p class=MsoNormal style='line-height:150%'>     (2)   The commission shall
+develop the guidelines and criteria for each program utilizing the definitions
+set forth in section 2 of this act and in consultation with: Advocates for New
+Jersey History; New Jersey State Archives; Association of New Jersey County
+Cultural and Historic Agencies; Division of Parks and Forestry, Department of
+Environmental Protection; Genealogical Society of New Jersey; Historic
+Preservation Office, Department of Environmental Protection; League of
+Historical Societies of New Jersey; Newark Public Library; New Jersey
+Association of Museums; New Jersey Caucus, Mid-Atlantic Regional Archives
+Conference; New Jersey Council for the Humanities; New Jersey Council for the
+Social Studies; New Jersey Historic Trust; New Jersey Historical Society; New
+Jersey Library Association; New Jersey State Library; New Jersey State Museum;
+New Jersey Studies Academic Alliance; Northern New Jersey Museum Round Table;
+Preservation New Jersey; and Special Collections and University Archives,
+Rutgers University Libraries.  In addition, the commission shall consult with
+at least three historians distinguished by their knowledge of New Jersey
+history and their record of publication in the field in developing the guidelines
+and criteria for the program established pursuant to paragraph (2) of
+subsection a. of this section.</p>
+
+<p class=MsoNormal style='line-height:150%'>     c.     (1)  All applications
+received by the commission for grants to be awarded under the programs
+established pursuant to this section shall be reviewed and evaluated by a panel
+of reviewers selected by the commission. A separate panel of reviewers shall be
+selected for each program.  The commission shall identify a pool of potential
+panel reviewers for each program and shall select from that pool the panel for
+each program to review the applications received for the program. Each panel
+shall be composed of persons who are experts in the area for which the program
+provides support.  The panel of reviewers for each program shall evaluate each
+application received for a grant to be awarded under the program and make
+recommendations to the commission.</p>
+
+<p class=MsoNormal style='line-height:150%'>     (2)   The commission shall
+make the final decision on each application received, taking into consideration
+the recommendations of the panel of reviewers.  The commission, may within its
+discretion, offer an approved applicant an award amount less than the amount
+requested by the applicant.</p>
+
+<p class=MsoNormal style='line-height:150%'>     d.    (1)  The commission
+shall inform the public about the programs established pursuant to subsection
+a. of this section in a manner determined by the commission to result in as
+wide a dissemination of information as possible within the limits of  monies
+available to the commission for this purpose.  The commission may utilize such
+methods for the dissemination of information as may be available to State
+agencies for the dissemination of information on other such programs.</p>
+
+<p class=MsoNormal style='line-height:150%'>     (2)   At the request of the
+applicant, the commission shall provide advice, in any manner the commission
+deems appropriate, to interested applicants on the preparation of their
+applications.</p>
+
+<p class=MsoNormal style='line-height:150%'>     <u>e.     The New Jersey
+Historical Commission shall assist any organization, entity, or individual
+seeking support pursuant to paragraph (2) of subsection a.  of this section, in
+promoting an historic project pursuant to section 3 of P.L.    ,
+c.&nbsp;&nbsp;&nbsp;&nbsp;(C.&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;)(pending
+before the Legislature as this bill). </u></p>
+
+<p class=MsoNormal style='line-height:150%'>(cf: P.L.1999, c.131, s.3)</p>
+
+<p class=MsoNormal style='line-height:150%'>&nbsp;</p>
+
+<p class=MsoNormal style='line-height:150%'>     2.    (New section)  In
+addition to the authority set forth pursuant to subsection (d) of
+N.J.S.18A:73-25, the New Jersey Historical Commission shall accept and
+administer any gift or grant, donated pursuant to section 3 of P.L.    , c.   
+(C.        ) (pending before the Legislature as this bill).  Any gift or grant
+that is not used in accordance with the purposes set forth in section 3 of
+P.L.    ,
+c.&nbsp;&nbsp;&nbsp;&nbsp;(C.&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;)
+(pending before the Legislature as this bill) shall be returned to the donor or
+refused.  The Department of the Treasury shall provide the means by which
+donations may be made to the commission pursuant to this section and section 3
+of P.L.    , c.&nbsp;&nbsp;&nbsp;&nbsp;(C.&nbsp;&nbsp;&nbsp;     ) (pending
+before the Legislature as this bill).</p>
+
+<p class=MsoNormal style='line-height:150%'>&nbsp;</p>
+
+<p class=MsoNormal style='line-height:150%'>     3.    (New section)  a.  The
+New Jersey Historical Commission shall establish a program to help historic
+sites and organizations by periodically announcing and promoting an historic
+project of an historic site or organization on the commission’s Internet
+website.  This program shall be a creative platform to enable historic sites
+and organizations to gain exposure, generate funding, and leverage donations
+for their historic projects, through the commission, while historic sites and
+organizations may retain independence and ownership <span lang=EN>of the project.
+No offer of financial returns or equity, or solicitation of loans, shall be
+made in connection with any historic project.</span></p>
+
+<p class=MsoNormal style='line-height:150%'>     b.    The commission shall
+determine the qualifications necessary to be eligible for inclusion in the
+program, and evaluate and approve an historic site or organization and its
+developing project prior to promotion. </p>
+
+<p class=MsoNormal style='line-height:150%'>     c.     The program website
+shall provide for any visitor to the website a means to donate to a specific
+historic site or organization, or historic project.  A gift or grant donated
+for the purposes of this section shall only be accepted by the commission on
+behalf of the historic site or organization.  Any donation to an historic site
+or organization shall be used at the discretion of the historic site or
+organization accepting it and any donation to a specific historic project shall
+be used by the historic site or organization for the designated historic
+project.</p>
+
+<p class=MsoNormal style='line-height:150%'>     d.    The commission may
+request to monitor or oversee the progress of an historic project, as
+appropriate, and may require an historic site or organization to report
+progress on occasion.  The commission shall not be responsible for ensuring the
+completion of a project.  An historic or organization shall notify the
+commission, in writing, upon completion of a project.</p>
+
+<p class=MsoNormal style='line-height:150%'>     e.     The commission may
+collaborate, consult, or partner with an organization, including an
+Internet-based organization, that supports creative projects by fundraising and
+engaging the public at-large, in order to fulfill the mission of the program. 
+The commission may also partner with, or contract for, such an organization to
+specifically announce or promote an historic site or organization and accept
+gifts or grants towards any developing project on behalf of the historic site
+or organization in furtherance of the goals of this act.</p>
+
+<p class=MsoNormal style='line-height:150%'>     f.     As used in this
+section, an “historic site or organization” means an “historic site,”
+“historical society,” “historical library,” “history museum,” or a “related
+agency or organization,” as are defined pursuant to section 2 of P.L.1999,
+c.131 (C.18A:73-22.2), and an historical agency of local or county government.</p>
+
+<p class=MsoNormal style='line-height:150%'>&nbsp;</p>
+
+<p class=MsoNormal style='line-height:150%'>     4.    This act shall take
+effect immediately.</p>
+
+<p class=MsoNormal style='line-height:150%'>&nbsp;</p>
+
+<p class=MsoNormal style='line-height:150%'>&nbsp;</p>
+
+<p class=MsoNormal align=center style='text-align:center;line-height:150%'>STATEMENT</p>
+
+<p class=MsoNormal style='line-height:150%'>&nbsp;</p>
+
+<p class=MsoNormal style='line-height:150%'>     This bill would authorize the
+New Jersey Historical Commission (“commission”) to establish a program to support
+  New Jersey historic sites and organizations and collect donations for
+projects on their behalf.</p>
+
+<p class=MsoNormal style='line-height:150%'>     Specifically, the commission
+would establish a program to help historic sites and organizations by
+announcing and promoting an historic project on the commission’s website. 
+“Historic sites and organizations” include historic sites, historical
+societies, historical libraries, history museums, historical agencies of local
+or county government, and related not-for-profit agencies and organizations.</p>
+
+<p class=MsoNormal style='line-height:150%'>     This program would be a
+creative platform to enable historic sites and organizations to gain exposure,
+generate funding, and leverage donations for their historic projects, through
+the commission, while retaining independence and ownership <span lang=EN>of the
+project. No offer of financial returns or equity, or solicitation of loans,
+would be made in connection with any historic project.</span></p>
+
+<p class=MsoNormal style='line-height:150%'>     The program website would
+provide the means for any visitor to the website to donate to a specific
+historic site or organization, or specific historic project.  A gift or grant
+donated for these purposes would only be accepted by the commission on behalf
+of an historic site or organization.  Any donation to an historic site or
+organization would be used at the discretion of the historic site or
+organization accepting it and any donation to a specific historic project would
+be used by the historic site or organization for the designated historic
+project.  The commission would be authorized to accept and administer gifts or
+grants to be used only in accordance with the purposes set forth in this bill,
+or they would be returned to the donor or refused.  The Department of the
+Treasury would provide the means by which donations may be made to the
+commission.</p>
+
+<p class=MsoNormal style='line-height:150%'>     Under the bill, the commission
+may request to monitor or oversee the progress of an historic project, as
+appropriate, and may require an historic site or organization to report
+progress on occasion; however, the commission<span lang=EN> would not </span>be
+responsible for ensuring the completion of a project, nor would it<span
+lang=EN> investigate an </span>historic site or organizations’<span lang=EN>
+ability to complete a project.  </span>An historic site or organization would
+be required to notify the commission, in writing, upon completion of a project.</p>
+
+<p class=MsoNormal style='line-height:150%'>     Additionally, this bill would
+allow the commission to collaborate, consult, or partner with an organization,
+including an Internet-based organization (for example, a crowdsourcing or
+advocacy organization such as Kickstarter, Inc.), whose mission is to support
+creative projects by fundraising and engaging the public at-large.  The
+commission may also partner with or contract for such an organization to
+specifically announce or promote New Jersey historic sites or organizations and
+accept gifts or grants towards a developing project on behalf of an historic
+site or organization in furtherance of the goals of this bill.</p>
+
+</div>
+
+</body>
+
+</html>

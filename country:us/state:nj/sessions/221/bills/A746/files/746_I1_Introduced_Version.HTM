@@ -1,0 +1,775 @@
+<html>
+
+<head>
+<meta http-equiv=Content-Type content="text/html; charset=windows-1252">
+<meta name=Generator content="Microsoft Word 15 (filtered)">
+<title>A746</title>
+
+<style>
+<!--
+ /* Font Definitions */
+ @font-face
+	{font-family:"Cambria Math";
+	panose-1:2 4 5 3 5 4 6 3 2 4;}
+@font-face
+	{font-family:"Albertus Extra Bold";
+	panose-1:2 14 8 2 4 3 4 2 2 4;}
+@font-face
+	{font-family:Marlett;
+	panose-1:0 0 0 0 0 0 0 0 0 0;}
+@font-face
+	{font-family:Tahoma;
+	panose-1:2 11 6 4 3 5 4 4 2 4;}
+@font-face
+	{font-family:Times;
+	panose-1:2 2 6 3 6 4 5 2 3 4;}
+@font-face
+	{font-family:Albertus;
+	panose-1:0 0 0 0 0 0 0 0 0 0;}
+@font-face
+	{font-family:"Segoe UI";
+	panose-1:2 11 5 2 4 2 4 2 2 3;}
+ /* Style Definitions */
+ p.MsoNormal, li.MsoNormal, div.MsoNormal
+	{margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	line-height:120%;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	letter-spacing:.2pt;}
+p.MsoHeader, li.MsoHeader, div.MsoHeader
+	{margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;}
+p.MsoFooter, li.MsoFooter, div.MsoFooter
+	{margin:0in;
+	margin-bottom:.0001pt;
+	font-size:9.0pt;
+	font-family:"Times New Roman",serif;
+	font-weight:bold;}
+p.MsoDocumentMap, li.MsoDocumentMap, div.MsoDocumentMap
+	{margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	background:navy;
+	font-size:12.0pt;
+	font-family:"Tahoma",sans-serif;}
+p.MsoAcetate, li.MsoAcetate, div.MsoAcetate
+	{mso-style-link:"Balloon Text Char";
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	font-size:9.0pt;
+	font-family:"Segoe UI",sans-serif;
+	letter-spacing:.2pt;}
+p.FronterPage, li.FronterPage, div.FronterPage
+	{mso-style-name:FronterPage;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	font-size:10.0pt;
+	font-family:"Times New Roman",serif;}
+span.Para10pt
+	{mso-style-name:Para10pt;
+	font-family:"Times New Roman",serif;}
+p.PrefileFronterTitle, li.PrefileFronterTitle, div.PrefileFronterTitle
+	{mso-style-name:PrefileFronterTitle;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:center;
+	font-size:17.0pt;
+	font-family:"Times New Roman",serif;
+	letter-spacing:.2pt;}
+p.StylePrefileFronterTitleLeft, li.StylePrefileFronterTitleLeft, div.StylePrefileFronterTitleLeft
+	{mso-style-name:"Style PrefileFronterTitle + Left";
+	margin-top:0in;
+	margin-right:-.2in;
+	margin-bottom:0in;
+	margin-left:0in;
+	margin-bottom:.0001pt;
+	font-size:17.0pt;
+	font-family:"Times New Roman",serif;
+	letter-spacing:.2pt;}
+span.BillHead
+	{mso-style-name:BillHead;
+	font-family:"Times New Roman",serif;
+	font-variant:small-caps;
+	font-weight:bold;}
+span.BillHeading2
+	{mso-style-name:BillHeading2;
+	font-family:"Times New Roman",serif;
+	font-variant:small-caps;
+	font-weight:bold;}
+span.BillLanguage
+	{mso-style-name:BillLanguage;
+	font-family:"Times New Roman",serif;
+	font-style:italic;}
+p.HangingAnAct, li.HangingAnAct, div.HangingAnAct
+	{mso-style-name:HangingAnAct;
+	mso-style-link:"HangingAnAct Char";
+	margin-top:0in;
+	margin-right:0in;
+	margin-bottom:0in;
+	margin-left:.2in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	text-indent:-.2in;
+	line-height:120%;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	letter-spacing:.2pt;}
+span.HangingAnActChar
+	{mso-style-name:"HangingAnAct Char";
+	mso-style-link:HangingAnAct;
+	letter-spacing:.2pt;}
+span.11ptChar
+	{mso-style-name:11ptChar;
+	font-family:"Times New Roman",serif;}
+span.BillHeadUnBold
+	{mso-style-name:BillHeadUnBold;
+	font-family:"Times New Roman",serif;
+	font-variant:small-caps;}
+p.bpuBill, li.bpuBill, div.bpuBill
+	{mso-style-name:bpuBill;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:center;
+	line-height:120%;
+	font-size:26.0pt;
+	font-family:"Times New Roman",serif;
+	font-weight:bold;}
+p.bpuHeadSpon, li.bpuHeadSpon, div.bpuHeadSpon
+	{mso-style-name:bpuHeadSpon;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:center;
+	line-height:120%;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;}
+span.bpuHeadSponChar
+	{mso-style-name:bpuHeadSponChar;
+	font-family:"Times New Roman",serif;
+	font-weight:bold;}
+p.bpuIntro, li.bpuIntro, div.bpuIntro
+	{mso-style-name:bpuIntro;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:center;
+	line-height:120%;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;}
+p.bpuLegislature, li.bpuLegislature, div.bpuLegislature
+	{mso-style-name:bpuLegislature;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:center;
+	line-height:120%;
+	font-size:24.0pt;
+	font-family:"Times New Roman",serif;
+	font-weight:bold;}
+p.bpuNormText, li.bpuNormText, div.bpuNormText
+	{mso-style-name:bpuNormText;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	line-height:120%;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;}
+p.bpuReprint, li.bpuReprint, div.bpuReprint
+	{mso-style-name:bpuReprint;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:center;
+	line-height:120%;
+	font-size:22.0pt;
+	font-family:"Times New Roman",serif;
+	letter-spacing:.2pt;}
+p.bpuSponsor, li.bpuSponsor, div.bpuSponsor
+	{mso-style-name:bpuSponsor;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	line-height:120%;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	font-weight:bold;}
+p.bpuState, li.bpuState, div.bpuState
+	{mso-style-name:bpuState;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:center;
+	line-height:120%;
+	font-size:32.0pt;
+	font-family:"Arial",sans-serif;
+	font-weight:bold;}
+span.charMarlett
+	{mso-style-name:charMarlett;
+	font-family:Marlett;}
+p.ElevenPt, li.ElevenPt, div.ElevenPt
+	{mso-style-name:ElevenPt;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	font-size:11.0pt;
+	font-family:"Times New Roman",serif;}
+p.FronterPage12pt, li.FronterPage12pt, div.FronterPage12pt
+	{mso-style-name:FronterPage12pt;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;}
+p.FronterPageBillHeading, li.FronterPageBillHeading, div.FronterPageBillHeading
+	{mso-style-name:FronterPageBillHeading;
+	margin-top:0in;
+	margin-right:0in;
+	margin-bottom:0in;
+	margin-left:.2in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	text-indent:-.2in;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	font-variant:small-caps;}
+p.FronterPageNOCAPS, li.FronterPageNOCAPS, div.FronterPageNOCAPS
+	{mso-style-name:FronterPageNOCAPS;
+	margin-top:0in;
+	margin-right:0in;
+	margin-bottom:0in;
+	margin-left:.2in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	text-indent:-.2in;
+	font-size:12.0pt;
+	font-family:"Times",serif;}
+p.FronterPageTBox2, li.FronterPageTBox2, div.FronterPageTBox2
+	{mso-style-name:FronterPageTBox2;
+	margin:0in;
+	margin-bottom:.0001pt;
+	font-size:10.0pt;
+	font-family:"Times New Roman",serif;}
+p.FronterPageTextBox, li.FronterPageTextBox, div.FronterPageTextBox
+	{mso-style-name:FronterPageTextBox;
+	margin:0in;
+	margin-bottom:.0001pt;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	font-weight:bold;}
+p.FronterSameAs, li.FronterSameAs, div.FronterSameAs
+	{mso-style-name:FronterSameAs;
+	margin:0in;
+	margin-bottom:.0001pt;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;}
+p.Pg2Footer, li.Pg2Footer, div.Pg2Footer
+	{mso-style-name:Pg2Footer;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	font-size:8.0pt;
+	font-family:"Times New Roman",serif;
+	font-weight:bold;}
+span.Style10pt
+	{mso-style-name:"Style 10 pt";
+	font-family:"Times New Roman",serif;}
+p.StyleFronterPage11pt, li.StyleFronterPage11pt, div.StyleFronterPage11pt
+	{mso-style-name:"Style FronterPage + 11 pt";
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;}
+p.StyleFronterPageLoweredby3pt, li.StyleFronterPageLoweredby3pt, div.StyleFronterPageLoweredby3pt
+	{mso-style-name:"Style FronterPage + Lowered by  3 pt";
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	font-size:10.0pt;
+	font-family:"Times New Roman",serif;
+	position:relative;
+	top:3.0pt;}
+p.StyleFronterSameAsPatternSolid100White, li.StyleFronterSameAsPatternSolid100White, div.StyleFronterSameAsPatternSolid100White
+	{mso-style-name:"Style FronterSameAs + Pattern\: Solid \(100%\) \(White\)";
+	margin:0in;
+	margin-bottom:.0001pt;
+	background:white;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;}
+p.Style1, li.Style1, div.Style1
+	{mso-style-name:Style1;
+	margin-top:0in;
+	margin-right:0in;
+	margin-bottom:0in;
+	margin-left:.5in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	font-size:10.0pt;
+	font-family:"Times New Roman",serif;}
+span.Whereas
+	{mso-style-name:Whereas;
+	font-family:"Times New Roman",serif;
+	font-variant:small-caps;
+	font-weight:bold;}
+p.bpuWpGraphic, li.bpuWpGraphic, div.bpuWpGraphic
+	{mso-style-name:bpuWpGraphic;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:center;
+	line-height:120%;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	letter-spacing:.2pt;}
+span.LeftBrackt
+	{mso-style-name:LeftBrackt;
+	font-family:"Albertus Extra Bold",sans-serif;
+	font-weight:bold;}
+span.RightBrackt
+	{mso-style-name:RightBrackt;
+	font-family:"Albertus Extra Bold",sans-serif;
+	font-weight:bold;}
+span.Superscript
+	{mso-style-name:Superscript;
+	font-family:"Albertus",sans-serif;
+	font-weight:bold;
+	vertical-align:super;}
+p.sponUdate, li.sponUdate, div.sponUdate
+	{mso-style-name:sponUdate;
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:center;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	font-weight:bold;}
+span.BoldItal
+	{mso-style-name:BoldItal;
+	font-weight:bold;
+	font-style:italic;}
+p.amendfooter, li.amendfooter, div.amendfooter
+	{mso-style-name:amendfooter;
+	margin:0in;
+	margin-bottom:.0001pt;
+	font-size:9.0pt;
+	font-family:"Times New Roman",serif;
+	font-weight:bold;}
+p.HangingSup, li.HangingSup, div.HangingSup
+	{mso-style-name:HangingSup;
+	margin-top:0in;
+	margin-right:0in;
+	margin-bottom:0in;
+	margin-left:.2in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	text-indent:-.2in;
+	line-height:120%;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	letter-spacing:.2pt;}
+p.HangingTableBottom, li.HangingTableBottom, div.HangingTableBottom
+	{mso-style-name:HangingTableBottom;
+	margin-top:0in;
+	margin-right:1.0in;
+	margin-bottom:0in;
+	margin-left:.8in;
+	margin-bottom:.0001pt;
+	text-indent:-.8in;
+	line-height:120%;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	letter-spacing:.2pt;}
+p.HangingTableTop, li.HangingTableTop, div.HangingTableTop
+	{mso-style-name:HangingTableTop;
+	margin-top:0in;
+	margin-right:.5in;
+	margin-bottom:0in;
+	margin-left:.8in;
+	margin-bottom:.0001pt;
+	text-indent:-.8in;
+	line-height:120%;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	letter-spacing:.2pt;}
+span.BalloonTextChar
+	{mso-style-name:"Balloon Text Char";
+	mso-style-link:"Balloon Text";
+	font-family:"Segoe UI",sans-serif;
+	letter-spacing:.2pt;}
+.MsoChpDefault
+	{font-size:10.0pt;}
+ /* Page Definitions */
+ @page WordSection1
+	{size:8.5in 14.0in;
+	margin:1.5in 1.0in 1.0in 1.0in;}
+div.WordSection1
+	{page:WordSection1;}
+@page WordSection2
+	{size:8.5in 14.0in;
+	margin:1.5in 113.75pt 1.0in 113.75pt;}
+div.WordSection2
+	{page:WordSection2;}
+@page WordSection3
+	{size:8.5in 14.0in;
+	margin:1.0in 1.75in 1.2in 2.0in;}
+div.WordSection3
+	{page:WordSection3;}
+-->
+</style>
+
+</head>
+
+<body lang=EN-US>
+
+<div class=WordSection1>
+
+<p class=bpuBill><a name=bpuFrontPg></a>ASSEMBLY, No. 746 </p>
+
+<p class=bpuWpGraphic></p>
+
+<p class=bpuState>STATE OF NEW JERSEY</p>
+
+<p class=bpuLegislature>221st LEGISLATURE</p>
+
+<p class=bpuWpGraphic>  </p>
+
+<p class=bpuIntro>PRE-FILED FOR INTRODUCTION IN THE 2024 SESSION</p>
+
+<p class=bpuIntro>&nbsp;</p>
+
+</div>
+
+<span style='font-size:12.0pt;line-height:120%;font-family:"Times New Roman",serif'><br
+clear=all style='page-break-before:auto'>
+</span>
+
+<div class=WordSection2>
+
+<p class=bpuIntro>&nbsp;</p>
+
+<p class=bpuSponsor>Sponsored by:</p>
+
+<p class=bpuSponsor>Assemblyman  GREGORY P. MCGUCKIN</p>
+
+<p class=bpuSponsor>District 10 (Monmouth and Ocean)</p>
+
+<p class=bpuSponsor>Assemblyman  PAUL KANITRA</p>
+
+<p class=bpuSponsor>District 10 (Monmouth and Ocean)</p>
+
+<p class=bpuSponsor>&nbsp;</p>
+
+<p class=bpuSponsor>&nbsp;</p>
+
+<p class=bpuSponsor>&nbsp;</p>
+
+<p class=bpuSponsor>&nbsp;</p>
+
+<p class=bpuSponsor>SYNOPSIS</p>
+
+<p class=bpuNormText>     Requires installation of emergency power supply
+systems to certain common areas of new planned real estate developments;
+provides related tax incentives. </p>
+
+<p class=bpuNormText>&nbsp;</p>
+
+<p class=bpuSponsor>CURRENT VERSION OF TEXT </p>
+
+<p class=bpuNormText>     Introduced Pending Technical Review by Legislative
+Counsel.</p>
+
+<p class=bpuNormText>   </p>
+
+</div>
+
+<span style='font-size:10.0pt;font-family:"Times New Roman",serif'><br
+clear=all style='page-break-before:always'>
+</span>
+
+<div class=WordSection3>
+
+<p class=HangingAnAct style='line-height:150%'><span class=BillHead>An Act</span><span
+class=HangingAnActChar> </span>concerning the provision of emergency power
+supply systems to certain common areas of new planned real estate developments
+and supplementing various parts of the statutory law.</p>
+
+<p class=MsoNormal style='line-height:150%'>&nbsp;</p>
+
+<p class=MsoNormal style='line-height:150%'>     <span class=BillHeading2>Be It
+Enacted </span><span class=BillLanguage>by the Senate and General Assembly of
+the State of New Jersey:</span></p>
+
+<p class=MsoNormal style='line-height:150%'>&nbsp;</p>
+
+<p class=MsoNormal style='line-height:150%'>     1.    a.  The Commissioner of
+Community Affairs shall revise the State Uniform Construction Code to require
+the installation of an emergency power supply system for each common recreation
+or community facility, commonly referred to as a clubhouse or community room, of
+a planned real estate development.  The code revision shall set forth criteria
+to ensure that an emergency power supply system installed in accordance with
+this section provides a source of electrical power of required capacity,
+reliability, and quality to a common recreation or community facility so that
+the facility can serve as a shelter for residents of the development in case of
+extended power outages.  The code revision shall cover installation,
+maintenance, operation, and testing requirements as they pertain to the
+performance of an emergency power supply system.  The code revision shall be
+consistent with performance requirements for emergency and standby power
+systems specified in the National Fire Protection Association Standard 110 (NFPA-110),
+or successor code or standard adopted by reference in the electrical subcode of
+the State Uniform Construction Code, however, the commissioner, after
+consultation with the code advisory board, may include provisions in the code
+revision that clarify, modify, or deviate from NFPA-110 in order to further the
+purposes of this act.</p>
+
+<p class=MsoNormal style='line-height:150%'>     b.    A common recreation or
+community facility that is equipped with an emergency power supply system shall
+provide public charging stations for residents of the development and shall be
+equipped with sufficient outlets for residents to charge portable electronic
+devices and electronic equipment necessary for the health and safety of the
+residents.</p>
+
+<p class=MsoNormal style='line-height:150%'>     c.     For the purposes of
+this section:</p>
+
+<p class=MsoNormal style='line-height:150%'>     “Emergency power supply
+system” means a power system providing an alternate source of electrical power
+in the event that the primary power source fails, consistent with performance
+requirements for emergency and standby power systems specified in the National
+Fire Protection Association Standard 110 (NFPA-110), or successor code or
+standard adopted by reference in the electrical subcode of the State Uniform
+Construction Code.  Power systems covered include power sources, transfer
+equipment, controls, supervisory equipment, and all related electrical and
+mechanical auxiliary and accessory equipment needed to supply electrical power
+to the load terminals of the transfer equipment.</p>
+
+<p class=MsoNormal style='line-height:150%'>     “Planned real estate
+development” means “planned real estate development” as defined in section 3 of
+P.L.1977, c.419 (C.45:22A-23).</p>
+
+<p class=MsoNormal style='line-height:150%'>&nbsp;</p>
+
+<p class=MsoNormal style='line-height:150%'>     2.    a.  The agency shall not
+enter an order registering a planned real estate development proposed to provide
+a common recreation or community facility, commonly referred to as a clubhouse
+or community room, unless the approval is conditioned upon installation of an
+emergency power supply system in accordance with section 1 of P.L.    , c.   
+(C.    ) (pending before the Legislature as this bill).</p>
+
+<p class=MsoNormal style='line-height:150%'>     b.    Notwithstanding any
+provision of law to the contrary, if an application for registration of a
+development proposed to provide a common recreation or community facility was
+initially submitted after the effective date of P.L.    , c.    (C.    )
+(pending before the Legislature as this bill) and deemed registered pursuant to
+subsection a. of section 10 of P.L.1977, c.419 (C.45:22A-30), the developer
+shall install an emergency power supply system in accordance with section 1 of
+P.L.    , c.    (C.    ) (pending before the Legislature as this bill).</p>
+
+<p class=MsoNormal style='line-height:150%'>&nbsp;</p>
+
+<p class=MsoNormal style='line-height:150%'>     3.    a.  Notwithstanding the
+provisions of subsection (k) of section 4 of P.L.1945, c.162 (C.54:10A-4), a
+taxpayer may elect to treat the cost of an emergency power supply system required
+to be installed in a planned real estate development pursuant to P.L.    ,
+c.&nbsp;&nbsp;&nbsp;&nbsp;(C.&nbsp;&nbsp;&nbsp;&nbsp;)&nbsp;(pending before the
+Legislature as this bill), not to exceed $10,000, as an expense which is not
+chargeable to capital account.  A cost treated as an expense shall be allowed
+as a deduction for the privilege period in which the emergency power supply
+system is placed in service.</p>
+
+<p class=MsoNormal style='line-height:150%'>     b.    (1)  An election under
+this section for any privilege period shall: </p>
+
+<p class=MsoNormal style='line-height:150%'>     (a)   specify the items of property
+comprising an emergency power supply system, to which the election applies, and
+the portion of the cost of each of those items which is to be taken into
+account under subsection a. of this section, and </p>
+
+<p class=MsoNormal style='line-height:150%'>     (b)   be made on the
+taxpayer's return for the tax imposed by section 5 of P.L.1945, c.162
+(C.54:10A-5) for the privilege period.</p>
+
+<p class=MsoNormal style='line-height:150%'>     (2)   The election shall be
+made in the manner as the director may by regulation prescribe. </p>
+
+<p class=MsoNormal style='line-height:150%'>     (3)   An election or
+specification with respect to a privilege period may be revoked by the taxpayer
+with respect to any property, and the revocation, once made, shall be
+irrevocable.</p>
+
+<p class=MsoNormal style='line-height:150%'>     c.     The director shall
+prescribe the rules and regulations necessary to carry out the provisions of
+this section, including, among others, those for determining the adjusted basis
+of the emergency power supply system property for the purposes of the &quot;Corporation
+Business Tax Act (1945),&quot; P.L.1945, c.162 (C.54:10A-1 et seq.).</p>
+
+<p class=MsoNormal style='line-height:150%'>     d.    For the purposes of this
+section:</p>
+
+<p class=MsoNormal style='line-height:150%'>     “Emergency power supply system”
+means an “emergency power supply system” as defined in section 1 of P.L.    ,
+c.    (C.    ) (pending before the Legislature as this bill).</p>
+
+<p class=MsoNormal style='line-height:150%'>&nbsp;</p>
+
+<p class=MsoNormal style='line-height:150%'>     4.    a.  Receipts from sales
+of property comprising an emergency power supply system required to be
+installed in a planned real estate development pursuant to P.L.    , c.   
+(C.    ) (pending before the Legislature as this bill) are, subject to the
+conditions and limitations of this section, exempt from the tax imposed under
+the &quot;Sales and Use Tax Act,&quot; P.L.1966, c.30 (C.54:32B-1 et seq.).</p>
+
+<p class=MsoNormal style='line-height:150%'>     b.    Notwithstanding the
+provisions of subsection a. of this section, the seller shall charge and
+collect the tax imposed pursuant to the “Sales and Use Tax Act,” P.L.1966, c.30
+(C.54:32B-1 et seq.), from the purchaser on sales of property comprising an emergency
+power supply system at the rate then in effect, and the tax shall be returned
+as a rebate to the purchaser by the filing of a claim with the director for a
+rebate of the tax paid.</p>
+
+<p class=MsoNormal style='line-height:150%'>     c.     The filing of a claim
+for a rebate of the tax paid in accordance with this section shall be made by
+the purchaser on forms furnished by the director, and shall be accompanied by
+such information and documentation as may be determined to be necessary by the
+director to verify the tax paid on property comprising an emergency power
+supply system.  The claim shall be filed within 360 days of the date that the
+property comprising an emergency power supply system is placed in service.</p>
+
+<p class=MsoNormal style='line-height:150%'>     d.    The director shall
+review or cause to be reviewed each complete claim filed for a rebate of the
+tax paid in accordance with this section, and shall determine or cause to be
+determined the amount to be returned as a rebate for the tax paid in connection
+with purchases of property comprising an emergency power supply system based on
+the tax separately stated on the sales slip, invoice, receipt, or other
+statement or memorandum given to the purchaser at the time of purchase;
+provided, however, that the director shall determine the amount to be returned
+as a rebate for the tax paid in connection with eligible purchases of property comprising
+an emergency power supply system made by a contractor on behalf of a purchaser
+based upon the separately stated cost of the property comprising an emergency
+power supply system, or, if the cost for property comprising an emergency power
+supply system is not separately stated on the contract, bill, or invoice given
+to the purchaser by the contractor, the amount to be returned as a rebate shall
+be based on 50 percent of the total amount of the sales price paid. </p>
+
+<p class=MsoNormal style='line-height:150%'>     e.     The director shall
+return or cause to be returned to each purchaser that has filed a complete
+claim for a rebate of the tax paid in accordance with this section the amount
+determined to be returned as a rebate within six months of the date the
+complete claim is filed. </p>
+
+<p class=MsoNormal style='line-height:150%'>     f.     The director shall pay
+or cause to be paid to a purchaser interest on any amount determined to be
+returned as a rebate that is not returned within six months of the date the
+complete claim is filed, as is allowed and paid on overpayments of tax pursuant
+to section 7 of P.L.1992, c.175 (C.54:49-15.1). </p>
+
+<p class=MsoNormal style='line-height:150%'>     g.    Notwithstanding any
+provisions of the &quot;Administrative Procedure Act,&quot; P.L.1968, c.410
+(C.52:14B-1 et seq.) to the contrary, the director may adopt, immediately upon
+filing with the Office of Administrative Law, such regulations, including, but
+not limited to, terms and conditions governing application for and payment of
+refunds, as the director deems necessary to implement the provisions of this
+section, which regulations shall be effective for a period not to exceed 180
+days from the date of filing.  Such regulations may thereafter be amended,
+adopted, or readopted by the director as the director deems necessary in
+accordance with the requirements of P.L.1968, c.410.</p>
+
+<p class=MsoNormal style='line-height:150%'>&nbsp;</p>
+
+<p class=MsoNormal style='line-height:150%'>     5.    a.  Notwithstanding the
+provisions of N.J.S.54A:5-1 and section 26 of P.L.2004, c.65 (C.54A:5-1.2), a
+taxpayer may elect to treat the cost of property comprising an emergency power
+supply system, not to exceed $10,000, as an expense which is not chargeable to
+capital account.  A cost treated as an expense shall be allowed as a deduction
+for the taxable year in which the emergency power supply system is placed in
+service.</p>
+
+<p class=MsoNormal style='line-height:150%'>     b.    (1)  An election under
+this section for any taxable year shall: </p>
+
+<p class=MsoNormal style='line-height:150%'>     (a)   specify the items of
+property comprising an emergency power supply system to which the election
+applies and the portion of the cost of each of those items which is to be taken
+into account under subsection a. of this section, and </p>
+
+<p class=MsoNormal style='line-height:150%'>     (b)   be made on the
+taxpayer's return for the tax imposed by the “New Jersey Gross Income Tax Act,”
+N.J.S.54A:1-1 et seq. for the taxable year.</p>
+
+<p class=MsoNormal style='line-height:150%'>     (2)   The election shall be
+made in the manner as the director may by regulation prescribe. </p>
+
+<p class=MsoNormal style='line-height:150%'>     (3)   An election or
+specification with respect to a privilege period may be revoked by the taxpayer
+with respect to any property, and the revocation, once made, shall be
+irrevocable.</p>
+
+<p class=MsoNormal style='line-height:150%'>     (4)   The election under this
+section shall be made by the business entity of a taxpayer, and shall apply to
+each owner of the business entity. </p>
+
+<p class=MsoNormal style='line-height:150%'>     c.     The director shall
+prescribe the rules and regulations necessary to carry out the provisions of
+this section, including, among others, those for determining the adjusted basis
+of the acquired property for the purposes of the &quot;New Jersey Gross Income
+Tax Act,&quot; N.J.S.54A:1-1 et seq.</p>
+
+<p class=MsoNormal style='line-height:150%'>     d.    For the purposes of this
+section:</p>
+
+<p class=MsoNormal style='line-height:150%'>     “Emergency power supply system”
+means “emergency power supply system” as defined in section 1 of P.L.    ,
+c.    (C.    ) (pending before the Legislature as this bill).</p>
+
+<p class=MsoNormal style='line-height:150%'>&nbsp;</p>
+
+<p class=MsoNormal style='line-height:150%'>     6.    This act shall take
+effect the first day of the fourth month next following enactment and be
+applicable to applications for construction permits and applications for
+registration that are not complete on that date, however, the Commissioner of
+Community Affairs shall immediately take all actions necessary to ensure that
+this act takes effect on the effective date.</p>
+
+<p class=MsoNormal style='line-height:150%'>&nbsp;</p>
+
+<p class=MsoNormal style='line-height:150%'>&nbsp;</p>
+
+<p class=MsoNormal align=center style='text-align:center;line-height:150%'>STATEMENT</p>
+
+<p class=MsoNormal style='line-height:150%'>&nbsp;</p>
+
+<p class=MsoNormal style='line-height:150%'>     This bill would require the
+installation of an emergency power supply system to supply standby power to
+each clubhouse or community room in a new common interest community.  Hurricane
+ Sandy resulted in prolonged power outages throughout the State of New
+  Jersey and surrounding areas.  While Hurricane Sandy is the most recent and
+prominent example of extended power outages caused by extraordinary weather
+conditions, it was not an isolated occurrence with regard to extended power
+outages.</p>
+
+<p class=MsoNormal style='line-height:150%'>     Many parts of New
+  Jersey have been developed as common interest communities.  Although these
+planned communities may isolate residential dwellings from public and
+commercial buildings, these communities often contain clubhouses or other
+facilities that could be used as a shelter during times of emergency.</p>
+
+<p class=MsoNormal style='line-height:150%'>     By requiring new common
+interest communities to equip clubhouses and community rooms with an alternate
+source of electrical power, the bill will provide residents of these
+communities with a centrally-located, well-powered shelter to better wait-out
+future power outages.  While this bill would not require existing common
+interest communities to retrofit their clubhouses and community rooms with
+emergency power supply systems, the sponsors recommend and encourage these
+communities to do so.</p>
+
+<p class=MsoNormal style='line-height:150%'>     In recognition of the
+quasi-public purpose of this initiative, the bill provides a corporation
+business tax deduction and gross income tax deduction (not to exceed $10,000 in
+either case), and a sales tax exemption, for the purchase of equipment necessary
+for the installation of emergency power supply systems by developers of new
+common interest communities as required under the bill.</p>
+
+</div>
+
+</body>
+
+</html>
